@@ -1,10 +1,15 @@
 # GitHub tracker closeout
 
-Part of [01 tracker sync](01-tracker-sync.md). This file records the attachment
-done on 2026-10-24 and the owner-run closure procedure that is still waiting on
-the tag. The owner chose to close issues only after the exact QA commit is
-promoted, the release tag is published, and the public tagged-download smoke
-test passes ([owner answer Q4](owner-questionnaire.md)). Follow step 8 of the
+**Closed 2026-10-24.** Live GitHub issues are at zero. PR #157 closed delivered
+work as completed. The five `redesign` issues closed as not planned. Tag and
+GitHub release `v6.0.0` are the public pin. See
+[2026-10-24-v6-release-tag-and-wiki-closeout](../../reasoning/2026-10-24-v6-release-tag-and-wiki-closeout.md).
+The rest of this page is the procedure that produced that closeout.
+
+Part of [01 tracker sync](01-tracker-sync.md). The owner chose to close issues
+after the exact QA commit is promoted, the release tag is published, and the
+public tagged-download smoke test passes
+([owner answer Q4](owner-questionnaire.md)). Follow step 8 of the
 [change-management policy](../../../rig/corpus/standards/change-management.md).
 
 ## Attached 2026-10-24, not closed

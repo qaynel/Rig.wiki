@@ -40,6 +40,9 @@ records the emitted-host condition.
 
 ## Release controls
 
+**Current public pin:** Git tag and GitHub release `v6.0.0` (2026-10-24),
+https://github.com/qaynel/Rig/releases/tag/v6.0.0.
+
 The release process is the ordered policy shipped in
 [`rig/corpus/standards/change-management.md`](../../rig/corpus/standards/change-management.md).
 It binds a review receipt, checks and release evidence to the exact candidate

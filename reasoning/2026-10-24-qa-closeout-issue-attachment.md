@@ -3,7 +3,7 @@ date: 2026-10-24
 source: agent
 topics: delivery-plan
 decisions: []
-status: current
+status: superseded
 supersedes:
 tags:
 summary: PR #153's closing keywords never attached; each closeout issue now has QA-SHA evidence, and PR #157 carries the keywords into prod.
