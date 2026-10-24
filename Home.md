@@ -9,6 +9,7 @@ shaped the way it is, and what is true right now.
 [Tickets](Tickets.md) for the live board ·
 [current release checkpoint](topics/the-overhaul.md) for QA/prod closeout ·
 [the release task list](specs/close-everything/task-list.md) if you are here to build ·
+[the AI-SDLC planning package](specs/ai-sdlc-harness/README.md) if you are here for the proposed harness scope ·
 [what Rig is](topics/what-rig-is.md) if you have never seen this project ·
 [the two gates](topics/the-two-gates.md) if you want to know how decisions get made ·
 [glossary](glossary.md) if a term or ID is unfamiliar ·
@@ -117,7 +118,7 @@ rather than frozen.
 | [`gate2/technical-spec.md`](gate2/technical-spec.md) | **Checked for presence, not frozen.** The working technical design the code adapts to. No longer a second freeze and no longer blocks implementation; its open review findings are ordinary design work. |
 | [`specs/`](specs/) | Subordinate. Scope, status, coverage, and roadmap aids. They may describe work; they cannot override the gate. |
 
-See [status](status.md) for current work and [the release checkpoint](topics/the-overhaul.md) for the shipped `v6.0.0` pin. Tracker issues are closed; later versions follow the deployment policy.
+See [status](status.md) for current work and [the release checkpoint](topics/the-overhaul.md) for the remaining QA/prod sequence. The current candidate version is `6.0.0`; publication and tracker closure follow the deployment policy.
 
 ---
 

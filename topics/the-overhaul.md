@@ -1,46 +1,19 @@
 # QA and production closeout
 
-**v6.0.0 is shipped.** Tag and GitHub release `v6.0.0` (2026-10-24) are the
-public install pin. GitHub issues are at zero. Remaining product ideas live
-only on the [redesign backlog](../specs/redesign-backlog.md); they are not
-open 6.0.0 work.
+The [standalone compatibility freeze](../reasoning/2026-10-23-standalone-compatibility-final-freeze.md) records the final shared-seam repair: only an actual adjacent fix/verifier pair advances inputs; standalone mutation and preceding read-only steps keep their correct semantics. Execution callers pass140 host/66 Linux, final Linux autofix/dispatch19/19 and oracle16/95. Complete verification and a fresh passing receipt on final bytes remain before push/required PR checks. Original criteria/counter12 are intact; no owner command or QA readiness is claimed.
 
-Install:
+The [previous repaired-candidate checkpoint](../reasoning/2026-10-22-repaired-candidate-final-freeze.md) and [scope](../specs/close-everything/2026-10-22-qa-closure-scope.md) retain all eighteen finding mappings, cross-review and macOS/Linux evidence. The [unchanged acceptance criteria with ledger](../specs/close-everything/2026-10-21-code-mode-review-acceptance.md) remains the closure bar. Run `.context/qa-closure/handoff.sh`; [HANDOFF.md](../../.context/qa-closure/HANDOFF.md) preserves model recovery. No new signing action is required. Current-byte full npm, fresh passing binding receipt and required exact-head PR checks remain delivery gates.
 
-```sh
-git clone --depth 1 --branch v6.0.0 https://github.com/qaynel/Rig.git /tmp/rig-v6.0.0 && /tmp/rig-v6.0.0/install rig --version v6.0.0 --target /path/to/repository
-```
+The GitHub test job was red on Linux for three runner-only reasons (shallow checkout, `CI=true` output mode, bwrap loopback errno), none visible on macOS; the [diagnosis](../reasoning/2026-10-23-ci-red-linux-runner-diagnosis.md) records each cause and fix. The workflows now check out full history and run the suite with the CI markers hidden, because it asserts local-mode output.
 
-Release: https://github.com/qaynel/Rig/releases/tag/v6.0.0 ·
-[CHANGELOG 6.0.0](../../CHANGELOG.md) ·
-[distribution and release](distribution-and-release.md).
+PR 153's test plan found the never-run clean-install E2E and release-eligibility/health workflows stale against the code (unsigned repository binding, CI env leaking into the gate, shallow checkout, missing setup-python); the [trace](../reasoning/2026-10-23-pr153-testplan-e2e-and-eligibility-fixes.md) records the fixes and the unverified `health` label risk.
 
-Tracker closeout: PR #157 merged delivered issues as completed. The five
-never-started items closed as not planned with per-item reasons
-([trace](../reasoning/2026-10-24-v6-release-tag-and-wiki-closeout.md)).
+## Current release checkpoint
 
-## How we got here
+The [October 21 code-mode review](../reasoning/2026-10-21-code-mode-binding-review-result.md) failed with four blockers and fourteen major findings. The [rejected report](../sources/reviews/v6.0.0-2026-10-21-code-mode.failed.review.json) and attempt history are preserved. All eighteen findings now have reviewed regression evidence in the closure ledger. The signed oracle is valid; the remaining delivery conditions are a full npm pass on final committed bytes, a fresh exact-byte passing review receipt, and green required checks on the pushed PR head.
 
-The [standalone compatibility freeze](../reasoning/2026-10-23-standalone-compatibility-final-freeze.md)
-records the final shared-seam repair. PR 153's test-plan fixes and the Linux
-CI diagnosis are in
-[2026-10-23-pr153-testplan-e2e-and-eligibility-fixes](../reasoning/2026-10-23-pr153-testplan-e2e-and-eligibility-fixes.md)
-and
-[2026-10-23-ci-red-linux-runner-diagnosis](../reasoning/2026-10-23-ci-red-linux-runner-diagnosis.md).
-Issue keywords attached after
-[2026-10-24-qa-closeout-issue-attachment](../reasoning/2026-10-24-qa-closeout-issue-attachment.md);
-PR #157 carried them onto `prod`.
-
-Follow the ordered
-[deployment policy](../../rig/corpus/standards/change-management.md)
-for later versions. This hub is the 6.0.0 shipped checkpoint, not a remaining
-QA task list.
+Finding13's supported-provider execution remains honestly `unverified/first_run_required` wherever no real execution exists, as its acceptance contract permits; this never substitutes for GitHub PR checks. The release candidate is `6.0.0`. Follow the ordered [deployment policy](../../rig/corpus/standards/change-management.md) and [closeout task list](../specs/close-everything/task-list.md). Production promotion requires automated health plus real-download clean-install evidence on the exact QA commit. No evidence carries across candidate changes.
 
 ## Historical records
 
-Earlier October closeouts and the September overhaul remain in the
-[reasoning index](../index/reasoning.md),
-[close-everything scope](../specs/close-everything/), and
-[timeline](../index/timeline.md). They explain prior decisions; they do not
-reopen 6.0.0. See [What Rig is](what-rig-is.md) and
-[Onboarding flow](onboarding-flow.md).
+Earlier October closeouts and the September overhaul remain available in the [reasoning index](../index/reasoning.md), [close-everything scope](../specs/close-everything/), and [timeline](../index/timeline.md). They explain prior decisions and snapshots; they do not certify the current candidate. Rig remains one central corpus with agent-led, repository-aware onboarding. See [What Rig is](what-rig-is.md) and [Onboarding flow](onboarding-flow.md).

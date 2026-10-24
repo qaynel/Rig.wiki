@@ -19,9 +19,9 @@ corpus the user's agent unpacks; never scope or test per host.
    than by date, with a line count beside every link so you can budget before
    you open anything. Capped at 150 lines. Start here when you know what you
    are about to do; it usually replaces the hub-hunting step below.
-4. **[Current release checkpoint](topics/the-overhaul.md)** — v6.0.0 is
-   tagged and published. Use that hub for the shipped pin, then the linked
-   deployment policy for any later version.
+4. **[Current release checkpoint](topics/the-overhaul.md)** — the remaining
+   owner and exact-QA-commit steps for the 6.0.0 closeout. Use the linked
+   deployment policy as the release sequence.
 
 Rig ships one central corpus. Install projects its skills, standards, and
 onboarding instructions into the repository; the user's host agent then
