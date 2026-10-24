@@ -15,6 +15,9 @@ It names the phase owner and the relevant skill. Multi-step work reads
 technical record, and keeps the wiki current with the work. A long task records
 what is done, in flight, and next at least every three minutes; regenerate the
 status and trace indexes with `node scripts/build-wiki-index.js`.
+Pages other than the Gate 1 oracle stay on the machine; publish them with
+`node scripts/publish-wiki.js`.
+[Local wiki closeout](../reasoning/2026-10-24-local-wiki-untrack-closeout.md).
 
 The implementation rule favors deletion, reuse, standard-library and native
 features, and the smallest working change. Validate trust boundaries and leave

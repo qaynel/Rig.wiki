@@ -37,7 +37,7 @@ Owner rulings in the [verbatim product-first directive](../../reasoning/2026-10-
 | Open source | Source-level matrix with pinned commit, component, licence, adaptation, discard scope, Rig overlap and verifying fixture. Source inspiration alone is labelled as such. |
 | Trust and review | One Gate 1 key; signed oracle stays frozen. A review authorization is consumed only by positive evidence of a completed verdict. Existing implementation remains locally green and uncommitted. |
 | Release | 6.0.0 QA/CI work remains separate; no expansion claim changes the exact-QA-commit automated promotion gate. |
-| Current authorization | Planning and read-only source research only. No new implementation, commit, push, deploy, external review, paid model call or execution of untrusted upstream code. |
+| Current authorization | Owner authorises implementation, local independent agent review, verification and cleanup ([directive](../../reasoning/2026-10-24-ai-sdlc-readiness-owner-directive.md)). Protected acceptance stays unchanged. Commit, push, publication and production remain unauthorised. |
 
 ## Engineering choices for the proposed design
 

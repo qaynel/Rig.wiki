@@ -1,18 +1,19 @@
 ---
 status: current
-checked: 2026-10-23
+checked: 2026-10-24
 owner: rig-product-design
 ---
 
-# Rig AI-SDLC harness — planning package
+# Rig AI-SDLC harness — contract, design and implementation
 
-Design, architecture and scope only. Authored 2026-10-23 under the owner's
+Contract, editable technical design and local implementation record. Originally authored 2026-10-23 under the owner's
 stop-and-scope directive, then revised under the
 [product-first directive](../../reasoning/2026-10-23-ai-sdlc-product-first-owner-directive.md)
 and the [final-definition directive](../../reasoning/2026-10-24-final-product-definition-owner-directive.md).
 The named decisions in that directive are approved; the expanded architecture
-and acceptance package is a proposed design. Every component states what is
-implemented, partial or proposed. New implementation remains paused.
+and acceptance package is a proposed design. Bounded implementation has since
+landed in the working tree, but the public product is incomplete and
+unpublished. Current counts and remaining boundaries are recorded in the [deployment tracker](23-deployment-tracker.md); the [prepared amendment](22-oracle-amendment-request.md) is unapplied. Exact source inheritance is in the reuse ledger below.
 The [offline-search owner ruling](../../reasoning/2026-10-24-offline-semantic-search-owner-decision.md)
 requires packaged local meaning-based memory search in the public release.
 The 84-row contract includes its offline install and upgrade checks and the
@@ -20,8 +21,9 @@ owner's frozen token-efficiency obligations (R080–R084). The owner
 then approved the direction and authorised bounded Gate 1 preparation; that work
 is done. The proving tests exist in `tests/ai-sdlc/`, the traceability validator
 ships in the install baseline, and the signer selects this programme under the
-existing key. The package is ready to sign — see
-[signing instructions](../../gate1/ai-sdlc/signing-instructions.md).
+existing key. The new programme contract is signed; the separate 6.0.0 oracle remains
+protected and untouched. See [signing instructions](../../gate1/ai-sdlc/signing-instructions.md)
+for the recorded ceremony and status commands.
 
 ## Read in this order
 

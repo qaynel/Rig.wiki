@@ -60,8 +60,9 @@ Updated in the same change: the three root READMEs, `AGENTS.md`, `CLAUDE.md`,
 `GEMINI.md`, the six byte-checked host rule copies, current code/test source
 comments, the secret-hygiene test's Gate 1 path, current subordinate specs, and
 the then-editable `docs/superpowers/` spec-gate plan. That superseded plan was
-removed during the 6.0.0 cleanup; [the retirement map](../../docs/superpowers/README.md)
-names its current authorities and checks.
+removed during the 6.0.0 cleanup; [the retirement map](../archive/imported-docs/superpowers/README.md)
+names its current authorities and checks. The plan itself now lives only in the
+local wiki, under `wiki/archive/imported-docs/`.
 
 Nothing in `scripts/` or `package.json` hardcodes the old paths.
 

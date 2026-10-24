@@ -4,89 +4,54 @@ checked: 2026-10-24
 owner: rig-product-design
 ---
 
-# Source-level open-source inheritance plan
+# Source inheritance and retained owners
 
-This is a **planning decision**, not a claim that uncommitted source has been imported. All pins below were inspected read-only. Before implementation, verify the pin, its file and licence again, retain attribution and licence notices for adapted code, and test the actual port. Existing Rig machinery remains the integration point. A similar design without a source-level adaptation is labelled *pattern*, not reuse.
+Actual source reuse is mandatory; a similar home-grown design does not count.
+These ports are present locally, with immutable pins and runnable checks. Their
+presence does not certify the uncommitted candidate or public release.
 
-Read-only recheck on 2026-10-24 found the selected local clone HEADs equal
-the seven full revisions cited below. Their repository `LICENSE` files match
-the Apache-2.0/MIT families shown in the matrix. This does not clear a future
-port's bundled files or transitive dependencies; each adopted source slice
-still needs its own notice and security audit.
+## Adopted source and assets
 
-| Rig capability | Candidate at pinned commit | Reusable component | Licence | Integration method / decision | Keep | Discard | Native Rig overlap | Verification | Why reuse / maintenance and security |
-|---|---|---|---|---|---|---|---|---|---|
-| 8 KB active context | [Claude-Mem `dcb28a7`](https://github.com/thedotmack/claude-mem/blob/dcb28a768c6be4b8e451843210558275caa8ec44/src/services/context/ContextBudget.ts) | `fitContextToBudget` render/measure/drop-whole-item loop | Apache-2.0; preserve notice | **Selective source port** TS→Node; adapt bytes instead of characters | Deterministic priority packing, source pointers | Worker, per-tool LLM writes, 10k-character cap | Existing wiki index; proposed ledger | Multibyte ≤8,192-byte and overflow-retrieval fixtures | Tested algorithm is smaller than writing a new allocator; narrow port avoids worker credentials/dependencies. |
-| Scoped memory retrieval | [Claude-Mem `dcb28a7`](https://github.com/thedotmack/claude-mem/blob/dcb28a768c6be4b8e451843210558275caa8ec44/src/services/worker/search/SearchOrchestrator.ts), [hybrid strategy](https://github.com/thedotmack/claude-mem/blob/dcb28a768c6be4b8e451843210558275caa8ec44/src/services/worker/search/strategies/HybridSearchStrategy.ts) | Lexical/semantic candidate merge, unavailable-store fallback | Apache-2.0; preserve notice | **Selective algorithm adaptation** around the shipped local engine | Ranked scope-aware results and cited failure fallback | Chroma/SQLite worker stack | `scripts/wiki-query.js` lexical path | Paraphrase, stale, corrupt-model and network-denied fixtures with source IDs | Reuses merge behavior without a provider service. |
-| Offline semantic engine candidate | [Transformers.js v3.8.0 `bf09aaf`](https://github.com/huggingface/transformers.js/tree/bf09aaf5ce0dba9b8819eab1fe10cafcc173450c), [environment controls](https://github.com/huggingface/transformers.js/blob/bf09aaf5ce0dba9b8819eab1fe10cafcc173450c/src/env.js); [Xenova/all-MiniLM-L6-v2 `751bff3`](https://huggingface.co/Xenova/all-MiniLM-L6-v2/tree/751bff37182d3f1213fa05d7196b954e230abad9) | Local feature-extraction pipeline, tokenizer and quantized ONNX model; deny remote models and use bundled local paths | Apache-2.0 for package/model; verify transitive notices | **Pinned dependency and model-asset candidate**, subject to clean-install proof | Required offline meaning-based indexing/query with cited source mapping | Remote model fetch, provider APIs and unrelated pipeline features | WP03 local retrieval; WP10 packaging/index revision | PT-052,PT-068,PT-077–PT-079; real-download network-denied install, no shared-word paraphrase, zero remote calls, corrupt assets and upgrade | Quantized ONNX weights are about 23 MB before tokenizer/runtime; package has native `onnxruntime-node` and `sharp` dependencies. Measure full artifact and prove each claimed platform before selection. |
-| Trusted context injection | [Hermes `748c79a`](https://github.com/NousResearch/hermes-agent/blob/748c79a1c6873124d84071cdabb4062a75913e1f/agent/memory_context.py) | `sanitize_context`, `_drop_repeated_recall_lines`, `build_memory_context_block` | MIT; preserve notice | **Selective source port** Python→Node | Citation fence and repeat suppression | Hermes runtime/provider clients | Rig's untrusted-repository-content rule | Adversarial recalled instruction stays inert; citation retained | Source is a small isolated seam; port review is tractable. |
-| Memory lifecycle | [Hermes `748c79a`](https://github.com/NousResearch/hermes-agent/blob/748c79a1c6873124d84071cdabb4062a75913e1f/agent/memory_provider.py) | `prefetch`, `on_pre_compress`, `on_session_end` interface | MIT | **Adapter pattern**, no copied runtime | Bounded phase hooks | Daemon and provider implementation | Rig transitions and wiki trace cadence | Interrupt/restart without lost or duplicate records | Hook seams avoid a new always-on service; maintenance stays with Rig phases. |
-| Portable skills / progressive loading | [Agent Skills `69ef37e`](https://github.com/agentskills/agentskills/blob/69ef37e9424c0a7ea9dd2293b559e43ec8176379/docs/specification.mdx); [DeepAgents `0f7ddb4`](https://github.com/langchain-ai/deepagents/blob/0f7ddb463fc6a0164756a98eed9ccb6f590cf797/libs/deepagents/deepagents/middleware/skills.py) | `SKILL.md` metadata and on-demand body loading | Apache-2.0 spec; MIT middleware | **Standards conformance + adapter pattern** | Portable folder and progressive disclosure | Competing Python skills runtime | Rig corpus/router/catalogue | Export spec check; only relevant skill loads | Interoperable format avoids proprietary skill transfer; no new execution surface. |
-| Model choice and child context | [Superpowers `2ce8aa1`](https://github.com/obra/superpowers/blob/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/subagent-driven-development/SKILL.md); [DeepAgents `0f7ddb4`](https://github.com/langchain-ai/deepagents/blob/0f7ddb463fc6a0164756a98eed9ccb6f590cf797/libs/deepagents/deepagents/middleware/subagents.py) | Script/cheap/strong task choice; `_EXCLUDED_STATE_KEYS` | MIT both | **Selective skill adaptation + context allowlist port** | Budgeted host-native delegation, private-state exclusion | New dispatcher/Python middleware | `rig-execution`, host subagents | Child prompt, cost/escalation, collision and secret-exclusion fixtures | Existing host execution remains authoritative; isolated source rule reduces leakage. |
-| Child context budget | [Hermes `748c79a`](https://github.com/NousResearch/hermes-agent/blob/748c79a1c6873124d84071cdabb4062a75913e1f/tools/budget_config.py) | `budget_for_context_window` | MIT; preserve notice | **Selective algorithm port** | Window-relative ceiling plus Rig hard cap | Hermes delegate runtime | Existing `--interim` review path | Small/large-window, retry-cap fixtures | Source formula is bounded and inspectable; no runtime dependency. |
-| Test-driven execution and verification | [Superpowers `2ce8aa1`](https://github.com/obra/superpowers/blob/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/test-driven-development/SKILL.md), [verification](https://github.com/obra/superpowers/blob/2ce8aa15d05bd57213e6f746f953aafb7ded7a8b/skills/verification-before-completion/SKILL.md) | Red/green/refactor; fresh command output before completion | MIT | **Selective instruction adaptation** | Existing Rig signed oracle and command evidence | Alternate gate/freeze model | `rig-tdd`, `npm test`, review receipts | One full-journey replay; frozen cases unchanged | Upstream practice improves skill text without duplicating gate code. |
-| Review continuity | [Open-Code-Review `375f64c`](https://github.com/alibaba/open-code-review/blob/375f64cd6f67a48a135da83cfcf59c52669a09cb/internal/session/compare.go) | `findingKey` normalises evidence, omits line drift | Apache-2.0; attribution in source | **Already adapted**, locally uncommitted | Stable finding class | Go runtime | `scripts/review-receipt.js` positive-evidence state machine | 49 focused tests; full gate passed locally, rerun later | Small proven matching seam; no third-party executor. |
-| Candidate learning and replay | [Harness² `1cfe254`](https://github.com/google-research/harness2/blob/1cfe254e8d25b15f37048c3730134686abe60335/harness2/core/library.py), [selection](https://github.com/google-research/harness2/blob/1cfe254e8d25b15f37048c3730134686abe60335/harness2/core/selection.py) | Cue/lesson/evidence library; candidate comparison | Apache-2.0 main; `third_party/wb_runner` has separate territorial terms | **Pattern only; investigate narrow port** | Evidence-backed candidates, negative outcomes, baseline/abstain | Bundled runner, selector lacking baseline, improver-writable guard | Existing review finding history and signed oracle | Historical replay; reject fabricated pass and guard edit | Its schema guides tasks, but actual source reuse waits for an isolated safe component. |
-| Session summarisation / trace compaction | [DeepAgents `0f7ddb4`](https://github.com/langchain-ai/deepagents/blob/0f7ddb463fc6a0164756a98eed9ccb6f590cf797/libs/deepagents/deepagents/middleware/summarization.py) | Offload old context to a retrievable summary | MIT | **Adapter pattern**, no Python code copied | Trigger and source-pointer shape | Python middleware and automatic model call | Wiki index/trace frontmatter | Before/after fidelity manifest and cold lookup | Proven offload seam, local deterministic implementation protects immutable sources. |
-| Profile/workflow portability | [Agent Skills `69ef37e`](https://github.com/agentskills/agentskills/blob/69ef37e9424c0a7ea9dd2293b559e43ec8176379/docs/specification.mdx) | Standard skill directory/frontmatter | Apache-2.0 spec | **Standards conformance** | Portable skill export | Claim that skill files carry all personal memory | Rig onboarding graft; new profile data schema | Fresh-repo round-trip and hostile import | Standard format reduces migration cost; profile data still needs scoped validation. |
+| Capability | Exact source and pin | Keep / adaptation / discard | Licence, integration and verification |
+|---|---|---|---|
+| Static inference | [Model2Vec model.py](https://github.com/MinishLab/model2vec/blob/40deb6bbb023f9bb1e9c2c9e6b089164ebafc0fd/model2vec/model.py), StaticModel.tokenize / _encode_batch | Port unknown-ID removal, token mean pooling and L2 normalization to JS and the shipped row-quantized table. Discard Python/numpy runtime, downloads and unrelated operations. | MIT, full notice in baseline UPSTREAM-NOTICES.md; exact source digest in model.json; known-vector and offline memory checks. |
+| Tokenization | [easy-bert](https://github.com/robrua/easy-bert/tree/c6b893090e13e6a86174b31323169fbb08ff5c89), BasicTokenizer.tokenize / WordpieceTokenizer.splitToken | Port Unicode cleanup, punctuation/CJK boundaries, accent folding, greedy continuation and 200-character unknown-token ceiling. Java character APIs become Node Unicode categories; discard Java/TensorFlow runtime. | MIT, full notice and source file digests; known-token, unknown/overlong input and normalized-vector checks in tests/ai-sdlc-source-reuse.test.js. |
+| Model and vocabulary | [potion-base-2M](https://huggingface.co/minishlab/potion-base-2M), model2vec static distillation of BGE | Adopt weights/vocabulary, per-row int8 form; 2,007,904-byte weights and 219,690-byte vocabulary; no first-run fetch. | MIT text beside assets. Every asset has size/digest; model revision content-addresses weights/tokenizer/runtime. Integrity, cache and installed-runtime checks. Asset adoption is distinct from source-code reuse above. |
+| Child-context exclusion | [DeepAgents subagents.py](https://github.com/langchain-ai/deepagents/blob/0f7ddb463fc6a0164756a98eed9ccb6f590cf797/libs/deepagents/deepagents/middleware/subagents.py), _EXCLUDED_STATE_KEYS / non-fork state filtering | Port explicit/private state exclusion to scoped worker JSON; extend recursively. Discard LangGraph, parent messages, reducers, fork runtime and tools. | MIT full notice/pin in workers.js; nested-context, artifact/private-state and process-race checks. |
+| Bounded execution | [Hermes iteration_budget.py](https://github.com/NousResearch/hermes-agent/blob/748c79a1c6873124d84071cdabb4062a75913e1f/agent/iteration_budget.py), IterationBudget.consume | Port locked check-and-consume before attempts to durable spend units. Keep failed/unknown charges; discard Python threads, refunds and agent runtime. | MIT full notice/pin in model-routing.js; actual attempts, exhaustion, escalation and contention. One unit means a bounded call, not an invented monetary price. |
+| Review continuity | [Open-Code-Review compare.go](https://github.com/alibaba/open-code-review/blob/375f64cd6f67a48a135da83cfcf59c52669a09cb/internal/session/compare.go), finding key | Existing adaptation normalizes evidence without treating line drift as a new finding. Keep one Rig receipt owner; discard Go runtime. | Apache-2.0 attribution in scripts/review-receipt.js; existing continuity tests. Predates this expansion. |
 
-The matrix distinguishes direct planned source ports, pinned dependency/model adoption, skill instruction adaptation, standards conformance, and patterns that are **not** source reuse. The local semantic engine is mandatory for the public release; this candidate is not yet installed or proven. Verify package and model licences, asset hashes, complete footprint, native compatibility and offline clean-install behavior before adoption.
+Source SHA256s are shipped in model.json: Model2Vec
+`bcec77bda1c8f5e936310a99efcab202f58ea290d5de1b112996cdd49e22ec8e`;
+easy-bert BasicTokenizer
+`5bfc790e4390661cf561c03756ba09e5e3ac5ec221dc9af2c7f279cd5c1b87e9`;
+WordpieceTokenizer
+`bb67e86059c95a2d9be930aa8092004b6c3906079cdd76cef0570ee4b71c9106`.
+The source-reuse tests preserve pins/notices and exercise adapted behavior.
+Upstream source was inspected, not executed as a repository.
 
-## Explicitly screened out of the core
+## Explicitly discarded candidates
 
-- [mem0 `2c81af3`](https://github.com/mem0ai/mem0/blob/2c81af3bbe27d9bccb09c772d583df9e9be72ee5/mem0/memory/main.py): its memory add/extract pipeline assumes providers and its store is not Rig's bounded active projection. **No source reused yet**; its search or consolidation algorithms can be reconsidered only with a narrow, locally testable component and cost/privacy bound. This is not a ban on semantic retrieval.
-- [DSPy `9883039`](https://github.com/stanfordnlp/dspy/blob/98830391be6fbf81523757271432bba1c6c4eb80/dspy/teleprompt/mipro_optimizer_v2.py): scalar-metric multi-trial optimiser is unsuitable for signed acceptance and bounded cost. No core reuse.
-- [meta-harness `8123cca`](https://github.com/stanford-iris-lab/meta-harness/tree/8123ccabe2b19fa1123090b2e5f1bacc20963ce8): proposer/evaluator separation is inadequate for Rig's protected oracle. No runtime reuse.
-- OpenViking AGPL-3.0 and `hermes-agent-self-evolution` without a verified licence: no source inclusion. Full Hermes agent is MIT and is separately assessed above.
+The technical source selection is editable; signed behavior remains mandatory.
+The earlier table incorrectly described every candidate as a required port.
+These are keep/discard decisions, not claims of reuse:
 
-No upstream repository was executed. Planned ports add attribution and tests before landing; Python services and paid providers are not runtime requirements. If local semantic assets fail, retrieval degrades to cited lexical results with an explicit failed-capability report; that fallback cannot pass the public-release gate. Source pins are review inputs, not proof that upstream code is safe to execute.
+- Claude-Mem `dcb28a768c6be4b8e451843210558275caa8ec44` reduces character/provider/session context. Rig retains its existing UTF-8 byte cap, whole records and retrievable pointers: transplanting provider/session policy would change source retention. Its worker/search framework is unnecessary alongside the adopted local static engine and cited lexical fallback. No Claude-Mem source is claimed.
+- Hermes `748c79a1c6873124d84071cdabb4062a75913e1f` memory fence/stream scrubber transforms provider output. Rig retains recalled text as inert cited data; rewriting source records damages provenance. The actual budget source port above replaces the earlier window-formula candidate with a real spending bound.
+- DeepAgents summarization is a pattern only: its automatic model call conflicts with free local upkeep. Retain immutable traces, source maps and deterministic fidelity checks; no Python offload source claimed.
+- Harness² `1cfe254e8d25b15f37048c3730134686abe60335` is a research pattern, not the selected executor. Its scalar selector/runner is unsuitable for the protected oracle, and third_party/wb_runner has separate terms. Actual local replay reuses Rig's journal, source digest and review evidence. No Harness² source or bundled runner is included.
+- Agent Skills `69ef37e9424c0a7ea9dd2293b559e43ec8176379` supplies format conformance; Superpowers `2ce8aa15d05bd57213e6f746f953aafb7ded7a8b` supplies instruction provenance for existing Rig skills. Neither is described as a newly copied runtime.
+- Transformers.js/MiniLM was rejected for complete installed footprint and native/transitive runtime cost. mem0, DSPy, meta-harness and OpenViking add provider, optimizer, authority or licensing scope absent from the requirement.
 
-## Simplification and expected impact
+## Product and evidence boundary
 
-Reuse current `rig-grilling`, `rig-product-design`, `rig-tdd`, `rig-execution`, onboarding graft, `wiki-query`, wiki index builder, Gate 1 signing, review receipts and exact-commit release checks. The proposed work joins their transitions and fills missing memory, resume, routing and learning seams; it does not add a second skill catalogue, agent loop, evaluator or signing authority. The old memory-only `design.md` and the stale three-commit recipe are historical pointers, not parallel specifications. After implementation, compact superseded design prose and progress traces through the fidelity-checked wiki lifecycle rather than deleting source reasoning now.
+The complete kit ships inert; the host agent chooses the graft. Bootstrap
+projection, journalled removal, the trust-root verifier, wiki indexing, signing
+and host-native execution remain their existing owners. Source ports replace
+small algorithms, without a parallel agent loop, vector service, signer or
+catalogue. Rig's MIT text, upstream notices and model licence ship with the
+archive and its per-file digest manifest.
 
-Expected default runtime impact includes the local model, tokenizer, inference runtime and index, in addition to small Node modules and skill/routing edits. The pinned Transformers.js/model combination has now been measured rather than assumed, in an isolated temporary directory with no repository change ([measurement](../../reasoning/2026-10-24-offline-embedding-footprint-measurement.md)). Installing the package costs 380 MB, of which 210 MB is three platforms of `onnxruntime-node` binaries, and it hard-imports `sharp` — pulling a mandatory LGPL-3.0-or-later `libvips` into a product that never touches an image. Neither import can be pruned. The same model run through `onnxruntime-web`'s WASM backend reproduced the recall result to three decimals at **35 MB total**, MIT and Apache-2.0 only, with no native binaries, no platform matrix, 135 ms load, 7.3 ms per embedding and zero network calls under instrumented denial. The engineering recommendation is therefore the WASM route with pinned asset digests; the full package route is rejected on size, licence and platform grounds. Linux and Windows behaviour, threadless-WASM degradation, realistic corpus recall and alternative open-weight model families (including Chinese ecosystems, which the owner put in scope) remain unmeasured. Each selective port replaces the corresponding planned custom algorithm rather than sitting beside it. Source security review checks prompt injection, secrets, subprocess behavior and licence notices at the narrow integration boundary.
-
-## Capability-by-capability inheritance decision
-
-The source rows above are the exact pinned implementation candidates. This
-mapping closes the gap between those rows and **every** capability in the
-product inventory. `None` is deliberate reuse of Rig's current owner or native
-host behavior, not a missing research task. Package IDs are in the [delivery
-plan](19-work-packages-and-public-roadmap.md). A port is only accepted after
-its own fixture proves it smaller and safer than a local implementation.
-
-| Capability | Inherit or retain | Integration/impact and verification |
-|---|---|---|
-| C1 active view | Selective Claude-Mem budget-loop port, Apache-2.0 notice | WP03 replaces a planned custom allocator; no worker dependency; PT-047/048 multibyte and source-ID tests. |
-| C2 profile | Agent Skills spec conformance for portable skills; Rig data schema for preferences | WP04 adds small validated data adapter, no second catalogue; PT-054/055 round trip and hostile import. |
-| C3 onboarding | Existing Rig bootstrap/graft | WP04 extends import branch only; PT-001–005 and fresh-install regression. |
-| C4 discovery | Existing `rig-grilling`; selective Superpowers instruction adaptation if it closes a measured gap | WP01 changes phase text and graph artifacts, no competing discovery runtime; PT-006–014. |
-| C5 design | Existing `rig-product-design`; source comparison from pinned matrix | WP01 uses current code seams; PT-019–022. |
-| C6 scope | Existing phase skills plus package-graph contract; no selected external engine | WP02 adds bounded work record; PT-013/023 and orphan-package audit. |
-| C7 oracle | Existing Gate 1 signer/trust root; no upstream signer | WP01 extends manifest selection under owner review; PT-015–018 and old-oracle regression. |
-| C8 execution | Host-native worker facility, Superpowers task instruction, DeepAgents context exclusion and Hermes budget formula | WP05/06 add only routing brief and ownership guard; PT-025–031, secret/collision checks. |
-| C9 review | Existing Rig wrapper; narrow Open-Code-Review finding-key adaptation already local | WP07 preserves one reviewer and receipt owner; PT-034–037 and carried-finding fixture. |
-| C10 delivery | Existing Rig CI/release policy; no upstream pipeline copied | WP07/11 attach exact-candidate evidence; PT-033,043–046,071/072. |
-| C11 knowledge | Existing wiki generator/query, DeepAgents summarization trigger as pattern only | WP08 keeps immutable source bodies; PT-038/039,056–058. |
-| C12 preflight | Existing Rig phase gates plus deterministic local check | WP02 one transition contract, no external framework; PT-024. |
-| C13 recurrence | Existing review finding history, Harness² candidate/evaluation pattern only | WP09 adds bounded replay and abstention; PT-059–061. No unsafe selector port. |
-| C14 improvement | Existing owner key and protected policy; Harness² pattern only | WP09 keeps evaluator outside improver write set; PT-062–064. |
-| C15 resume | Existing review attempt state machine generalized at phase seam; Hermes lifecycle hooks as adapter pattern | WP02/08 use atomic records; PT-040–042. |
-| C16 cost routing | Host inventory, Superpowers model-choice instruction and Hermes child-budget port | WP05 no provider SDK; PT-025–027,065. |
-| C17 trust | Existing Rig one-key gate, spawn guard and secret checks | WP01/07 verify hardware and protected write paths; PT-016–018,046,067. |
-| C18 overlap | Existing onboarding inventory with new one-owner assertion | WP04 no second skill tree; PT-003. |
-| C19 scoped retrieval | Pinned Transformers.js/local model candidate, existing `wiki-query`, narrow Claude-Mem hybrid merge and Hermes injection fence | WP03/WP10 required offline semantic engine, cited lexical failure fallback, packaged assets and index migration; PT-049–053,068,077–079. No provider or Chroma worker. |
-| C20 retention | Existing wiki index and immutable trace format; DeepAgents offload trigger as pattern | WP08 local fidelity map; PT-056–058. |
-| C21 hardware key | Existing SSH `-Y` sign/verify, no imported signing package | WP01 real-device verification; PT-017/018. |
-| C22 source inheritance | This pinned matrix and narrow-port audit; no upstream runtime | Each adopted row requires licence, attribution, source checksum, security review and fixture; PT-021/022. |
-
-The inherited source footprint is intentionally narrow: a UTF-8 budget loop,
-context fence, child-context exclusion/budget logic and selected skill
-instructions are plausible code or text ports; other candidates supply
-contracts or research only. No claim of actual reuse is made until a port lands
-with its original licence notice, pinned source link, exact changed lines and
-port-specific test. Expected maintenance is localized to those seams and
-their fixtures. The required local semantic engine is the sole proposed new
-mandatory dependency family; accept its exact package/model pins only after
-the offline, licence, integrity, size and platform gates pass.
+Local inclusion/inference checks are not hosted platform execution, a published
+real download or human-presence authentication. Those remain release evidence.
+Cited lexical fallback never proves the required semantic capability.

@@ -74,3 +74,15 @@ protected set, digests and ceremony.
 [One-lock decision](../archive/2026-08/gate-model-and-the-one-lock.md) ·
 [signature-UX design](../reasoning/2026-09-04-structural-workflow-fix-design.md) ·
 [decision index](../index/decisions.md)
+
+The [readiness remediation](../reasoning/2026-10-24-ai-sdlc-readiness-remediation-start.md) starts independent review and fresh verification; signatures remain intact. Owner amendment is needed for hardware-only signing and name-only release assertions. No deployment readiness is claimed.
+
+The [security checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-security-checkpoint.md) records eighteen independently found defects, active repairs, and the additional protected replay/publication contradictions.
+
+The [current owner directive](../reasoning/2026-10-24-ai-sdlc-readiness-owner-directive.md) authorises implementation, independent subagents, verification and cleanup before deployment, while preserving acceptance tests.
+
+The [baseline and relocation checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-baseline-and-relocation.md) records the completed quiet-machine baseline and preserved handoff. The [live tracker](../specs/ai-sdlc-harness/23-deployment-tracker.md) owns current readiness; the [amendment request](../specs/ai-sdlc-harness/22-oracle-amendment-request.md) remains unapplied.
+
+The [integration checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-integration-checkpoint.md) records complete kit staging, genuine inference/source adaptations, memory preservation and independent rereview. Four protected assertions remain red; no final readiness claim is made.
+
+The [rereview checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-rereview-checkpoint.md) records the further evidence-lineage repairs and the stale-lease fixture conflict.
