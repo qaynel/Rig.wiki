@@ -6,6 +6,8 @@ This page is generated from current reasoning traces. Read the linked trace for 
 
 ## Current
 
+- **2026-10-24 — [2026-10-24-wiki-local-only](reasoning/2026-10-24-wiki-local-only.md)**: The project wiki is local and on the GitHub Wiki tab; git tracks only the Gate 1 oracle.
+- **2026-10-24 — [2026-10-24-v6-release-tag-and-wiki-closeout](reasoning/2026-10-24-v6-release-tag-and-wiki-closeout.md)**: v6.0.0 is tagged and published; GitHub issues are closed; the wiki records the shipped release instead of remaining QA steps.
 - **2026-10-24 — [2026-10-24-ship-the-kit-agent-decides-owner-decision](reasoning/2026-10-24-ship-the-kit-agent-decides-owner-decision.md)**: Owner rejected the install-scope question outright — Rig is a starter pack thrown at the user's agent, which decides what to onboard. Offline search ships included and described. Separately, publishing must require real authentication covering principal and key, implemented completely, with no secret written anywhere that reaches git.
 - **2026-10-24 — [2026-10-24-product-first-wiki-validation-checkpoint](reasoning/2026-10-24-product-first-wiki-validation-checkpoint.md)**: Generated wiki index and budget now pass after compacting the decision-index reference; lint is still running.
 - **2026-10-24 — [2026-10-24-product-first-sow-architecture-progress](reasoning/2026-10-24-product-first-sow-architecture-progress.md)**: Product-first SOW now describes the full journey, 8 KB active view over richer memory, adaptive routing, learned checks, trace retention and hardware signing; reuse matrix and end-to-end verification remain in flight.

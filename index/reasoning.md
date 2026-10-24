@@ -6,7 +6,10 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 
 | Date | State | Trace | Topics | Decisions | Tags |
 | --- | --- | --- | --- | --- | --- |
+| 2026-10-24 | current | [2026-10-24-wiki-local-only](../reasoning/2026-10-24-wiki-local-only.md) | — | — | — |
+| 2026-10-24 | current → 2026-10-24-qa-closeout-issue-attachment | [2026-10-24-v6-release-tag-and-wiki-closeout](../reasoning/2026-10-24-v6-release-tag-and-wiki-closeout.md) | delivery-plan, distribution-and-release | [] | — |
 | 2026-10-24 | current | [2026-10-24-ship-the-kit-agent-decides-owner-decision](../reasoning/2026-10-24-ship-the-kit-agent-decides-owner-decision.md) | product-direction, onboarding, distribution-and-release, gate1-signing | ship every capability advertised and let the host agent graft; release approval needs real authentication with no secret leakage | owner-decision, onboarding, install-scope, release-authorisation |
+| 2026-10-24 | superseded | [2026-10-24-qa-closeout-issue-attachment](../reasoning/2026-10-24-qa-closeout-issue-attachment.md) | delivery-plan | [] | — |
 | 2026-10-24 | current | [2026-10-24-product-first-wiki-validation-checkpoint](../reasoning/2026-10-24-product-first-wiki-validation-checkpoint.md) | what-rig-is | — | — |
 | 2026-10-24 | current | [2026-10-24-product-first-sow-architecture-progress](../reasoning/2026-10-24-product-first-sow-architecture-progress.md) | what-rig-is | — | — |
 | 2026-10-24 | current | [2026-10-24-product-first-source-and-journey-checkpoint](../reasoning/2026-10-24-product-first-source-and-journey-checkpoint.md) | what-rig-is, agent-working-conventions | — | — |
@@ -417,4 +420,6 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-08-31 | current | [2026-08-31-path-b-follow-up-decisions](../reasoning/2026-08-31-path-b-follow-up-decisions.md) | onboarding-flow, what-rig-is | — | interdependency |
 | 2026-08-31 | historical | [2026-08-31-path-b-adapt-scope](../reasoning/2026-08-31-path-b-adapt-scope.md) | onboarding-flow, what-rig-is | — | interdependency, trap |
 | 2026-08-30 | current | [2026-08-30-rig-product-vision-and-tiered-adaptive-install](../reasoning/2026-08-30-rig-product-vision-and-tiered-adaptive-install.md) | what-rig-is, onboarding-flow, distribution-and-release | — | interdependency |
+| 2026-08-30 | historical → wiki/status.md | [2026-08-30-generated-wiki-summary-design](../reasoning/2026-08-30-generated-wiki-summary-design.md) | agent-working-conventions | — | interdependency |
+| 2026-08-30 | historical | [2026-08-30-development-process-handoff](../reasoning/2026-08-30-development-process-handoff.md) | gate1-signing, agent-working-conventions, testing-strategy | — | interdependency |
 | 2026-08-21 | historical | [2026-08-21-d24-owner-approval](../reasoning/2026-08-21-d24-owner-approval.md) | the-two-gates, authored-service-gate, delivery-plan, distribution-and-release, gate1-signing | D24 | — |
