@@ -6,10 +6,14 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 
 | Date | State | Trace | Topics | Decisions | Tags |
 | --- | --- | --- | --- | --- | --- |
-| 2026-10-24 | current | [2026-10-24-wiki-local-only](../reasoning/2026-10-24-wiki-local-only.md) | — | — | — |
+| 2026-10-24 | current | [2026-10-24-wiki-local-only](../reasoning/2026-10-24-wiki-local-only.md) | agent-working-conventions | — | — |
 | 2026-10-24 | current → 2026-10-24-qa-closeout-issue-attachment | [2026-10-24-v6-release-tag-and-wiki-closeout](../reasoning/2026-10-24-v6-release-tag-and-wiki-closeout.md) | delivery-plan, distribution-and-release | [] | — |
 | 2026-10-24 | current | [2026-10-24-ship-the-kit-agent-decides-owner-decision](../reasoning/2026-10-24-ship-the-kit-agent-decides-owner-decision.md) | product-direction, onboarding, distribution-and-release, gate1-signing | ship every capability advertised and let the host agent graft; release approval needs real authentication with no secret leakage | owner-decision, onboarding, install-scope, release-authorisation |
+| 2026-10-24 | current | [2026-10-24-shell-backtick-command-substitution](../reasoning/2026-10-24-shell-backtick-command-substitution.md) | agent-working-conventions | — | trap |
+| 2026-10-24 | current | [2026-10-24-second-round-design-review](../reasoning/2026-10-24-second-round-design-review.md) | ai-sdlc-harness, the-two-gates, onboarding-flow, corpus-migration | — | — |
 | 2026-10-24 | superseded | [2026-10-24-qa-closeout-issue-attachment](../reasoning/2026-10-24-qa-closeout-issue-attachment.md) | delivery-plan | [] | — |
+| 2026-10-24 | current | [2026-10-24-qa-automation-loop-in-progress](../reasoning/2026-10-24-qa-automation-loop-in-progress.md) | distribution-and-release | — | qa, review, checkpoint |
+| 2026-10-24 | current | [2026-10-24-protected-signoff-amendment-owner-approval](../reasoning/2026-10-24-protected-signoff-amendment-owner-approval.md) | gate1-signing, user-presence-approvals, the-two-gates | — | — |
 | 2026-10-24 | current | [2026-10-24-product-first-wiki-validation-checkpoint](../reasoning/2026-10-24-product-first-wiki-validation-checkpoint.md) | what-rig-is | — | — |
 | 2026-10-24 | current | [2026-10-24-product-first-sow-architecture-progress](../reasoning/2026-10-24-product-first-sow-architecture-progress.md) | what-rig-is | — | — |
 | 2026-10-24 | current | [2026-10-24-product-first-source-and-journey-checkpoint](../reasoning/2026-10-24-product-first-source-and-journey-checkpoint.md) | what-rig-is, agent-working-conventions | — | — |
@@ -22,7 +26,9 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-10-24 | current → 2026-10-24-final-product-coverage-refinement.md | [2026-10-24-offline-semantic-search-owner-decision](../reasoning/2026-10-24-offline-semantic-search-owner-decision.md) | what-rig-is, onboarding-flow, the-two-gates, agent-working-conventions | NS-20 | product-definition, memory, offline |
 | 2026-10-24 | current | [2026-10-24-offline-embedding-footprint-measurement](../reasoning/2026-10-24-offline-embedding-footprint-measurement.md) | what-rig-is | NS-20, NS-23 | measurement, open-source, semantic-search |
 | 2026-10-24 | current | [2026-10-24-local-wiki-untrack-closeout](../reasoning/2026-10-24-local-wiki-untrack-closeout.md) | wiki, distribution | — | — |
+| 2026-10-24 | current | [2026-10-24-implementation-handoff-plan](../reasoning/2026-10-24-implementation-handoff-plan.md) | ai-sdlc-harness, the-two-gates, onboarding-flow, corpus-migration | — | — |
 | 2026-10-24 | current → 2026-09-02-gate1-human-presence-what-is-checkable | [2026-10-24-human-authentication-owner-decision](../reasoning/2026-10-24-human-authentication-owner-decision.md) | gate1-signing, the-two-gates | human authentication need not be hardware-backed; any agent-defeating prompt qualifies | owner-decision, security, human-presence, unfreeze-needed |
+| 2026-10-24 | current | [2026-10-24-host-directory-break-relocation-audit](../reasoning/2026-10-24-host-directory-break-relocation-audit.md) | host-and-ci-coverage, graft-mechanics, the-overhaul | — | rejected, cleanup |
 | 2026-10-24 | current | [2026-10-24-gate1-preparation-validator-checkpoint](../reasoning/2026-10-24-gate1-preparation-validator-checkpoint.md) | what-rig-is, the-two-gates, agent-working-conventions | NS-21, NS-22 | checkpoint, traceability, gate1 |
 | 2026-10-24 | current → 2026-10-24-gate1-preparation-validator-checkpoint.md | [2026-10-24-gate1-preparation-signer-checkpoint](../reasoning/2026-10-24-gate1-preparation-signer-checkpoint.md) | the-two-gates, what-rig-is | NS-21, NS-22 | checkpoint, gate1, signing |
 | 2026-10-24 | current | [2026-10-24-gate1-preparation-owner-authorisation](../reasoning/2026-10-24-gate1-preparation-owner-authorisation.md) | what-rig-is, the-two-gates, agent-working-conventions, onboarding-flow | NS-21, NS-22, NS-23 | authorisation, traceability, gate1, open-source |
@@ -33,6 +39,8 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-10-24 | historical → 2026-10-24-final-product-traceability-validation.md | [2026-10-24-final-product-coverage-refinement](../reasoning/2026-10-24-final-product-coverage-refinement.md) | what-rig-is, the-two-gates, agent-working-conventions, onboarding-flow | — | progress, traceability, handoff |
 | 2026-10-24 | historical | [2026-10-24-final-product-contract-checkpoint](../reasoning/2026-10-24-final-product-contract-checkpoint.md) | what-rig-is, the-two-gates, agent-working-conventions | — | progress, traceability |
 | 2026-10-24 | historical | [2026-10-24-final-product-architecture-checkpoint](../reasoning/2026-10-24-final-product-architecture-checkpoint.md) | what-rig-is, the-two-gates, agent-working-conventions, onboarding-flow | — | progress, architecture, roadmap |
+| 2026-10-24 | current | [2026-10-24-configurable-user-signoff-owner-directive](../reasoning/2026-10-24-configurable-user-signoff-owner-directive.md) | the-two-gates, onboarding-flow | — | — |
+| 2026-10-24 | current | [2026-10-24-ai-sdlc-verification-and-catalogue-shards](../reasoning/2026-10-24-ai-sdlc-verification-and-catalogue-shards.md) | gate1-signing, host-and-ci-coverage | — | — |
 | 2026-10-24 | current → 2026-10-24-pre-signing-remediation-progress.md | [2026-10-24-ai-sdlc-signing-ready](../reasoning/2026-10-24-ai-sdlc-signing-ready.md) | gate1-signing, the-two-gates, agent-working-conventions | — | gate1, signing, testing |
 | 2026-10-24 | current | [2026-10-24-ai-sdlc-readiness-security-checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-security-checkpoint.md) | distribution-and-release, the-two-gates | — | interdependency |
 | 2026-10-24 | current | [2026-10-24-ai-sdlc-readiness-rereview-checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-rereview-checkpoint.md) | distribution-and-release, the-two-gates | — | interdependency |
@@ -42,6 +50,8 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-10-24 | current | [2026-10-24-ai-sdlc-readiness-baseline-and-relocation](../reasoning/2026-10-24-ai-sdlc-readiness-baseline-and-relocation.md) | distribution-and-release, the-two-gates | — | interdependency |
 | 2026-10-24 | current | [2026-10-24-ai-sdlc-implementation-wave1](../reasoning/2026-10-24-ai-sdlc-implementation-wave1.md) | gate1-signing, the-two-gates, testing-strategy, distribution-and-release, agent-working-conventions | — | implementation, ai-sdlc, offline-search, open-source-inheritance |
 | 2026-10-24 | current | [2026-10-24-ai-sdlc-deployment-handoff](../reasoning/2026-10-24-ai-sdlc-deployment-handoff.md) | testing-strategy, distribution-and-release, agent-working-conventions, gate1-signing | — | handoff, ai-sdlc, deployment-readiness, roadmap |
+| 2026-10-24 | current | [2026-10-24-ai-sdlc-contract-signed](../reasoning/2026-10-24-ai-sdlc-contract-signed.md) | gate1-signing, user-presence-approvals, the-two-gates | — | — |
+| 2026-10-24 | current | [2026-10-24-ai-sdlc-continuation-session-checkpoint](../reasoning/2026-10-24-ai-sdlc-continuation-session-checkpoint.md) | the-two-gates, gate1-signing, host-and-ci-coverage | — | — |
 | 2026-10-24 | current | [2026-10-24-ai-sdlc-completion-fixes](../reasoning/2026-10-24-ai-sdlc-completion-fixes.md) | ai-sdlc-harness, the-two-gates | — | — |
 | 2026-10-23 | current | [2026-10-23-why-the-cycle-runs-in-circles](../reasoning/2026-10-23-why-the-cycle-runs-in-circles.md) | review-receipts, agent-working-conventions | — | — |
 | 2026-10-23 | superseded → 2026-10-23-skill-catalogue-freeze-refresh | [2026-10-23-standalone-task-compatibility](../reasoning/2026-10-23-standalone-task-compatibility.md) | review-receipts, the-overhaul | — | verification, remediation, regression |

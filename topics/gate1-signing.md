@@ -82,3 +82,19 @@ The [applied-amendment checkpoint](../reasoning/2026-10-20-owner-amendment-appli
 confirms the owner applied and signed those exact amended bytes. The amended
 cases and [final-byte full gate](../reasoning/2026-10-20-final-byte-full-gate-green.md)
 pass. A fresh review receipt and exact-QA-commit promotion evidence remain.
+
+The [ai-sdlc continuation checkpoint](../reasoning/2026-10-24-ai-sdlc-continuation-session-checkpoint.md)
+confirms the new ai-sdlc contract signature pins the protected tests as they
+were at signing — the five prepared amendments (hard-refuse publish, executable
+learning fixtures, real-PID reclaim, Secure Enclave key acceptance) were not
+applied to the test files before the ceremony and, by owner decision, batch
+into the next signing session.
+The [verification trace](../reasoning/2026-10-24-ai-sdlc-verification-and-catalogue-shards.md)
+re-checked both signatures and the same five amendments. The staged-kit scan
+exclusion is not required for the current one-router result; it is only the
+way to copy those two documents into the kit as well.
+
+The amended AI-SDLC contract is owner-signed and protected at approved digest
+`44a1d91b56b3c51f8df9fd2af4552eda7ea540ba74e0a1a3b6ac79ac5ae9ff80`. Root
+independently verified principal `gate1-owner` against the current bytes. The
+6.0.0 oracle is unchanged. [Signing trace](../reasoning/2026-10-24-ai-sdlc-contract-signed.md)

@@ -10,7 +10,14 @@ implementation teaches us more. The code must satisfy the frozen oracle.
 
 ## Owner-directed order for the proposed AI-SDLC expansion
 
-The owner settled the future sequence: business requirements, acceptance criteria and manifested tests are reviewed and signed together **before** technical design. The existing Gate 1 signature already excludes technical-design bytes; the router's present order still needs later implementation alignment. Hardware-backed `sk-ssh-ed25519@openssh.com` must be verified through the same key path. Safe memory and local prevention checks can evolve automatically after replay; signed oracle, policy, trust, security and evaluator rules remain protected. These are design requirements, not changes to the currently frozen oracle. [Verbatim directive](../reasoning/2026-10-23-ai-sdlc-product-first-owner-directive.md) · [decision register](../specs/ai-sdlc-harness/09-decision-register.md)
+The owner settled the future sequence: business requirements, acceptance criteria and manifested tests are reviewed and signed together **before** technical design. The existing Gate 1 signature already excludes technical-design bytes; the router's present order still needs later implementation alignment. Safe memory and local prevention checks can evolve automatically after replay; signed oracle, policy, trust, security and evaluator rules remain protected. These are design requirements, not changes to the currently frozen oracle. [Verbatim directive](../reasoning/2026-10-23-ai-sdlc-product-first-owner-directive.md) · [decision register](../specs/ai-sdlc-harness/09-decision-register.md)
+
+The later sign-off directive replaces mandatory hardware signing with a mode the owner chooses at onboarding. A verified signature, a platform prompt, and a written acknowledgement are not the same guarantee. A typed name is not a signature. The signed programme still names one security-key algorithm until the owner applies and re-signs the prepared amendment. [Verbatim directive](../reasoning/2026-10-24-configurable-user-signoff-owner-directive.md)
+
+The amended AI-SDLC contract is owner-signed and protected at approved digest
+`44a1d91b56b3c51f8df9fd2af4552eda7ea540ba74e0a1a3b6ac79ac5ae9ff80`. Root
+independently verified principal `gate1-owner` against the current bytes. The
+6.0.0 oracle is unchanged. [Signing trace](../reasoning/2026-10-24-ai-sdlc-contract-signed.md)
 
 [Acceptance reconciliation checkpoint](../reasoning/2026-10-24-product-first-acceptance-reconciliation-checkpoint.md) records the current planning state and remaining checks.
 

@@ -1,6 +1,7 @@
 ---
 date: 2026-10-24
 status: current
+topics: agent-working-conventions
 summary: The project wiki is local and on the GitHub Wiki tab; git tracks only the Gate 1 oracle.
 ---
 

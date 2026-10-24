@@ -31,6 +31,8 @@ The owner directed a complete agent-led journey from onboarding and intent to si
 
 [Acceptance reconciliation checkpoint](../reasoning/2026-10-24-product-first-acceptance-reconciliation-checkpoint.md) records the current planning state and remaining checks.
 
+When passing shell commands through exec, never put literal backticks inside an argument: in double quotes they can trigger command substitution and run unintended commands. Use a single-quoted fixed-string pattern or separate safe commands. The [shell backtick incident](../reasoning/2026-10-24-shell-backtick-command-substitution.md) records the containment and prevention rule.
+
 The [final-definition owner ruling](../reasoning/2026-10-24-final-product-definition-owner-directive.md)
 requires a deterministic bidirectional graph check before signing and before
 worker dispatch. The [architecture checkpoint](../reasoning/2026-10-24-final-product-architecture-checkpoint.md)

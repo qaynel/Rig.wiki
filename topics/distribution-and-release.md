@@ -167,3 +167,11 @@ The [integration checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-integrati
 The [rereview checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-rereview-checkpoint.md) records the further evidence-lineage repairs and the stale-lease fixture conflict.
 
 The agent wiki is not part of the release archive. Publish it with `node scripts/publish-wiki.js`. [Local wiki closeout](../reasoning/2026-10-24-local-wiki-untrack-closeout.md).
+
+The [QA automation checkpoint](../reasoning/2026-10-24-qa-automation-loop-in-progress.md)
+records the current repair loop. Publication required-evidence and sign-off
+integrity defects were found by independent review. The locally signed AI-SDLC
+contract is newer than the GitHub Wiki snapshot used by fresh CI, so Wiki
+publication and clean-checkout verification are prerequisites to exact-head QA
+evidence. The 6.0.0 Gate 1 oracle remains the tracked exception to the local
+Wiki rule.

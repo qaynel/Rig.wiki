@@ -321,7 +321,7 @@ Two further constraints on any parallel cleanup:
   collide on the same hub and the same decision index.
 - **`wiki/status.md` is generated.** Never hand-edit it; run
   `node scripts/build-wiki-index.js`.
-- **Gate 1 files are signed.** Splitting or reflowing `gate1/acceptance.md`
-  (77K) or `gate1/business-spec.md` (64K) invalidates the signature and incurs
-  the re-sign multiplier already on record as a ranked symptom. Gate 1 stays
-  out of scope for size work until the signing UX lands.
+- **Gate 1 files are signed.** Reflowing `gate1/acceptance.md` or
+  `gate1/business-spec.md` invalidates the signature; size work waits for the
+  signing UX. Plain `tests/*.test.js` can be pinned too (AT-PB-9 refused+reverted 2026-10-24, B6 pending) — check the manifest first.
+

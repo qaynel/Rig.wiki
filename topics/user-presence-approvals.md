@@ -56,3 +56,8 @@ or synthesize them. [Rejected approaches](../index/rejected.md)
 
 The owner amendment that rewrites `AT-PRESENCE-2` and the fixtures that wrote
 retired signer lists is prepared and awaits the owner's re-sign. [Status](../status.md)
+
+The amended AI-SDLC contract is owner-signed and protected at approved digest
+`44a1d91b56b3c51f8df9fd2af4552eda7ea540ba74e0a1a3b6ac79ac5ae9ff80`. Root
+independently verified principal `gate1-owner` against the current bytes. The
+6.0.0 oracle is unchanged. [Signing trace](../reasoning/2026-10-24-ai-sdlc-contract-signed.md)

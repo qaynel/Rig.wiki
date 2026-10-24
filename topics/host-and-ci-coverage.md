@@ -147,3 +147,17 @@ See the [QA/prod checkpoint](the-overhaul.md).
 The [maximal lint CI correction](../reasoning/2026-10-19-qa-closeout-ci-binding-correction.md)
 binds an approved CI artifact into the installed check while preserving a
 named gap when that separate approval is absent.
+
+The [offline-lane continuation](../reasoning/2026-10-24-ai-sdlc-continuation-session-checkpoint.md)
+adds the `test-offline` Docker lane in the advisory ai-sdlc workflow against
+the owner-supplied public archive URL and records the confirmed Secure Enclave
+signing key that no shared runner can enrol.
+The [verification trace](../reasoning/2026-10-24-ai-sdlc-verification-and-catalogue-shards.md)
+records that a locally built public archive passes the offline install proofs,
+and that catalogue CI slices the single catalogue file with `CATALOGUE_SHARD`
+because Node's file-level shard flag was exiting four of five jobs with zero tests.
+
+The [host-directory cleanup audit](../reasoning/2026-10-24-host-directory-break-relocation-audit.md)
+confirms that the tracked host trees remain functional discovery adapters at
+vendor-fixed paths. Moving them below `.break/` would disable those integrations;
+the focused host suite passes 78/78 with the paths intact.

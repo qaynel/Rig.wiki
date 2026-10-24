@@ -62,6 +62,7 @@ argument. The reason is the useful part, so every entry carries one.
 | A hard-coded list of advertised hosts, or a promotion event flipping an axis to verified | Every emitted axis is a release commitment on the same footing, so promotion is not a concept. |
 | A confirmation prompt, extra flag, or acknowledgement gating any host path | Every emitted host has the same non-interactive install surface. A prompt on one host draws a tier by another name. |
 | Aggregate host-level citations covering several axes | Evidence is owned by one `{host, axis}` pair and cannot be reused as an umbrella. |
+| Moving all host-specific directories below `.break/` | These tracked paths are the native discovery, command, MCP, plugin, and CI surfaces the hosts actually load. Relocation would disable functionality; the central corpus already prevents independent authoring drift. [audit](../reasoning/2026-10-24-host-directory-break-relocation-audit.md) |
 
 ## Catalogue and services
 

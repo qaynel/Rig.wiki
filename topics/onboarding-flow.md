@@ -20,6 +20,8 @@ does not infer what the repository needs. For a host without a shipped
 projector, the agent prepares a deterministic projection script for review and
 approval. [North star](../../CLAUDE.md) · [projection playbook](../../rig/corpus/onboarding/unpack.md)
 
+Onboarding also asks which sign-off mode to record. It does not pick one because a key is missing. Weakening that mode later requires authorisation under the mode already in force. [Owner directive](../reasoning/2026-10-24-configurable-user-signoff-owner-directive.md)
+
 ## Optional skills and services
 
 The installed catalogue records available skills without placing optional skill

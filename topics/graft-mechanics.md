@@ -119,3 +119,8 @@ policed by `scripts/check-rule-copies.js`.
 The closeout migration correction rejects hard-linked mutation targets and
 non-regular temporary collisions, and replay verifies the planned live state
 again before adoption or final-marker writes. [Remediation trace](../reasoning/2026-10-18-qa-closeout-remediation.md)
+
+The [host-directory cleanup audit](../reasoning/2026-10-24-host-directory-break-relocation-audit.md)
+rejects relocating tracked discovery adapters into `.break/`: native hosts load
+their files only from fixed paths, so the move would remove behavior rather than
+deduplicate the central corpus. No relocation was performed.

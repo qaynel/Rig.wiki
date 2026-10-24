@@ -14,6 +14,12 @@ The [October 21 code-mode review](../reasoning/2026-10-21-code-mode-binding-revi
 
 Finding13's supported-provider execution remains honestly `unverified/first_run_required` wherever no real execution exists, as its acceptance contract permits; this never substitutes for GitHub PR checks. The release candidate is `6.0.0`. Follow the ordered [deployment policy](../../rig/corpus/standards/change-management.md) and [closeout task list](../specs/close-everything/task-list.md). Production promotion requires automated health plus real-download clean-install evidence on the exact QA commit. No evidence carries across candidate changes.
 
+The [host cleanup and promotion audit](../reasoning/2026-10-24-host-directory-break-relocation-audit.md)
+keeps required host discovery trees at their vendor-defined paths and records no
+active alert-card artifact. The current branch remains dirty and five commits
+ahead of `origin/qa-prod`; it must be frozen, committed, tested and reviewed on
+final bytes before exact-head QA checks can begin.
+
 ## Historical records
 
 Earlier October closeouts and the September overhaul remain available in the [reasoning index](../index/reasoning.md), [close-everything scope](../specs/close-everything/), and [timeline](../index/timeline.md). They explain prior decisions and snapshots; they do not certify the current candidate. Rig remains one central corpus with agent-led, repository-aware onboarding. See [What Rig is](what-rig-is.md) and [Onboarding flow](onboarding-flow.md).
