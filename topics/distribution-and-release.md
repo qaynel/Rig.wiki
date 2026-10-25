@@ -173,3 +173,5 @@ Linux/macOS workflow dispatch.
 The [Windows advisory checkpoint](../reasoning/2026-10-25-pr159-windows-advisory-root-causes.md)
 records checkout byte drift and native path separators that block Windows
 release evidence; a four-file repair is under verification.
+
+The [owner CI-green directive](../reasoning/2026-10-25-ci-green-owner-request.md) requests a Luna-led fix loop. The [exact-log diagnosis](../reasoning/2026-10-25-ci-green-exact-log-diagnosis.md) identifies the missing contract wiki setup across the current OS jobs and the obsolete public archive in Docker; repair and a concrete authenticated release handoff are in progress.

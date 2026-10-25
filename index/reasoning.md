@@ -10,8 +10,10 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-10-25 | current | [2026-10-25-pr159-windows-advisory-root-causes](../reasoning/2026-10-25-pr159-windows-advisory-root-causes.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-suite-progress-and-protection-gap](../reasoning/2026-10-25-pr159-suite-progress-and-protection-gap.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-required-ci-root-causes](../reasoning/2026-10-25-pr159-required-ci-root-causes.md) | distribution-and-release, testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-red-checks-are-the-same-three-gaps](../reasoning/2026-10-25-pr159-red-checks-are-the-same-three-gaps.md) | gate1-signing, testing-strategy, host-and-ci-coverage | — | — |
 | 2026-10-25 | current | [2026-10-25-pr159-readiness-boundaries-checkpoint](../reasoning/2026-10-25-pr159-readiness-boundaries-checkpoint.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-pushed-ci-and-clean-install](../reasoning/2026-10-25-pr159-pushed-ci-and-clean-install.md) | distribution-and-release, testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-mcp-dependency-fix-and-windows-integration](../reasoning/2026-10-25-pr159-mcp-dependency-fix-and-windows-integration.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-long-suite-checkpoint](../reasoning/2026-10-25-pr159-long-suite-checkpoint.md) | distribution-and-release | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-first-full-gate-green](../reasoning/2026-10-25-pr159-first-full-gate-green.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-final-suite-continue](../reasoning/2026-10-25-pr159-final-suite-continue.md) | testing-strategy | — | interdependency |
@@ -25,6 +27,9 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-10-25 | current | [2026-10-25-pr159-ci-repair-start](../reasoning/2026-10-25-pr159-ci-repair-start.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-catalogue-full-suite-wait](../reasoning/2026-10-25-pr159-catalogue-full-suite-wait.md) | testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-catalogue-cpu-progress](../reasoning/2026-10-25-pr159-catalogue-cpu-progress.md) | testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-ci-green-owner-request](../reasoning/2026-10-25-ci-green-owner-request.md) | host-and-ci-coverage, distribution-and-release | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-ci-green-exact-log-diagnosis](../reasoning/2026-10-25-ci-green-exact-log-diagnosis.md) | host-and-ci-coverage, distribution-and-release | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-ai-sdlc-tracker-correction-and-next-phase-scope](../reasoning/2026-10-25-ai-sdlc-tracker-correction-and-next-phase-scope.md) | gate1-signing, delivery-plan, host-and-ci-coverage | — | — |
 | 2026-10-25 | current | [2026-10-25-ai-sdlc-status-review](../reasoning/2026-10-25-ai-sdlc-status-review.md) | gate1-signing | — | trap |
 | 2026-10-25 | current → 2026-10-25-ai-sdlc-status-review (the "Not claimed" commit statement only) | [2026-10-25-ai-sdlc-status-review-correction](../reasoning/2026-10-25-ai-sdlc-status-review-correction.md) | gate1-signing | — | trap |
 | 2026-10-24 | current | [2026-10-24-wiki-local-only](../reasoning/2026-10-24-wiki-local-only.md) | agent-working-conventions | — | — |

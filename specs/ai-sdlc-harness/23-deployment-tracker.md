@@ -12,13 +12,13 @@ at `.context/verification/inherited-npm-test-2026-10-24.log`.
 
 | Check | Latest observed result | Evidence |
 |---|---|---|
-| AI-SDLC acceptance lane | 88 total, 84 pass, 4 fail. PT-017 needs `RIG_GATE1_SIGNING_KEY`; PT-068 and PT-077 need `RIG_PUBLIC_ARCHIVE` (a really downloaded archive); PT-046 reports missing `independent-review` and `scenario-coherence` evidence | `node --test tests/ai-sdlc/*.test.js` |
-| Programme signature | `ai-sdlc contract protected`; signed digest `44a1d91b…ac9ff80` | `node scripts/approve-gate1.js status --programme ai-sdlc` |
-| Required PR CI repair | Coherence now passes 66/66 live tracker declarations and focused integration 1/1; catalogue shard 5 lacked the full job's sandbox setup, now copied into the uncommitted workflow edit | `node scripts/check-coherence.js`; focused coherence test; Docker Node 22 shard 24/24 with namespaces, 23/24 without; actionlint |
-| Advisory/public archive boundaries | PT-046's signed fixture lacks two required evidence classes; PT-017 requires owner key; v6.0.0 has no self-contained archive asset | [amendment candidate](24-pr159-pt046-amendment-request.md); old exact-head advisory logs |
+| AI-SDLC acceptance lane | 88 total, 85 pass, 3 fail as of `57c9fd4f` (PT-046 fixed; row below was stale at 84/88). PT-017 needs `RIG_GATE1_SIGNING_KEY`; PT-068 and PT-077 need `RIG_PUBLIC_ARCHIVE` (a really downloaded archive) — all three environment-bound by design | `node --test tests/ai-sdlc/*.test.js` |
+| Programme signature | `ai-sdlc contract protected`; owner re-signed at the `57c9fd4f` digest delta (`bb4594d7…ce0573c`) on 2026-10-25 | `node scripts/approve-gate1.js status --programme ai-sdlc` |
+| Required PR CI repair | Coherence now passes 66/66 live tracker declarations and focused integration 1/1; catalogue shard 5 sandbox setup fix is committed (`6636ac3f`) | `node scripts/check-coherence.js`; focused coherence test; Docker Node 22 shard 24/24 with namespaces, 23/24 without; actionlint |
+| Advisory/public archive boundaries | PT-046 fixed and owner-signed (`57c9fd4f`); PT-017 requires owner key; v6.0.0 has no self-contained archive asset | old exact-head advisory logs |
 | Integrated local repository gate | Final exact-byte run exited 0: main 1440/1445 pass, 0 fail, 5 skipped; secrets 15, Pi 15, MCP 6 pass. | `.context/pr159-npm-test-final.log` |
-| Exact-SHA clean install | macOS arm64 fresh and existing repository scenarios passed; Linux/macOS hosted dispatch denied by HTTP 403 integration permission | `.context/pr159-clean-install-e2e.json`; GitHub dispatch error |
-| Windows advisory | 15 failures on first repair SHA, including CRLF tokenizer drift, native backslash manifest/diff paths, known PT-017/PT-046 and downstream failures. Four-file follow-up repair is uncommitted and under test. | `.context/pr159-advisory-6636ac3f.log`; isolated `core.autocrlf=true` clone |
+| Exact-SHA clean install | macOS arm64 fresh/existing scenarios passed locally; re-dispatched hosted `clean-install-e2e` on 2026-10-25 and both `install (macos-latest)` and `install (ubuntu-latest)` passed — the earlier HTTP 403 did not reproduce | `.context/pr159-clean-install-e2e.json`; https://github.com/qaynel/Rig/actions/runs/40193272621 |
+| Windows advisory | 15 failures on first repair SHA, including CRLF tokenizer drift and native backslash manifest/diff paths. Four-file follow-up repair is committed (`bb107789`, `6a3921ef`); confirmed green on the latest hosted run. | `.context/pr159-advisory-6636ac3f.log`; isolated `core.autocrlf=true` clone; `gh pr checks 159` on `57c9fd4f` |
 | Independent repair-diff review | No additional code/doc defect; one high operational gap: no private reporting channel | `.context/pr159-independent-review.md` |
 
 ## Evidence on 2026-10-24
@@ -56,18 +56,20 @@ at `.context/verification/inherited-npm-test-2026-10-24.log`.
 
 ## Remaining owner/external boundaries
 
-The configurable sign-off amendment's owner ceremony is complete. The current
-task authorises CI repair, committing and pushing to existing PR 159. It does
-not authorise editing or re-signing the protected PT-046 fixture, using the
-enrolled owner key, changing GitHub security settings, merging or publishing.
-The old exact-head CI is red; the next candidate needs a fresh hosted run. No
-published real-download proof, production validation or release readiness is
-claimed.
+The owner reviewed and re-signed the PT-046 fixture amendment at `57c9fd4f`
+(digest delta `bb4594d7…ce0573c`); that boundary is closed. PR 159's required
+and advisory checks are green on that head except the three environment-bound
+cases (owner key, real-download archive ×2), which are expected and by design.
+Still outside this task's authorisation: merging PR 159, publishing a release,
+changing GitHub security/permission settings, or using the enrolled owner key
+for anything beyond the ceremony the owner already ran. No published
+real-download proof, production validation or release readiness is claimed.
 
 ## Next authorised work
 
-Finish the CI workflow repair and public documentation cleanup, review the
-integrated code, then run the full repository gate on final bytes. Commit and
-push the verified candidate to PR 159; inspect every required check on its
-exact head. Preserve any honest protected failure; prepare the PT-046 amendment
-for owner action and never manufacture passing release evidence.
+The CI repair is done and verified on `57c9fd4f`; exact-SHA clean-install
+evidence is now captured on Linux and macOS (the prior HTTP 403 did not
+reproduce on retry). Windows is covered by the AI-SDLC advisory lane rather
+than this workflow. The one piece left is owner-gated: publishing a real
+release archive (closes PT-068/PT-077) requires separate authorisation per
+North star 26/27 — not implied by today's signature, not started.

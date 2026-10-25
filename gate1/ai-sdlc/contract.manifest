@@ -15,7 +15,7 @@ eda1532014447569b57aed50c2beb41859a141d45bf9b7293b382107783e9427  tests/ai-sdlc/
 176952208fdc6a753f011f38efdf4bc60ce49ae4440f1452181944ec0eebdebf  tests/ai-sdlc/profile.test.js
 52cf4c74de75d0aa2de59b404d1225784971356b0e4a527e49f7e380d49994b7  tests/ai-sdlc/public-release.test.js
 a91e91c37321f08ce2416d7b995ea1b04c1944d8646085fb9e84fecdfafc6c55  tests/ai-sdlc/recovery.test.js
-d55df7ca378300f2443915ed178c51a42b2bb30f184f38cbb81e63ebd72ca78a  tests/ai-sdlc/release.test.js
+2eeb361317b4fb99601696a123c1dd808398c62f79e069be4c52e2795b6faa16  tests/ai-sdlc/release.test.js
 1f22c612c52e97a4410c2853670befe464f73806aee3d995f60f5a0bb18f054e  tests/ai-sdlc/review.test.js
 e28a9931a7d7b3fe565890a2e98f320c4065d70e2995ba2aaf0933312642809b  tests/ai-sdlc/routing.test.js
 fe38fb5c3eab79ad5177de4370fcf55ea66da3cf3128fedb01076a929772efb1  tests/ai-sdlc/trace-retention.test.js

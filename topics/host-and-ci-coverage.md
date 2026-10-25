@@ -161,3 +161,5 @@ The [host-directory cleanup audit](../reasoning/2026-10-24-host-directory-break-
 confirms that the tracked host trees remain functional discovery adapters at
 vendor-fixed paths. Moving them below `.break/` would disable those integrations;
 the focused host suite passes 78/78 with the paths intact.
+
+The [owner CI-green directive](../reasoning/2026-10-25-ci-green-owner-request.md) requests a Luna-led fix loop. The [exact-log diagnosis](../reasoning/2026-10-25-ci-green-exact-log-diagnosis.md) identifies the missing contract wiki setup across the current OS jobs and the obsolete public archive in Docker; repair and a concrete authenticated release handoff are in progress.
