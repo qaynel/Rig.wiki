@@ -1,4 +1,8 @@
-# Prepared owner amendment — not applied or signed
+# Owner amendment — applied and signed
+
+Status 2026-10-25: applied and signed under the existing key (deployment tracker,
+2026-10-24). The signed programme digest is `44a1d91b…ac9ff80`. The text below is the
+original request, kept for provenance.
 
 The implementation must follow the owner's settled authentication rule while
 preserving the existing signed tests. This request is the concrete review item;

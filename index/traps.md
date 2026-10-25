@@ -325,3 +325,12 @@ Two further constraints on any parallel cleanup:
   `gate1/business-spec.md` invalidates the signature; size work waits for the
   signing UX. Plain `tests/*.test.js` can be pinned too (AT-PB-9 refused+reverted 2026-10-24, B6 pending) — check the manifest first.
 
+## Node 22 puts `-e` in `process.argv[1]` for `node -e SCRIPT -- ARGS`
+
+Node 24 (local macOS) sets `process.argv[1]` to the first argument after `--`.
+Node 22 (GitHub Ubuntu runners) sets it to the literal `'-e'`. `SIGNAL_SUPERVISOR_SOURCE`
+in `rig/lib/memory-guarded-exec.js` sliced from index 1, so it read `-e` as
+`limitRaw` and `'1048576'` as the command. Every bwrap-sandboxed command then
+failed with ENOENT on Linux CI, and the only visible red was `lint-format minimal
+good`. Local macOS never showed it. Fix: `process.argv[1] === '-e' ? process.argv.slice(2) : process.argv.slice(1)`.
+See [the trace](../reasoning/2026-10-25-select-security-fix-and-node22-signal-supervisor.md).

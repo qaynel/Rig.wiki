@@ -1,6 +1,6 @@
 ---
 status: current
-checked: 2026-10-24
+checked: 2026-10-25
 owner: rig-product-design
 ---
 
@@ -13,7 +13,7 @@ and the [final-definition directive](../../reasoning/2026-10-24-final-product-de
 The named decisions in that directive are approved; the expanded architecture
 and acceptance package is a proposed design. Bounded implementation has since
 landed in the working tree, but the public product is incomplete and
-unpublished. Current counts and remaining boundaries are recorded in the [deployment tracker](23-deployment-tracker.md); the [prepared amendment](22-oracle-amendment-request.md) is unapplied. Exact source inheritance is in the reuse ledger below.
+unpublished. Current counts and remaining boundaries are recorded in the [deployment tracker](23-deployment-tracker.md). The [sign-off amendment](22-oracle-amendment-request.md) is applied and signed under the existing key. On 2026-10-25 the AI-SDLC acceptance lane reads 84 of 88: PT-017, PT-068 and PT-077 need the owner's key or a downloaded public archive, and PT-046 lacks independent-review and scenario-coherence evidence. Implementation is committed on this branch (through `a004c0f3`) but not frozen, reviewed by an exact-byte receipt, or published. Exact source inheritance is in the reuse ledger below.
 The [offline-search owner ruling](../../reasoning/2026-10-24-offline-semantic-search-owner-decision.md)
 requires packaged local meaning-based memory search in the public release.
 The 84-row contract includes its offline install and upgrade checks and the

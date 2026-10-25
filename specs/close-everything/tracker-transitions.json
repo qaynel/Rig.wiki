@@ -132,15 +132,15 @@
     {
       "id": "RIG-110",
       "ticket": "RIG-110.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 67,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
@@ -160,29 +160,29 @@
     {
       "id": "RIG-112",
       "ticket": "RIG-112.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 66,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
       "id": "RIG-113",
       "ticket": "RIG-113.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 65,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
@@ -219,8 +219,8 @@
       "state": "redesign",
       "issue": 63,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "NOT_PLANNED"
       },
       "github_to": {
         "state": "CLOSED",
@@ -303,8 +303,8 @@
       "state": "redesign",
       "issue": 62,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "NOT_PLANNED"
       },
       "github_to": {
         "state": "CLOSED",
@@ -370,15 +370,15 @@
     {
       "id": "RIG-125",
       "ticket": "RIG-125.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 44,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
@@ -412,29 +412,29 @@
     {
       "id": "RIG-127.11",
       "ticket": "RIG-127.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 69,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
       "id": "RIG-127.12",
       "ticket": "RIG-127.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 70,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
@@ -471,8 +471,8 @@
       "state": "redesign",
       "issue": 43,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "NOT_PLANNED"
       },
       "github_to": {
         "state": "CLOSED",
@@ -496,15 +496,15 @@
     {
       "id": "RIG-132",
       "ticket": "RIG-132.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 41,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
@@ -513,8 +513,8 @@
       "state": "redesign",
       "issue": 42,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "NOT_PLANNED"
       },
       "github_to": {
         "state": "CLOSED",
@@ -552,43 +552,43 @@
     {
       "id": "RIG-135.1",
       "ticket": "RIG-135.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 78,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
       "id": "RIG-135.2",
       "ticket": "RIG-135.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 79,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
       "id": "RIG-135.3",
       "ticket": "RIG-135.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 80,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
@@ -720,43 +720,43 @@
     {
       "id": "RIG-145",
       "ticket": "RIG-145.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 108,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
       "id": "RIG-146",
       "ticket": "RIG-146.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 109,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
       "id": "RIG-147",
       "ticket": "RIG-147.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 110,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
@@ -793,8 +793,8 @@
       "state": "delivered",
       "issue": 127,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
         "state": "CLOSED",
@@ -835,8 +835,8 @@
       "state": "delivered",
       "issue": 130,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
         "state": "CLOSED",
@@ -849,8 +849,8 @@
       "state": "delivered",
       "issue": 138,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
         "state": "CLOSED",
@@ -860,15 +860,15 @@
     {
       "id": "RIG-155",
       "ticket": "RIG-155.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 151,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
@@ -877,8 +877,8 @@
       "state": "redesign",
       "issue": 152,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "NOT_PLANNED"
       },
       "github_to": {
         "state": "CLOSED",
@@ -888,43 +888,43 @@
     {
       "id": "RIG-157",
       "ticket": "RIG-157.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 154,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
       "id": "RIG-158",
       "ticket": "RIG-158.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 155,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     },
     {
       "id": "RIG-159",
       "ticket": "RIG-159.md",
-      "state": "open",
+      "state": "delivered",
       "issue": 156,
       "github_from": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       },
       "github_to": {
-        "state": "OPEN",
-        "stateReason": null
+        "state": "CLOSED",
+        "stateReason": "COMPLETED"
       }
     }
   ]

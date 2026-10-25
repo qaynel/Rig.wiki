@@ -1,6 +1,6 @@
 # Sign-off amendment — prepared, not applied
 
-Status: waiting for the owner. Do not sign the earlier “everyone must have a key” text. That proposal is withdrawn.
+Status (2026-10-25): applied and signed on 2026-10-24. The signed programme digest is `44a1d91b…ac9ff80`, which matches the signed `contract.manifest`. The steps below are the original instructions, kept for provenance. Do not sign the earlier “everyone must have a key” text. That proposal is withdrawn.
 
 The owner’s later decision is that user sign-off is configurable. A typed name is not a signature. A missing key does not select a weaker mode. A written acknowledgement is a real choice and is labeled as a declaration, not as a signature. A release that must be signed still requires a signature that verifies against the one existing trust root. This owner’s own key remains the Secure Enclave key gated by Touch ID. Shared runners do not have that key, so the key proof stays an environment failure there rather than a simulated pass.
 

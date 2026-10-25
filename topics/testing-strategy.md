@@ -134,24 +134,8 @@ intent conflicts, pinned upstream delivery, deselection, receipt integrity,
 wrong-shaped global configuration, and health-result reporting at their public
 boundaries. [Remediation trace](../reasoning/2026-10-18-qa-closeout-remediation.md)
 
-The [full-gate checkpoint](../reasoning/2026-10-19-qa-closeout-full-gate-checkpoint.md)
-records green focused integration, coherence, and the full service matrix; the
-repository-wide gate and final-candidate archive evidence remain in flight.
-The [oracle diagnostic](../reasoning/2026-10-19-qa-closeout-oracle-diagnostic.md)
-records the frozen lint fixtures that still predate nonce approvals and the
-target-aware CI planner, plus the passing real-npm MCP retry.
-The [owner-patch checkpoint](../reasoning/2026-10-19-qa-closeout-owner-patch-ready.md)
-records 17 passing amended cases and complete manifest and trace verification
-in isolation; the current worktree keeps its signed oracle untouched.
-The [pinned-mirror checkpoint](../reasoning/2026-10-19-qa-closeout-pinned-mirror-checkpoint.md)
-records the exact archive digest used to make the broad diagnostic independent
-of repeated optional upstream fetch timeouts.
-The [mirrored gate progress](../reasoning/2026-10-19-qa-closeout-mirrored-gate-progress.md)
-records AT-LF-5 passing after its editable validation fix while the broader
-digest-pinned run continues.
-The [CI binding correction](../reasoning/2026-10-19-qa-closeout-ci-binding-correction.md)
-records the installed CI invocation added to the maximal lint regression and
-the approved-path binding it exercises.
+The October [source index](../index/reasoning.md) retains the earlier
+full-gate, oracle, mirror and CI-binding checkpoints.
 
 The AI-SDLC acceptance lane lives in `tests/ai-sdlc/` and is deliberately
 outside the repository gate: `npm test` runs `tests/*.test.js`, which does not
@@ -161,15 +145,28 @@ existing CI red. The lane is run on its own with
 capability from `rig/catalog/baseline/`, so an unimplemented requirement fails
 by naming the exact missing module.
 [Implementation trace](../reasoning/2026-10-24-ai-sdlc-implementation-wave1.md)
-records the twenty modules that close it, the 85-of-88 state on a plain
-checkout, and the three criteria that are environment-bound rather than failing:
-PT-017 needs a real hardware security key, and PT-068 and PT-077 need
-`RIG_PUBLIC_ARCHIVE` to point at a built public archive. With that archive
-present the lane is 87 of 88.
+records the initial 88-case lane. Current exact-head failures and their
+environment boundaries are in the PR 159 checkpoints below.
 
-The acceptance lane reads 88 tests, 87 pass, 1 fail with `RIG_PUBLIC_ARCHIVE`
-pointing at a built archive, and 85 pass, 3 fail without one — PT-068 and
-PT-077 take the harness's environment-bound branch when no archive exists. The
-[deployment handoff](../reasoning/2026-10-24-ai-sdlc-deployment-handoff.md)
-records both numbers so a bare run is not mistaken for a regression. PT-017
-stays red everywhere but a machine holding a hardware security key.
+The [PR 159 repair checkpoint](../reasoning/2026-10-25-pr159-ci-repair-start.md)
+records the newer exact-head advisory evidence: PT-017 needs the enrolled
+owner key, PT-046's protected fixture lacks required readiness evidence, and
+the v6.0.0 source download cannot prove the new self-contained archive cases.
+The [readiness checkpoint](../reasoning/2026-10-25-pr159-readiness-boundaries-checkpoint.md)
+records the focused PT-046 red and local archive/install 7/7 result with their
+different evidentiary limits.
+The [required-CI root-cause checkpoint](../reasoning/2026-10-25-pr159-required-ci-root-causes.md)
+records the 1/1 current coherence pass and the 24/24 versus 23/24 Node 22
+catalogue differential that isolates Linux sandbox preparation.
+The [documentation and review checkpoint](../reasoning/2026-10-25-pr159-doc-review-checkpoint.md)
+records passing actionlint and focused checks before the final repository gate.
+The [first green full gate](../reasoning/2026-10-25-pr159-first-full-gate-green.md)
+records the 1440/1445 main result and passing secret, Pi, and MCP suites.
+Earlier in-flight traces: [gate](../reasoning/2026-10-25-pr159-final-gate-in-flight.md),
+[suite](../reasoning/2026-10-25-pr159-suite-progress-and-protection-gap.md),
+[catalogue wait](../reasoning/2026-10-25-pr159-catalogue-full-suite-wait.md),
+[final suite](../reasoning/2026-10-25-pr159-final-suite-catalogue-pass.md),
+[long rerun](../reasoning/2026-10-25-pr159-final-gate-long-catalogue.md).
+The [final local gate result](../reasoning/2026-10-25-pr159-final-local-gate-green.md)
+records exit 0 on the nine-file tracked diff: main 1440/1445 pass, 0 fail,
+5 skipped; secret, Pi, and MCP suites all pass.

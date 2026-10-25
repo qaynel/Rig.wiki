@@ -1,10 +1,23 @@
 # Deployment readiness tracker
 
-Current branch work remains uncommitted, unpushed and unpublished. This tracker
+PR 159 is open from `vaibhav-kodiyan/ai-sdlc-harness` to `qa-prod` at
+`0bbe1c26d23e34eb20f89f79a4c9ffe6e46bc4c3`. The CI repair and public-doc
+cleanup are in progress and not yet committed; no new release is published. This tracker
 supersedes the live-state role of the [archived handoff](../../archive/2026-10-24-implementation-handoff/README.md).
 The historical source tree is retained for provenance; its status claims are
 snapshots, not current release evidence. Raw inherited output is retained locally
 at `.context/verification/inherited-npm-test-2026-10-24.log`.
+
+## Evidence on 2026-10-25
+
+| Check | Latest observed result | Evidence |
+|---|---|---|
+| AI-SDLC acceptance lane | 88 total, 84 pass, 4 fail. PT-017 needs `RIG_GATE1_SIGNING_KEY`; PT-068 and PT-077 need `RIG_PUBLIC_ARCHIVE` (a really downloaded archive); PT-046 reports missing `independent-review` and `scenario-coherence` evidence | `node --test tests/ai-sdlc/*.test.js` |
+| Programme signature | `ai-sdlc contract protected`; signed digest `44a1d91b…ac9ff80` | `node scripts/approve-gate1.js status --programme ai-sdlc` |
+| Required PR CI repair | Coherence now passes 66/66 live tracker declarations and focused integration 1/1; catalogue shard 5 lacked the full job's sandbox setup, now copied into the uncommitted workflow edit | `node scripts/check-coherence.js`; focused coherence test; Docker Node 22 shard 24/24 with namespaces, 23/24 without; actionlint |
+| Advisory/public archive boundaries | PT-046's signed fixture lacks two required evidence classes; PT-017 requires owner key; v6.0.0 has no self-contained archive asset | [amendment candidate](24-pr159-pt046-amendment-request.md); old exact-head advisory logs |
+| Integrated local repository gate | Final exact-byte run exited 0: main 1440/1445 pass, 0 fail, 5 skipped; secrets 15, Pi 15, MCP 6 pass. | `.context/pr159-npm-test-final.log` |
+| Independent repair-diff review | No additional code/doc defect; one high operational gap: no private reporting channel | `.context/pr159-independent-review.md` |
 
 ## Evidence on 2026-10-24
 
@@ -41,17 +54,18 @@ at `.context/verification/inherited-npm-test-2026-10-24.log`.
 
 ## Remaining owner/external boundaries
 
-The configurable sign-off amendment's owner ceremony is complete. Committing,
-pushing, opening PRs, publishing,
-modifying GitHub settings/issues and touching production are not authorised.
-Therefore no exact-commit hosted CI, cross-platform execution, published
-real-download proof, production validation or deployment readiness is claimed.
-The local workflow is concrete preparation for those steps, not their evidence.
+The configurable sign-off amendment's owner ceremony is complete. The current
+task authorises CI repair, committing and pushing to existing PR 159. It does
+not authorise editing or re-signing the protected PT-046 fixture, using the
+enrolled owner key, changing GitHub security settings, merging or publishing.
+The old exact-head CI is red; the next candidate needs a fresh hosted run. No
+published real-download proof, production validation or release readiness is
+claimed.
 
 ## Next authorised work
 
-Freeze and commit the intended candidate, review the integrated code and run the
-full repository gate on those final bytes. Then obtain a fresh exact-byte review
-receipt before the required QA PR checks, automated health and real-download
-clean-install evidence. Preserve any honest protected failure; never manufacture
-passing evidence or edit an acceptance test to clear it.
+Finish the CI workflow repair and public documentation cleanup, review the
+integrated code, then run the full repository gate on final bytes. Commit and
+push the verified candidate to PR 159; inspect every required check on its
+exact head. Preserve any honest protected failure; prepare the PT-046 amendment
+for owner action and never manufacture passing release evidence.

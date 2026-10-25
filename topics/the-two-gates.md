@@ -93,3 +93,5 @@ The [baseline and relocation checkpoint](../reasoning/2026-10-24-ai-sdlc-readine
 The [integration checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-integration-checkpoint.md) records complete kit staging, genuine inference/source adaptations, memory preservation and independent rereview. Four protected assertions remain red; no final readiness claim is made.
 
 The [rereview checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-rereview-checkpoint.md) records the further evidence-lineage repairs and the stale-lease fixture conflict.
+
+The sign-off gate also covers initial policy selection: once a trust root is enrolled, `select()` needs the owner's signature, as `change()` already does. [Select security fix](../reasoning/2026-10-25-select-security-fix-and-node22-signal-supervisor.md)

@@ -6,6 +6,9 @@ owner: rig-product-design
 
 # Capability inventory and gap analysis
 
+> Snapshot of 2026-10-23. The implementation state since then is in the
+> [deployment tracker](23-deployment-tracker.md); the counts below are not current.
+
 Verified against this branch on 2026-10-23. **Repository facts** are checked
 against code or a test run and marked ✓. **Claims** taken from the trace record
 without re-verification are marked ◦ — the distinction is required by §5 of the

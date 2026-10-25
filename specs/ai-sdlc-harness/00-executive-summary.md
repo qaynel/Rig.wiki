@@ -1,6 +1,6 @@
 ---
-status: proposed
-checked: 2026-10-23
+status: current
+checked: 2026-10-25
 owner: rig-product-design
 ---
 
@@ -12,10 +12,11 @@ adds the permanent atomic requirement-to-acceptance rule. The detailed
 [lifecycle](17-customer-lifecycle.md), [interaction diagrams](18-system-interactions.md),
 [public-product roadmap](19-work-packages-and-public-roadmap.md) and
 [traceability audit](20-traceability-audit.md) are the current planning package.
-It is ready for product review; new-programme test files and manifest selection
-must exist before it can be signed with the owner's existing key.
+The programme contract is signed under the owner's existing key, and the
+sign-off amendment is applied and signed (see the [README](README.md)).
 
-**Proposed product; no new implementation is authorised.** Rig is the
+**Signed contract; bounded local implementation landed; public release not
+claimed.** Rig is the
 engineering discipline around a developer's host agent. The developer supplies
 the idea, missing intent, product judgements and protected authorisations. The
 host agent performs the engineering. Rig supplies one portable workflow,
@@ -103,10 +104,12 @@ add the 8 KB active view, richer retrieval, adaptive model routing, portable
 profiles, trace retention and controlled learning. The [public-product roadmap](19-work-packages-and-public-roadmap.md) gives each package
 an observable exit condition and dependency.
 
-Today the central corpus, adaptive onboarding, signed oracle, review wrapper
-and deployment checks exist. The review-state-machine change is locally green
-and uncommitted. The active memory view, full lifecycle orchestration, model
-routing, offline semantic retrieval, profile transfer and automatic trace retention are
-**proposed**. A local green gate does not certify the 6.0.0 release or this
+Today the central corpus, adaptive onboarding, signed oracle, review wrapper,
+deployment checks and the WP01–WP11 modules exist in the working tree. The
+acceptance lane reads 84 of 88 on 2026-10-25; the four open cases are
+environment-bound or an unrecorded evidence gap, as the [README](README.md)
+records. Memory, routing, retrieval, profile and trace-retention code is landed
+but not yet frozen, reviewed or proven end to end. The code is committed on this
+branch (through `a004c0f3`); nothing is published. A local green gate does not certify the 6.0.0 release or this
 future product. The [preservation report](10-current-state.md) keeps those
 tracks separate.

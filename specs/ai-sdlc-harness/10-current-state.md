@@ -6,6 +6,10 @@ owner: rig-product-design
 
 # Current-state preservation report
 
+> Snapshot of 2026-10-23 on branch `vaibhav-kodiyan/gstack-pasted-text`, not the
+> current `vaibhav-kodiyan/ai-sdlc-harness` branch. Current state is in the
+> [deployment tracker](23-deployment-tracker.md).
+
 Verified against the working tree on 2026-10-23. **Nothing has been committed,
 pushed, reverted or deleted.** Every number below is from a command run on this
 branch, not from the trace record.

@@ -101,34 +101,9 @@ documentation contract.
   [current status](../status.md) and
   [close-everything delivery plan](../specs/close-everything/statement-of-work.md).
 
-The [health and docs checkpoint](../reasoning/2026-10-17-qa-readiness-health-and-docs.md)
-records corrected lockfile commands, runner setup and final instruction alignment.
-
-The [shipped-dependency audit](../reasoning/2026-10-17-qa-readiness-shipped-dependencies.md)
-records the stale installed MCP lock and the correction to health coverage.
-
-The [latest checks checkpoint](../reasoning/2026-10-17-qa-readiness-checks-await-docs.md)
-records a green advisory full gate, clean shipped dependencies and the docs handoff wait.
-The [publication follow-up](../reasoning/2026-10-18-review-received-publication-followup.md)
-records that mutable-path deletion was removed while pre-link parent substitution
-still leaves Finding 17 open.
-The [directory-relative fix](../reasoning/2026-10-18-review-received-dirfd-fix.md)
-records the Python standard-library descriptor publication fix and the migration
-runtime requirement.
-The [cleanup follow-up](../reasoning/2026-10-18-review-received-cleanup-followup.md)
-extends descriptor-relative operations to migration temp cleanup and marker
-creation; final migration and repository gates remain unverified.
-The [recovery-boundaries trace](../reasoning/2026-10-18-review-received-recovery-boundaries.md)
-records safe handling of a replaced temp file and recovery of a pending MCP
-marker journal write.
-The [temp-retention trace](../reasoning/2026-10-18-review-received-temp-retention.md)
-records why a refused parent-path race keeps only the pinned transaction temp
-for recovery.
-The [final gate retry trace](../reasoning/2026-10-18-review-received-final-gate-retry.md)
-records synchronized generated wiki files and the pending final test run.
-The [full-gate trace](../reasoning/2026-10-18-review-received-full-gate-passed.md)
-records the passing local `npm test` suites and the remaining owner-controlled
-QA and review steps.
+The October [source index](../index/reasoning.md) preserves the earlier
+dependency, migration, review and full-gate checkpoints. Current release
+eligibility is governed by the exact-commit sequence above.
 
 The closeout correction makes healthy health runs non-mutating and renews the
 current installed guidance and delivery checks. [Remediation trace](../reasoning/2026-10-18-qa-closeout-remediation.md)
@@ -168,10 +143,31 @@ The [rereview checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-rereview-che
 
 The agent wiki is not part of the release archive. Publish it with `node scripts/publish-wiki.js`. [Local wiki closeout](../reasoning/2026-10-24-local-wiki-untrack-closeout.md).
 
-The [QA automation checkpoint](../reasoning/2026-10-24-qa-automation-loop-in-progress.md)
-records the current repair loop. Publication required-evidence and sign-off
-integrity defects were found by independent review. The locally signed AI-SDLC
-contract is newer than the GitHub Wiki snapshot used by fresh CI, so Wiki
-publication and clean-checkout verification are prerequisites to exact-head QA
-evidence. The 6.0.0 Gate 1 oracle remains the tracked exception to the local
-Wiki rule.
+The [QA repair loop](../reasoning/2026-10-24-qa-automation-loop-in-progress.md)
+found release-signoff defects. The [Wiki checkpoint](../reasoning/2026-10-24-qa-automation-wiki-and-test-checkpoint.md)
+confirms the signed contract restores byte-identically; a host-coverage test
+failed, and final clean-checkout verification awaits a candidate commit.
+
+The [PR 159 repair checkpoint](../reasoning/2026-10-25-pr159-ci-repair-start.md)
+records the clean candidate head, verified signatures, required CI failures,
+and the separate owner-key, protected-fixture, and older public-archive gaps.
+The [PT-046 amendment candidate](../specs/ai-sdlc-harness/24-pr159-pt046-amendment-request.md)
+proposes only the two missing passing-evidence fixture lists; no protected
+bytes change before owner authorization and signing.
+The [readiness checkpoint](../reasoning/2026-10-25-pr159-readiness-boundaries-checkpoint.md)
+records the passing local archive proof, missing published release asset,
+disabled private vulnerability reporting, and exact owner-only boundaries.
+The [required-CI root-cause checkpoint](../reasoning/2026-10-25-pr159-required-ci-root-causes.md)
+records current coherence passing against live issue state and the catalogue
+job's missing Linux sandbox setup.
+The [documentation and review checkpoint](../reasoning/2026-10-25-pr159-doc-review-checkpoint.md)
+records the QA PR guidance and truthful security-reporting text; an actual
+private intake channel remains an owner-controlled release prerequisite.
+The [final-gate checkpoint](../reasoning/2026-10-25-pr159-final-gate-in-flight.md)
+records the fresh diff review and local test in flight before any push.
+The [first green full gate](../reasoning/2026-10-25-pr159-first-full-gate-green.md)
+records exit 0 and the tracked status edit that requires a final rerun.
+The [final-byte progress trace](../reasoning/2026-10-25-pr159-final-byte-gate-progress.md)
+records the rerun and independent review of the status addition.
+The [final local gate result](../reasoning/2026-10-25-pr159-final-local-gate-green.md)
+records a green exact-byte local gate before commit and hosted CI.

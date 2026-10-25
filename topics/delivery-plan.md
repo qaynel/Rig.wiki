@@ -23,11 +23,19 @@ contains concrete release commands.
 
 ## Current constraints
 
-The owner has re-signed the test:e2e script amendment, and the 16-file, 95-case
-oracle verifies. Existing test results belong to their earlier bytes; the full
-gate, final review and required CI evidence must be renewed after cleanup. The public install and tagged-download smoke checks
-require the published tag. Tracker closures remain prepared until promotion,
-publication and smoke testing complete.
+The 6.0.0 release is published and its GitHub issues are closed. The signed
+16-file oracle verifies. The [tracker reconciliation](../reasoning/2026-10-24-closed-ticket-tracker-reconciliation.md)
+aligns the old board, tickets and transition table with those live closures.
+The new AI-SDLC candidate still needs a final full gate, review and exact-head
+QA evidence on its own bytes.
+The [long-suite checkpoint](../reasoning/2026-10-24-qa-loop-long-suite-checkpoint.md)
+records the current diagnostic test and tracker check in flight.
+The [coherence checkpoint](../reasoning/2026-10-24-qa-loop-coherence-green-checkpoint.md)
+confirms that the reconciled tracker now passes against live GitHub issues.
+The [diagnostic suite checkpoint](../reasoning/2026-10-24-diagnostic-suite-red-checkpoint.md)
+records the first red run and focused retest work.
+The [sign-off checkpoint](../reasoning/2026-10-24-signoff-fail-closed-checkpoint.md)
+records the platform-mode safeguard and stable focused results.
 
 The local agent chooses relevant capabilities from one central corpus and
 proposes approved grafts into existing repository setup. Optional third-party

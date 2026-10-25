@@ -6,12 +6,35 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 
 | Date | State | Trace | Topics | Decisions | Tags |
 | --- | --- | --- | --- | --- | --- |
+| 2026-10-25 | current | [2026-10-25-select-security-fix-and-node22-signal-supervisor](../reasoning/2026-10-25-select-security-fix-and-node22-signal-supervisor.md) | the-two-gates | [] | trap |
+| 2026-10-25 | current | [2026-10-25-pr159-suite-progress-and-protection-gap](../reasoning/2026-10-25-pr159-suite-progress-and-protection-gap.md) | distribution-and-release, testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-required-ci-root-causes](../reasoning/2026-10-25-pr159-required-ci-root-causes.md) | distribution-and-release, testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-readiness-boundaries-checkpoint](../reasoning/2026-10-25-pr159-readiness-boundaries-checkpoint.md) | distribution-and-release, testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-long-suite-checkpoint](../reasoning/2026-10-25-pr159-long-suite-checkpoint.md) | distribution-and-release | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-first-full-gate-green](../reasoning/2026-10-25-pr159-first-full-gate-green.md) | distribution-and-release, testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-final-suite-continue](../reasoning/2026-10-25-pr159-final-suite-continue.md) | testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-final-suite-catalogue-pass](../reasoning/2026-10-25-pr159-final-suite-catalogue-pass.md) | testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-final-suite-active](../reasoning/2026-10-25-pr159-final-suite-active.md) | testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-final-local-gate-green](../reasoning/2026-10-25-pr159-final-local-gate-green.md) | distribution-and-release, testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-final-gate-long-catalogue](../reasoning/2026-10-25-pr159-final-gate-long-catalogue.md) | testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-final-gate-in-flight](../reasoning/2026-10-25-pr159-final-gate-in-flight.md) | distribution-and-release, testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-final-byte-gate-progress](../reasoning/2026-10-25-pr159-final-byte-gate-progress.md) | distribution-and-release | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-doc-review-checkpoint](../reasoning/2026-10-25-pr159-doc-review-checkpoint.md) | distribution-and-release, testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-ci-repair-start](../reasoning/2026-10-25-pr159-ci-repair-start.md) | distribution-and-release, testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-catalogue-full-suite-wait](../reasoning/2026-10-25-pr159-catalogue-full-suite-wait.md) | testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-catalogue-cpu-progress](../reasoning/2026-10-25-pr159-catalogue-cpu-progress.md) | testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-ai-sdlc-status-review](../reasoning/2026-10-25-ai-sdlc-status-review.md) | gate1-signing | — | trap |
+| 2026-10-25 | current → 2026-10-25-ai-sdlc-status-review (the "Not claimed" commit statement only) | [2026-10-25-ai-sdlc-status-review-correction](../reasoning/2026-10-25-ai-sdlc-status-review-correction.md) | gate1-signing | — | trap |
 | 2026-10-24 | current | [2026-10-24-wiki-local-only](../reasoning/2026-10-24-wiki-local-only.md) | agent-working-conventions | — | — |
 | 2026-10-24 | current → 2026-10-24-qa-closeout-issue-attachment | [2026-10-24-v6-release-tag-and-wiki-closeout](../reasoning/2026-10-24-v6-release-tag-and-wiki-closeout.md) | delivery-plan, distribution-and-release | [] | — |
+| 2026-10-24 | current | [2026-10-24-signoff-fail-closed-checkpoint](../reasoning/2026-10-24-signoff-fail-closed-checkpoint.md) | onboarding-flow, delivery-plan | — | security, testing |
 | 2026-10-24 | current | [2026-10-24-ship-the-kit-agent-decides-owner-decision](../reasoning/2026-10-24-ship-the-kit-agent-decides-owner-decision.md) | product-direction, onboarding, distribution-and-release, gate1-signing | ship every capability advertised and let the host agent graft; release approval needs real authentication with no secret leakage | owner-decision, onboarding, install-scope, release-authorisation |
 | 2026-10-24 | current | [2026-10-24-shell-backtick-command-substitution](../reasoning/2026-10-24-shell-backtick-command-substitution.md) | agent-working-conventions | — | trap |
 | 2026-10-24 | current | [2026-10-24-second-round-design-review](../reasoning/2026-10-24-second-round-design-review.md) | ai-sdlc-harness, the-two-gates, onboarding-flow, corpus-migration | — | — |
+| 2026-10-24 | current | [2026-10-24-qa-loop-long-suite-checkpoint](../reasoning/2026-10-24-qa-loop-long-suite-checkpoint.md) | delivery-plan | — | qa, checkpoint |
+| 2026-10-24 | current | [2026-10-24-qa-loop-coherence-green-checkpoint](../reasoning/2026-10-24-qa-loop-coherence-green-checkpoint.md) | delivery-plan | — | qa, checkpoint |
 | 2026-10-24 | superseded | [2026-10-24-qa-closeout-issue-attachment](../reasoning/2026-10-24-qa-closeout-issue-attachment.md) | delivery-plan | [] | — |
+| 2026-10-24 | current | [2026-10-24-qa-automation-wiki-and-test-checkpoint](../reasoning/2026-10-24-qa-automation-wiki-and-test-checkpoint.md) | distribution-and-release | — | qa, checkpoint |
 | 2026-10-24 | current | [2026-10-24-qa-automation-loop-in-progress](../reasoning/2026-10-24-qa-automation-loop-in-progress.md) | distribution-and-release | — | qa, review, checkpoint |
 | 2026-10-24 | current | [2026-10-24-protected-signoff-amendment-owner-approval](../reasoning/2026-10-24-protected-signoff-amendment-owner-approval.md) | gate1-signing, user-presence-approvals, the-two-gates | — | — |
 | 2026-10-24 | current | [2026-10-24-product-first-wiki-validation-checkpoint](../reasoning/2026-10-24-product-first-wiki-validation-checkpoint.md) | what-rig-is | — | — |
@@ -39,7 +62,9 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-10-24 | historical → 2026-10-24-final-product-traceability-validation.md | [2026-10-24-final-product-coverage-refinement](../reasoning/2026-10-24-final-product-coverage-refinement.md) | what-rig-is, the-two-gates, agent-working-conventions, onboarding-flow | — | progress, traceability, handoff |
 | 2026-10-24 | historical | [2026-10-24-final-product-contract-checkpoint](../reasoning/2026-10-24-final-product-contract-checkpoint.md) | what-rig-is, the-two-gates, agent-working-conventions | — | progress, traceability |
 | 2026-10-24 | historical | [2026-10-24-final-product-architecture-checkpoint](../reasoning/2026-10-24-final-product-architecture-checkpoint.md) | what-rig-is, the-two-gates, agent-working-conventions, onboarding-flow | — | progress, architecture, roadmap |
+| 2026-10-24 | current | [2026-10-24-diagnostic-suite-red-checkpoint](../reasoning/2026-10-24-diagnostic-suite-red-checkpoint.md) | delivery-plan | — | testing |
 | 2026-10-24 | current | [2026-10-24-configurable-user-signoff-owner-directive](../reasoning/2026-10-24-configurable-user-signoff-owner-directive.md) | the-two-gates, onboarding-flow | — | — |
+| 2026-10-24 | current | [2026-10-24-closed-ticket-tracker-reconciliation](../reasoning/2026-10-24-closed-ticket-tracker-reconciliation.md) | delivery-plan | — | tracker, qa, checkpoint |
 | 2026-10-24 | current | [2026-10-24-ai-sdlc-verification-and-catalogue-shards](../reasoning/2026-10-24-ai-sdlc-verification-and-catalogue-shards.md) | gate1-signing, host-and-ci-coverage | — | — |
 | 2026-10-24 | current → 2026-10-24-pre-signing-remediation-progress.md | [2026-10-24-ai-sdlc-signing-ready](../reasoning/2026-10-24-ai-sdlc-signing-ready.md) | gate1-signing, the-two-gates, agent-working-conventions | — | gate1, signing, testing |
 | 2026-10-24 | current | [2026-10-24-ai-sdlc-readiness-security-checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-security-checkpoint.md) | distribution-and-release, the-two-gates | — | interdependency |
