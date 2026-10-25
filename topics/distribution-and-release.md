@@ -163,11 +163,12 @@ job's missing Linux sandbox setup.
 The [documentation and review checkpoint](../reasoning/2026-10-25-pr159-doc-review-checkpoint.md)
 records the QA PR guidance and truthful security-reporting text; an actual
 private intake channel remains an owner-controlled release prerequisite.
-The [final-gate checkpoint](../reasoning/2026-10-25-pr159-final-gate-in-flight.md)
-records the fresh diff review and local test in flight before any push.
-The [first green full gate](../reasoning/2026-10-25-pr159-first-full-gate-green.md)
-records exit 0 and the tracked status edit that requires a final rerun.
-The [final-byte progress trace](../reasoning/2026-10-25-pr159-final-byte-gate-progress.md)
-records the rerun and independent review of the status addition.
+The [gate start](../reasoning/2026-10-25-pr159-final-gate-in-flight.md),
+[first pass](../reasoning/2026-10-25-pr159-first-full-gate-green.md), and
+[final rerun](../reasoning/2026-10-25-pr159-final-byte-gate-progress.md)
+trace the local verification sequence.
 The [final local gate result](../reasoning/2026-10-25-pr159-final-local-gate-green.md)
 records a green exact-byte local gate before commit and hosted CI.
+The [pushed CI and clean-install checkpoint](../reasoning/2026-10-25-pr159-pushed-ci-and-clean-install.md)
+records commit `6636ac3f`, passing macOS exact-SHA E2E, and the denied
+Linux/macOS workflow dispatch.

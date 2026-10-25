@@ -170,3 +170,6 @@ Earlier in-flight traces: [gate](../reasoning/2026-10-25-pr159-final-gate-in-fli
 The [final local gate result](../reasoning/2026-10-25-pr159-final-local-gate-green.md)
 records exit 0 on the nine-file tracked diff: main 1440/1445 pass, 0 fail,
 5 skipped; secret, Pi, and MCP suites all pass.
+The [pushed checkpoint](../reasoning/2026-10-25-pr159-pushed-ci-and-clean-install.md)
+records exact-SHA hosted CI in progress, macOS clean-install success, and
+the workflow-dispatch permission gap.

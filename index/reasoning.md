@@ -10,6 +10,7 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-10-25 | current | [2026-10-25-pr159-suite-progress-and-protection-gap](../reasoning/2026-10-25-pr159-suite-progress-and-protection-gap.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-required-ci-root-causes](../reasoning/2026-10-25-pr159-required-ci-root-causes.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-readiness-boundaries-checkpoint](../reasoning/2026-10-25-pr159-readiness-boundaries-checkpoint.md) | distribution-and-release, testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-pr159-pushed-ci-and-clean-install](../reasoning/2026-10-25-pr159-pushed-ci-and-clean-install.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-long-suite-checkpoint](../reasoning/2026-10-25-pr159-long-suite-checkpoint.md) | distribution-and-release | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-first-full-gate-green](../reasoning/2026-10-25-pr159-first-full-gate-green.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-final-suite-continue](../reasoning/2026-10-25-pr159-final-suite-continue.md) | testing-strategy | — | interdependency |

@@ -1,8 +1,8 @@
 # Deployment readiness tracker
 
 PR 159 is open from `vaibhav-kodiyan/ai-sdlc-harness` to `qa-prod` at
-`0bbe1c26d23e34eb20f89f79a4c9ffe6e46bc4c3`. The CI repair and public-doc
-cleanup are in progress and not yet committed; no new release is published. This tracker
+`6636ac3f655eb0ba98a9bd6fa1d9eb617a7e8114`. The CI repair and public-doc
+cleanup are pushed and exact-head hosted checks are in progress; no new release is published. This tracker
 supersedes the live-state role of the [archived handoff](../../archive/2026-10-24-implementation-handoff/README.md).
 The historical source tree is retained for provenance; its status claims are
 snapshots, not current release evidence. Raw inherited output is retained locally
@@ -17,6 +17,7 @@ at `.context/verification/inherited-npm-test-2026-10-24.log`.
 | Required PR CI repair | Coherence now passes 66/66 live tracker declarations and focused integration 1/1; catalogue shard 5 lacked the full job's sandbox setup, now copied into the uncommitted workflow edit | `node scripts/check-coherence.js`; focused coherence test; Docker Node 22 shard 24/24 with namespaces, 23/24 without; actionlint |
 | Advisory/public archive boundaries | PT-046's signed fixture lacks two required evidence classes; PT-017 requires owner key; v6.0.0 has no self-contained archive asset | [amendment candidate](24-pr159-pt046-amendment-request.md); old exact-head advisory logs |
 | Integrated local repository gate | Final exact-byte run exited 0: main 1440/1445 pass, 0 fail, 5 skipped; secrets 15, Pi 15, MCP 6 pass. | `.context/pr159-npm-test-final.log` |
+| Exact-SHA clean install | macOS arm64 fresh and existing repository scenarios passed; Linux/macOS hosted dispatch denied by HTTP 403 integration permission | `.context/pr159-clean-install-e2e.json`; GitHub dispatch error |
 | Independent repair-diff review | No additional code/doc defect; one high operational gap: no private reporting channel | `.context/pr159-independent-review.md` |
 
 ## Evidence on 2026-10-24
