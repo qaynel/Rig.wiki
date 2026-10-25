@@ -163,3 +163,7 @@ vendor-fixed paths. Moving them below `.break/` would disable those integrations
 the focused host suite passes 78/78 with the paths intact.
 
 The [owner CI-green directive](../reasoning/2026-10-25-ci-green-owner-request.md) requests a Luna-led fix loop. The [exact-log diagnosis](../reasoning/2026-10-25-ci-green-exact-log-diagnosis.md) identifies the missing contract wiki setup across the current OS jobs and the obsolete public archive in Docker; repair and a concrete authenticated release handoff are in progress.
+
+The [signature-boundary checkpoint](../reasoning/2026-10-25-ci-green-signature-boundary.md) records the implemented wiki-input repair, independent Luna review, and the three preexisting protected deltas requiring owner authentication; the old public archive still lacks the new manifest.
+
+The [owner signature verification](../reasoning/2026-10-25-ci-green-owner-signature-verified.md) records the authenticated digest, both passing oracle checks, and the minimal allowlist that includes the new programme manifest and signature in git.

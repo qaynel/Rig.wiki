@@ -1,9 +1,9 @@
 0d13ec83c8cf0aeaf3d22b525a0fd93701f81636f183064021e8c108c2c44fa4  rig/catalog/baseline/check-traceability.js
-76c1b5d0a15d276543e178a194d13971c38f0026a8569c4e605c53c38cef6a63  tests/ai-sdlc/_harness.js
+cc013b3ceeb090c15ab15b768178389bc02dfe27aa5e0e3bfb786c2adf7cbdb2  tests/ai-sdlc/_harness.js
 7c2ac8f8cc430370e5a771f3f21620512b43b136290fc5bd8b3358d109c359ed  tests/ai-sdlc/design.test.js
 e9c8f4762f2964188aa9051a64a796ed8226c9ea1309505ef9b1d9c451261979  tests/ai-sdlc/discovery.test.js
 5a139158708524e205615fa4b42f847763253931b9b176f87d53916e49089a2d  tests/ai-sdlc/efficiency.test.js
-441c0ba864277d31b364397e16c0236a7dbf6c7d011aa5b9fdb707689fa23508  tests/ai-sdlc/hardware-signing.test.js
+955d7d7c2df5c99338a99cf748e3c9a207f988db281fc197d816cd98eb66b820  tests/ai-sdlc/hardware-signing.test.js
 3f1aed4d1a6964f3e2f8f6ed5c29fef40335b81aae3ff6e6a2636e674914dae3  tests/ai-sdlc/install.test.js
 d608ed9a1d4d6a2edbe3cec051b79883ede8460d38a6e1d93b8c590ae4b6939b  tests/ai-sdlc/knowledge.test.js
 825d617a61d3d0ef7a3d893d3aca87785a62baf825c50ea8e0fb828b0d65d686  tests/ai-sdlc/learning.test.js
@@ -26,5 +26,5 @@ e034c95c01fc5a25ffa90a3019af0d5c6fb322c02537a6d1a9da0de7b716c68e  tests/ai-sdlc/
 b868e6c4f823e23d00438723af74706aa9e3053fcd6fd40c5520359c16bfb197  tests/ai-sdlc/workers.test.js
 7b2c5f8676e9eb0d54e6348e8f5dc5a92b6adf04afa1876d8ccf77d8052321b4  tests/traceability-invariant.test.js
 294abee9be8a1177db66f0cc750634a3b00c2a4ad07508225d6e637d3a481021  wiki/specs/ai-sdlc-harness/15-gate1-contract.md
-844421fd104336fe45d18af8a4f8b03fb0f887d1d4933822308b62ca88ae61f9  wiki/specs/ai-sdlc-harness/16-test-manifest.md
+e506b3ba81a30fb21f1f348cb9aff9df48b2c799681b94691a206e12c09ad3ed  wiki/specs/ai-sdlc-harness/16-test-manifest.md
 ead5920a9c24f0869acf070994f1aa28e42c1ff68c9ac591fd7fa9d4018f2903  wiki/specs/ai-sdlc-harness/17-customer-lifecycle.md

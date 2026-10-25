@@ -8,7 +8,13 @@ The historical source tree is retained for provenance; its status claims are
 snapshots, not current release evidence. Raw inherited output is retained locally
 at `.context/verification/inherited-npm-test-2026-10-24.log`.
 
-## Evidence on 2026-10-25
+## CI repair checkpoint — 2026-10-25 15:20 UTC
+
+Current branch head is `f675117669d4a79fdfbfac942438f29144bdb619`; the earlier SHA and rows below are historical evidence. Exact-head matrix jobs fail PT-017 because the ignored wiki contract is absent; Docker also fails PT-068/PT-077 on the old public archive. Luna prepared wiki restoration and contract-artifact sharing plus a configurable public release URL. Focused helper checks pass 8/8 and hosted-mode signing tests 2/2. Full local gate and push remain pending.
+
+Owner re-signed digest `e98d7997812acfb0bb368739ebef6bc57f76eab4321b72801d4061390e0c5093`; both programme and original 6.0.0 oracle now verify. The new programme manifest and signature are explicitly allowlisted for git; their prior omission would otherwise make CI depend on the wiki signature copy. Final suite and fresh-checkout replay are in progress. A self-contained new release needs owner authentication and exact-QA evidence; current bytes must not be attached to the existing v6.0.0 tag. Details: [checkpoint](../../reasoning/2026-10-25-ci-green-signature-boundary.md).
+
+## Earlier evidence on 2026-10-25
 
 | Check | Latest observed result | Evidence |
 |---|---|---|

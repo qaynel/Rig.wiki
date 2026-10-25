@@ -27,6 +27,8 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-10-25 | current | [2026-10-25-pr159-ci-repair-start](../reasoning/2026-10-25-pr159-ci-repair-start.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-catalogue-full-suite-wait](../reasoning/2026-10-25-pr159-catalogue-full-suite-wait.md) | testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-catalogue-cpu-progress](../reasoning/2026-10-25-pr159-catalogue-cpu-progress.md) | testing-strategy | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-ci-green-signature-boundary](../reasoning/2026-10-25-ci-green-signature-boundary.md) | host-and-ci-coverage, distribution-and-release | — | interdependency |
+| 2026-10-25 | current | [2026-10-25-ci-green-owner-signature-verified](../reasoning/2026-10-25-ci-green-owner-signature-verified.md) | host-and-ci-coverage, distribution-and-release | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-ci-green-owner-request](../reasoning/2026-10-25-ci-green-owner-request.md) | host-and-ci-coverage, distribution-and-release | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-ci-green-exact-log-diagnosis](../reasoning/2026-10-25-ci-green-exact-log-diagnosis.md) | host-and-ci-coverage, distribution-and-release | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-ai-sdlc-tracker-correction-and-next-phase-scope](../reasoning/2026-10-25-ai-sdlc-tracker-correction-and-next-phase-scope.md) | gate1-signing, delivery-plan, host-and-ci-coverage | — | — |
