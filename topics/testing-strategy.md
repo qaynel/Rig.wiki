@@ -148,13 +148,9 @@ by naming the exact missing module.
 records the initial 88-case lane. Current exact-head failures and their
 environment boundaries are in the PR 159 checkpoints below.
 
-The [PR 159 repair checkpoint](../reasoning/2026-10-25-pr159-ci-repair-start.md)
-records the newer exact-head advisory evidence: PT-017 needs the enrolled
-owner key, PT-046's protected fixture lacks required readiness evidence, and
-the v6.0.0 source download cannot prove the new self-contained archive cases.
-The [readiness checkpoint](../reasoning/2026-10-25-pr159-readiness-boundaries-checkpoint.md)
-records the focused PT-046 red and local archive/install 7/7 result with their
-different evidentiary limits.
+The [PR 159 repair](../reasoning/2026-10-25-pr159-ci-repair-start.md) and
+[readiness](../reasoning/2026-10-25-pr159-readiness-boundaries-checkpoint.md)
+traces distinguish PT-017, PT-046 and public-archive gaps from local passes.
 The [required-CI root-cause checkpoint](../reasoning/2026-10-25-pr159-required-ci-root-causes.md)
 records the 1/1 current coherence pass and the 24/24 versus 23/24 Node 22
 catalogue differential that isolates Linux sandbox preparation.
@@ -173,3 +169,5 @@ records exit 0 on the nine-file tracked diff: main 1440/1445 pass, 0 fail,
 The [pushed checkpoint](../reasoning/2026-10-25-pr159-pushed-ci-and-clean-install.md)
 records exact-SHA hosted CI in progress, macOS clean-install success, and
 the workflow-dispatch permission gap.
+The [Windows advisory checkpoint](../reasoning/2026-10-25-pr159-windows-advisory-root-causes.md)
+records a CRLF reproduction and the path fixes under test.

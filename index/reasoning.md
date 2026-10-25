@@ -7,6 +7,7 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | Date | State | Trace | Topics | Decisions | Tags |
 | --- | --- | --- | --- | --- | --- |
 | 2026-10-25 | current | [2026-10-25-select-security-fix-and-node22-signal-supervisor](../reasoning/2026-10-25-select-security-fix-and-node22-signal-supervisor.md) | the-two-gates | [] | trap |
+| 2026-10-25 | current | [2026-10-25-pr159-windows-advisory-root-causes](../reasoning/2026-10-25-pr159-windows-advisory-root-causes.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-suite-progress-and-protection-gap](../reasoning/2026-10-25-pr159-suite-progress-and-protection-gap.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-required-ci-root-causes](../reasoning/2026-10-25-pr159-required-ci-root-causes.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-readiness-boundaries-checkpoint](../reasoning/2026-10-25-pr159-readiness-boundaries-checkpoint.md) | distribution-and-release, testing-strategy | — | interdependency |

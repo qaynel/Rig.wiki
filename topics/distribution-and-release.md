@@ -149,14 +149,12 @@ confirms the signed contract restores byte-identically; a host-coverage test
 failed, and final clean-checkout verification awaits a candidate commit.
 
 The [PR 159 repair checkpoint](../reasoning/2026-10-25-pr159-ci-repair-start.md)
-records the clean candidate head, verified signatures, required CI failures,
-and the separate owner-key, protected-fixture, and older public-archive gaps.
+records signed-contract and public-archive boundaries.
 The [PT-046 amendment candidate](../specs/ai-sdlc-harness/24-pr159-pt046-amendment-request.md)
 proposes only the two missing passing-evidence fixture lists; no protected
 bytes change before owner authorization and signing.
 The [readiness checkpoint](../reasoning/2026-10-25-pr159-readiness-boundaries-checkpoint.md)
-records the passing local archive proof, missing published release asset,
-disabled private vulnerability reporting, and exact owner-only boundaries.
+records missing public and private reporting evidence.
 The [required-CI root-cause checkpoint](../reasoning/2026-10-25-pr159-required-ci-root-causes.md)
 records current coherence passing against live issue state and the catalogue
 job's missing Linux sandbox setup.
@@ -168,7 +166,10 @@ The [gate start](../reasoning/2026-10-25-pr159-final-gate-in-flight.md),
 [final rerun](../reasoning/2026-10-25-pr159-final-byte-gate-progress.md)
 trace the local verification sequence.
 The [final local gate result](../reasoning/2026-10-25-pr159-final-local-gate-green.md)
-records a green exact-byte local gate before commit and hosted CI.
+records a green local gate before commit and hosted CI.
 The [pushed CI and clean-install checkpoint](../reasoning/2026-10-25-pr159-pushed-ci-and-clean-install.md)
 records commit `6636ac3f`, passing macOS exact-SHA E2E, and the denied
 Linux/macOS workflow dispatch.
+The [Windows advisory checkpoint](../reasoning/2026-10-25-pr159-windows-advisory-root-causes.md)
+records checkout byte drift and native path separators that block Windows
+release evidence; a four-file repair is under verification.

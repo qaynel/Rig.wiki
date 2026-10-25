@@ -18,6 +18,7 @@ at `.context/verification/inherited-npm-test-2026-10-24.log`.
 | Advisory/public archive boundaries | PT-046's signed fixture lacks two required evidence classes; PT-017 requires owner key; v6.0.0 has no self-contained archive asset | [amendment candidate](24-pr159-pt046-amendment-request.md); old exact-head advisory logs |
 | Integrated local repository gate | Final exact-byte run exited 0: main 1440/1445 pass, 0 fail, 5 skipped; secrets 15, Pi 15, MCP 6 pass. | `.context/pr159-npm-test-final.log` |
 | Exact-SHA clean install | macOS arm64 fresh and existing repository scenarios passed; Linux/macOS hosted dispatch denied by HTTP 403 integration permission | `.context/pr159-clean-install-e2e.json`; GitHub dispatch error |
+| Windows advisory | 15 failures on first repair SHA, including CRLF tokenizer drift, native backslash manifest/diff paths, known PT-017/PT-046 and downstream failures. Four-file follow-up repair is uncommitted and under test. | `.context/pr159-advisory-6636ac3f.log`; isolated `core.autocrlf=true` clone |
 | Independent repair-diff review | No additional code/doc defect; one high operational gap: no private reporting channel | `.context/pr159-independent-review.md` |
 
 ## Evidence on 2026-10-24
