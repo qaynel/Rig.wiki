@@ -27,6 +27,7 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-10-25 | current | [2026-10-25-pr159-ci-repair-start](../reasoning/2026-10-25-pr159-ci-repair-start.md) | distribution-and-release, testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-catalogue-full-suite-wait](../reasoning/2026-10-25-pr159-catalogue-full-suite-wait.md) | testing-strategy | — | interdependency |
 | 2026-10-25 | current | [2026-10-25-pr159-catalogue-cpu-progress](../reasoning/2026-10-25-pr159-catalogue-cpu-progress.md) | testing-strategy | — | interdependency |
+| 2026-10-25 | current → 2026-10-25-ci-green-guarded-amendment-ready | [2026-10-25-ci-green-version-amendment-verified](../reasoning/2026-10-25-ci-green-version-amendment-verified.md) | host-and-ci-coverage, distribution-and-release | — | interdependency |
 | 2026-10-25 | superseded | [2026-10-25-ci-green-source-lifecycle-choice](../reasoning/2026-10-25-ci-green-source-lifecycle-choice.md) | host-and-ci-coverage, distribution-and-release | — | interdependency |
 | 2026-10-25 | superseded | [2026-10-25-ci-green-signature-boundary](../reasoning/2026-10-25-ci-green-signature-boundary.md) | host-and-ci-coverage, distribution-and-release | — | interdependency |
 | 2026-10-25 | superseded → 2026-10-25-ci-green-offline-pass-full-gate-wait | [2026-10-25-ci-green-release-preparation-and-amendment](../reasoning/2026-10-25-ci-green-release-preparation-and-amendment.md) | host-and-ci-coverage, distribution-and-release | — | interdependency |

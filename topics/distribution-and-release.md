@@ -143,3 +143,5 @@ Sources: [request](../reasoning/2026-10-25-ci-green-owner-request.md), [logs](..
 [Owner release-first decision](../reasoning/2026-10-25-ci-green-owner-release-first.md); [release/amendment preparation](../reasoning/2026-10-25-ci-green-release-preparation-and-amendment.md).
 
 [Guarded amendment and release handoff](../reasoning/2026-10-25-ci-green-guarded-amendment-ready.md): owner signature pending; focused checks pass.
+
+[Version amendment verified](../reasoning/2026-10-25-ci-green-version-amendment-verified.md): both oracles and the6.0.1 install check pass; final gate next.

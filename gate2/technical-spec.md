@@ -3174,3 +3174,9 @@ These block advertising or tagging version `6.0.0`:
 
 Green legacy tests cannot remove any blocker. The release evidence must prove
 the exact candidate and its QA checks.
+
+## 6.0.1 public archive CI repair
+
+The 6.0.1 candidate restores the published local wiki in the AI-SDLC archive job, verifies its signed programme against committed manifest/signature files, and shares contract inputs with all matrix and Docker jobs. Fresh-checkout regression preserves tracked oracle bytes and already-present files. The public Docker lane retains real-release downloads; a trusted repository variable selects the newly authenticated self-contained release asset after publication. Candidate artifact runs never count as public-distribution proof.
+
+Package metadata and public examples use 6.0.1; the owner-signed original oracle now derives release version from package.json, as its single-version-authority criterion requires. The new release follows the exact-QA health/clean-install eligibility and owner-authenticated publication sequence; v6.0.0 stays at its existing commit. The ephemeral operator handoff reuses the canonical builder, eligibility artifact, native GitHub CLI and single-root verifier, binds exact QA/source/archive/version, and resumes only matching partial uploads. Details: [owner amendment verification](../reasoning/2026-10-25-ci-green-version-amendment-verified.md).
