@@ -14,11 +14,12 @@ The [October 21 code-mode review](../reasoning/2026-10-21-code-mode-binding-revi
 
 Finding13's supported-provider execution remains honestly `unverified/first_run_required` wherever no real execution exists, as its acceptance contract permits; this never substitutes for GitHub PR checks. The release candidate is `6.0.1` (unreleased). Follow the ordered [deployment policy](../../rig/corpus/standards/change-management.md) and [closeout task list](../specs/close-everything/task-list.md). Production promotion requires automated health plus real-download clean-install evidence on the exact QA commit. No evidence carries across candidate changes.
 
-The [host cleanup and promotion audit](../reasoning/2026-10-24-host-directory-break-relocation-audit.md)
-keeps required host discovery trees at their vendor-defined paths and records no
-active alert-card artifact. The current branch remains dirty and five commits
-ahead of `origin/qa-prod`; it must be frozen, committed, tested and reviewed on
-final bytes before exact-head QA checks can begin.
+The [host cleanup audit](../reasoning/2026-10-24-host-directory-break-relocation-audit.md)
+keeps required host discovery trees at their vendor-defined paths. Current
+candidate `29ee1f73` is committed locally and clean; its final full gate is
+running. Fresh-checkout network-disabled Docker passes all 88 acceptance tests,
+while public-release download evidence remains pending the authenticated 6.0.1
+publication. [Current proof](../reasoning/2026-10-25-ci-green-committed-offline-proof.md).
 
 ## Historical records
 

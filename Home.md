@@ -114,7 +114,7 @@ rather than frozen.
 
 | Document | Standing |
 |---|---|
-| [`gate1/business-spec.md`](gate1/business-spec.md) + [`gate1/acceptance.md`](gate1/acceptance.md) + testing infrastructure | **Owner signature verified on 2026-10-17.** The 16-file, 95-case oracle includes the test:e2e package-script amendment. Current-byte full-gate and final review evidence are being renewed before delivery. |
+| [`gate1/business-spec.md`](gate1/business-spec.md) + [`gate1/acceptance.md`](gate1/acceptance.md) + testing infrastructure | **Owner signature verified on 2026-10-25.** The 16-file, 95-case oracle includes the test:e2e package-script and release-version-authority amendments. Current-byte full-gate and final review evidence are being renewed before delivery. |
 | [`gate2/technical-spec.md`](gate2/technical-spec.md) | **Checked for presence, not frozen.** The working technical design the code adapts to. No longer a second freeze and no longer blocks implementation; its open review findings are ordinary design work. |
 | [`specs/`](specs/) | Subordinate. Scope, status, coverage, and roadmap aids. They may describe work; they cannot override the gate. |
 

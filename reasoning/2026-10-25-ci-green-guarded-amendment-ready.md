@@ -3,7 +3,7 @@ date: 2026-10-25
 source: agent
 topics: host-and-ci-coverage, distribution-and-release
 decisions:
-status: current
+status: superseded
 supersedes: 2026-10-25-ci-green-release-preparation-and-amendment
 tags: interdependency
 summary: Guarded three-file version-authority amendment is independently reviewed and awaits owner invocation; authenticated release helper passes fixture-key recovery checks.

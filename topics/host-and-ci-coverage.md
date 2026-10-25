@@ -95,31 +95,14 @@ subagent-scoped hook event, a subagent hook that can only gate/observe rather
 than inject, or no hook mechanism at all — see host-coverage-spec §3.1a and
 [the disposition trace](../archive/2026-08/host-coverage-and-mcp-wiring.md).
 
-MCP disposition is unified (RIG-103/RIG-104, 2026-08-24; descriptor parity
-RIG-128/134.1, 2026-08-25): `rig/lib/mcp-hosts.js` derives one
-`{ disposition, autoWrite, file, key, descriptor }` table from
-`host-capabilities.js`'s researched `REGISTRY`. The writer (`renderers.js`)
-and the shipped host-contract (`contractFor`) both read that table, so
-Antigravity advertises the manual global file, CodeWhale advertises the repo
-redirect the writer uses, and pi emits an explicit unsupported contract
-without touching a user-owned `.omp/mcp.json`. The two paths' prior
-divergences are resolved: `pi` no longer auto-writes `.omp/mcp.json` (a
-pre-existing user file is preserved with migration guidance, AT-HOST-5, now
-covered end-to-end and not only via the catalogue path's `direct-require`
-test); OpenClaw's registry metadata was corrected to the shipped, tested shape
-(`.openclaw/openclaw.json`, nested `mcp.servers`) rather than the other way
-around; `codewhale`'s repo-write override (`DEEPSEEK_MCP_CONFIG` redirect) is
-now an explicit, documented exception to its raw `user_global` scope pending
-RIG-110's resolution of the underlying project-vs-global conflict. A single
-`mergeMcpEntry` merge writer places every JSON-shaped host's entry at its
-governing key, is idempotent + preserves unrelated entries for every valid
-shape (`tests/basic-mcp-merge.test.js`), and fail-closes on invalid JSON,
-JSON5, or a primitive in the dotted path so user bytes stay unchanged
-(`tests/repo-mcp-write-safety.test.js`). Network-capable (http-transport)
-MCP entries are evaluated through the same `evaluateAction` engine and the
-same active policy as shell/web, recorded on the install receipt — MCP is not
-an enforcement bypass. See
-[reasoning](../archive/2026-08/host-coverage-and-mcp-wiring.md).
+MCP disposition is derived once by `rig/lib/mcp-hosts.js` from the researched
+registry; renderer and shipped contract share it. Antigravity stays manual-global,
+CodeWhale uses its explicit `DEEPSEEK_MCP_CONFIG` redirect, pi emits no config
+and preserves legacy user files, and OpenClaw uses nested `mcp.servers`.
+The shared JSON merger preserves unrelated bytes, is idempotent, and refuses
+malformed JSON/JSON5 or primitive paths. HTTP MCP uses the same policy evaluator
+as shell/web. These contracts and the remaining project/global exception are
+recorded in [the MCP wiring source](../archive/2026-08/host-coverage-and-mcp-wiring.md).
 
 Antigravity MCP is first-class manual setup by owner decision (RIG-105), not an
 automatic global write. Onboarding renders the exact selected stdio
@@ -171,3 +154,15 @@ Sources: [request](../reasoning/2026-10-25-ci-green-owner-request.md), [diagnosi
 [Guarded amendment and release handoff](../reasoning/2026-10-25-ci-green-guarded-amendment-ready.md): owner signature pending; focused checks pass.
 
 [Version amendment verified](../reasoning/2026-10-25-ci-green-version-amendment-verified.md): both oracles and the6.0.1 install check pass; final gate next.
+
+[Signed candidate gate](../reasoning/2026-10-25-ci-green-final-signed-gate-running.md): commit 29ee1f73 is under final verification before push.
+
+[Committed offline proof](../reasoning/2026-10-25-ci-green-committed-offline-proof.md): 29ee1f73 passes 88/88; final full gate remains active.
+
+[Final-gate checkpoint](../reasoning/2026-10-25-ci-green-final-gate-ten-minute-checkpoint.md): candidate unchanged; full suite still active.
+
+[Public URL prepared](../reasoning/2026-10-25-ci-gate-url.md): CI targets the expected 6.0.1 release asset; the full gate is still running.
+
+[Gate progress](../reasoning/2026-10-25-ci-gate-running-1629.md): candidate remains unchanged; full suite still active.
+
+[Current gate](../reasoning/2026-10-25-ci-gate-1636.md): clean candidate awaits the actively executing full suite.

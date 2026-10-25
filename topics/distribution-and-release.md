@@ -59,21 +59,12 @@ enforces the promotion evidence; [`health.yml`](../../.github/workflows/health.y
 runs scheduled and manual health checks and reports one issue per failing SHA.
 Any change after evidence is gathered re-enters the sequence at its full-gate
 step.
-The [Review Received full-gate trace](../reasoning/2026-10-17-review-received-resolution-full-gate.md)
-records the earlier local full-suite run and the still-pending final-candidate
-verification. The [late findings trace](../reasoning/2026-10-17-review-received-resolution-late-findings.md)
-records the exact-SHA archive/tree checks and the owner-controlled Linux/macOS
-workflow evidence that remains open.
-The [clean-install harness trace](../reasoning/2026-10-17-review-received-resolution-clean-install.md)
-records the explicit MCP opt-in and disposable OpenClaw fixture. The
-[exact-candidate E2E trace](../reasoning/2026-10-17-review-received-resolution-exact-e2e.md)
-records the passing local-archive E2E and real-npm public-upgrade evidence,
-with the distinction from GitHub-hosted Linux/macOS checks.
-
-The [follow-up review fixes](../reasoning/2026-10-18-review-received-followup-fixes.md)
-record durable coverage for migration publication cleanup and interrupted
-upgrade MCP setup, along with the current upstream-fetch and exact-SHA E2E
-documentation contract.
+Earlier audits: [full gate](../reasoning/2026-10-17-review-received-resolution-full-gate.md),
+[lineage](../reasoning/2026-10-17-review-received-resolution-late-findings.md),
+[install fixture](../reasoning/2026-10-17-review-received-resolution-clean-install.md),
+[exact E2E](../reasoning/2026-10-17-review-received-resolution-exact-e2e.md), and
+[cleanup](../reasoning/2026-10-18-review-received-followup-fixes.md).
+These remain historical evidence, not certification of newer bytes.
 
 ## Evidence
 
@@ -145,3 +136,15 @@ Sources: [request](../reasoning/2026-10-25-ci-green-owner-request.md), [logs](..
 [Guarded amendment and release handoff](../reasoning/2026-10-25-ci-green-guarded-amendment-ready.md): owner signature pending; focused checks pass.
 
 [Version amendment verified](../reasoning/2026-10-25-ci-green-version-amendment-verified.md): both oracles and the6.0.1 install check pass; final gate next.
+
+[Signed candidate gate](../reasoning/2026-10-25-ci-green-final-signed-gate-running.md): commit 29ee1f73 is under final verification before push.
+
+[Committed offline proof](../reasoning/2026-10-25-ci-green-committed-offline-proof.md): 29ee1f73 passes 88/88; final full gate remains active.
+
+[Final-gate checkpoint](../reasoning/2026-10-25-ci-green-final-gate-ten-minute-checkpoint.md): candidate unchanged; full suite still active.
+
+[Public URL prepared](../reasoning/2026-10-25-ci-gate-url.md): CI targets the expected 6.0.1 release asset; the full gate is still running.
+
+[Gate progress](../reasoning/2026-10-25-ci-gate-running-1629.md): candidate remains unchanged; full suite still active.
+
+[Current gate](../reasoning/2026-10-25-ci-gate-1636.md): clean candidate awaits the actively executing full suite.
