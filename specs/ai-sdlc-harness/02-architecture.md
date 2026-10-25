@@ -309,3 +309,7 @@ host-specific implementation becomes the canonical corpus.
 Observability is the run record plus existing receipts and journals. The question
 it must answer without a conversation: *what phase is this in, what did the last
 attempt do, why did it stop, and what is the one next action.*
+
+## Release-first CI preparation — 2026-10-25
+
+PR/push Docker validation continues to download the public release archive, per the [owner decision](../../reasoning/2026-10-25-ci-green-owner-release-first.md). The current6.0.0 source archive predates the self-contained manifest, so a6.0.1 public asset must be built from a reviewed exact-QA candidate and published only after authenticated owner approval. The repository variable selects that new immutable release asset after publication. Candidate artifact and local offline passes remain separate evidence. Existing exact-QA health/real-download clean install and post-publication tagged smoke retain their required order. An ignored operator handoff may reuse the canonical archive builder, eligibility workflow artifact, native GitHub CLI, and single trust-root verifier; it must bind SHA/archive digest/version and reject stale evidence, incorrect signatures and conflicting existing tags/assets.

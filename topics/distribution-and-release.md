@@ -123,23 +123,7 @@ owner's smallest-complete-footprint test, and states the one leg still open:
 the archive has been built and installed clean offline, but not yet downloaded
 from a published release, so the real-download half of PT-077 is unproven.
 
-The [deployment handoff](../reasoning/2026-10-24-ai-sdlc-deployment-handoff.md)
-turns that open leg into an ordered procedure:
-[archived handoff](../archive/2026-10-24-implementation-handoff/NEXT-AGENT-INSTRUCTIONS.md) names the five phases
-between the current branch and a publishable candidate, and the four owner
-decisions that gate them.
-
-The [readiness remediation](../reasoning/2026-10-24-ai-sdlc-readiness-remediation-start.md) starts independent review and fresh verification; signatures remain intact. Owner amendment is needed for hardware-only signing and name-only release assertions. No deployment readiness is claimed.
-
-The [security checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-security-checkpoint.md) records eighteen independently found defects, active repairs, and the additional protected replay/publication contradictions.
-
-The [current owner directive](../reasoning/2026-10-24-ai-sdlc-readiness-owner-directive.md) authorises implementation, independent subagents, verification and cleanup before deployment, while preserving acceptance tests.
-
-The [baseline and relocation checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-baseline-and-relocation.md) records the completed quiet-machine baseline and preserved handoff. The [live tracker](../specs/ai-sdlc-harness/23-deployment-tracker.md) owns current readiness; the [amendment request](../specs/ai-sdlc-harness/22-oracle-amendment-request.md) remains unapplied.
-
-The [integration checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-integration-checkpoint.md) records complete kit staging, genuine inference/source adaptations, memory preservation and independent rereview. Four protected assertions remain red; no final readiness claim is made.
-
-The [rereview checkpoint](../reasoning/2026-10-24-ai-sdlc-readiness-rereview-checkpoint.md) records the further evidence-lineage repairs and the stale-lease fixture conflict.
+Earlier AI-SDLC design, remediation, security review and deployment handoffs remain in the [reasoning index](../index/reasoning.md). The [live deployment tracker](../specs/ai-sdlc-harness/23-deployment-tracker.md) records current readiness; historical checkpoints never certify newer bytes.
 
 The agent wiki is not part of the release archive. Publish it with `node scripts/publish-wiki.js`. [Local wiki closeout](../reasoning/2026-10-24-local-wiki-untrack-closeout.md).
 
@@ -148,34 +132,14 @@ found release-signoff defects. The [Wiki checkpoint](../reasoning/2026-10-24-qa-
 confirms the signed contract restores byte-identically; a host-coverage test
 failed, and final clean-checkout verification awaits a candidate commit.
 
-The [PR 159 repair checkpoint](../reasoning/2026-10-25-pr159-ci-repair-start.md)
-records signed-contract and public-archive boundaries.
-The [PT-046 amendment candidate](../specs/ai-sdlc-harness/24-pr159-pt046-amendment-request.md)
-proposes only the two missing passing-evidence fixture lists; no protected
-bytes change before owner authorization and signing.
-The [readiness checkpoint](../reasoning/2026-10-25-pr159-readiness-boundaries-checkpoint.md)
-records missing public and private reporting evidence.
-The [required-CI root-cause checkpoint](../reasoning/2026-10-25-pr159-required-ci-root-causes.md)
-records current coherence passing against live issue state and the catalogue
-job's missing Linux sandbox setup.
-The [documentation and review checkpoint](../reasoning/2026-10-25-pr159-doc-review-checkpoint.md)
-records the QA PR guidance and truthful security-reporting text; an actual
-private intake channel remains an owner-controlled release prerequisite.
-The [gate start](../reasoning/2026-10-25-pr159-final-gate-in-flight.md),
-[first pass](../reasoning/2026-10-25-pr159-first-full-gate-green.md), and
-[final rerun](../reasoning/2026-10-25-pr159-final-byte-gate-progress.md)
-trace the local verification sequence.
-The [final local gate result](../reasoning/2026-10-25-pr159-final-local-gate-green.md)
-records a green local gate before commit and hosted CI.
-The [pushed CI and clean-install checkpoint](../reasoning/2026-10-25-pr159-pushed-ci-and-clean-install.md)
-records commit `6636ac3f`, passing macOS exact-SHA E2E, and the denied
-Linux/macOS workflow dispatch.
-The [Windows advisory checkpoint](../reasoning/2026-10-25-pr159-windows-advisory-root-causes.md)
-records checkout byte drift and native path separators that block Windows
-release evidence; a four-file repair is under verification.
+Earlier PR 159 evidence: [repair](../reasoning/2026-10-25-pr159-ci-repair-start.md), [amendment](../specs/ai-sdlc-harness/24-pr159-pt046-amendment-request.md), [readiness](../reasoning/2026-10-25-pr159-readiness-boundaries-checkpoint.md), [CI diagnosis](../reasoning/2026-10-25-pr159-required-ci-root-causes.md), [docs/review](../reasoning/2026-10-25-pr159-doc-review-checkpoint.md), [gate start](../reasoning/2026-10-25-pr159-final-gate-in-flight.md), [first pass](../reasoning/2026-10-25-pr159-first-full-gate-green.md), [rerun](../reasoning/2026-10-25-pr159-final-byte-gate-progress.md), [local pass](../reasoning/2026-10-25-pr159-final-local-gate-green.md), [push/install](../reasoning/2026-10-25-pr159-pushed-ci-and-clean-install.md), [Windows](../reasoning/2026-10-25-pr159-windows-advisory-root-causes.md). These are historical observations, not current-candidate certification.
 
-The [owner CI-green directive](../reasoning/2026-10-25-ci-green-owner-request.md) requests a Luna-led fix loop. The [exact-log diagnosis](../reasoning/2026-10-25-ci-green-exact-log-diagnosis.md) identifies the missing contract wiki setup across the current OS jobs and the obsolete public archive in Docker; repair and a concrete authenticated release handoff are in progress.
+## Current CI repair
 
-The [signature-boundary checkpoint](../reasoning/2026-10-25-ci-green-signature-boundary.md) records the implemented wiki-input repair, independent Luna review, and the three preexisting protected deltas requiring owner authentication; the old public archive still lacks the new manifest.
+The owner chose a new authenticated release before PR public-download checks can pass. Keep those checks against the public release; candidate artifact tests are local evidence only. Both oracles verify after the owner signature, and fresh-checkout/network-disabled Docker replays passed all 88 tests. The first full suite failed only this hub's byte budget; concise synthesis replaces repeated progress summaries. Version 6.0.1 preparation is in flight; no release is published.
 
-The [owner signature verification](../reasoning/2026-10-25-ci-green-owner-signature-verified.md) records the authenticated digest, both passing oracle checks, and the minimal allowlist that includes the new programme manifest and signature in git.
+Sources: [request](../reasoning/2026-10-25-ci-green-owner-request.md), [logs](../reasoning/2026-10-25-ci-green-exact-log-diagnosis.md), [signature boundary](../reasoning/2026-10-25-ci-green-signature-boundary.md), [owner signature](../reasoning/2026-10-25-ci-green-owner-signature-verified.md), [fresh checkout](../reasoning/2026-10-25-ci-green-fresh-checkout-pass.md), [suite](../reasoning/2026-10-25-ci-green-full-gate-progress.md), [source choice](../reasoning/2026-10-25-ci-green-source-lifecycle-choice.md), [offline pass](../reasoning/2026-10-25-ci-green-offline-pass-full-gate-wait.md).
+
+[Owner release-first decision](../reasoning/2026-10-25-ci-green-owner-release-first.md); [release/amendment preparation](../reasoning/2026-10-25-ci-green-release-preparation-and-amendment.md).
+
+[Guarded amendment and release handoff](../reasoning/2026-10-25-ci-green-guarded-amendment-ready.md): owner signature pending; focused checks pass.

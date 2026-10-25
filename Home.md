@@ -118,7 +118,7 @@ rather than frozen.
 | [`gate2/technical-spec.md`](gate2/technical-spec.md) | **Checked for presence, not frozen.** The working technical design the code adapts to. No longer a second freeze and no longer blocks implementation; its open review findings are ordinary design work. |
 | [`specs/`](specs/) | Subordinate. Scope, status, coverage, and roadmap aids. They may describe work; they cannot override the gate. |
 
-See [status](status.md) for current work and [the release checkpoint](topics/the-overhaul.md) for the remaining QA/prod sequence. The current candidate version is `6.0.0`; publication and tracker closure follow the deployment policy.
+See [status](status.md) for current work and [the release checkpoint](topics/the-overhaul.md) for the remaining QA/prod sequence. The current candidate version is `6.0.1` (unreleased); publication and tracker closure follow the deployment policy.
 
 ---
 

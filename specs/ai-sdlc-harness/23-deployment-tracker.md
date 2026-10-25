@@ -8,11 +8,15 @@ The historical source tree is retained for provenance; its status claims are
 snapshots, not current release evidence. Raw inherited output is retained locally
 at `.context/verification/inherited-npm-test-2026-10-24.log`.
 
-## CI repair checkpoint — 2026-10-25 15:20 UTC
+## Current release preparation — 2026-10-25 16:01 UTC
 
-Current branch head is `f675117669d4a79fdfbfac942438f29144bdb619`; the earlier SHA and rows below are historical evidence. Exact-head matrix jobs fail PT-017 because the ignored wiki contract is absent; Docker also fails PT-068/PT-077 on the old public archive. Luna prepared wiki restoration and contract-artifact sharing plus a configurable public release URL. Focused helper checks pass 8/8 and hosted-mode signing tests 2/2. Full local gate and push remain pending.
+The owner chose to retain public-release downloads on PRs and prepare a new authenticated release first. Version6.0.1 metadata and public examples are prepared locally; v6.0.0 remains unchanged. No new tag/release/push or QA promotion is claimed.
 
-Owner re-signed digest `e98d7997812acfb0bb368739ebef6bc57f76eab4321b72801d4061390e0c5093`; both programme and original 6.0.0 oracle now verify. The new programme manifest and signature are explicitly allowlisted for git; their prior omission would otherwise make CI depend on the wiki signature copy. Final suite and fresh-checkout replay are in progress. A self-contained new release needs owner authentication and exact-QA evidence; current bytes must not be attached to the existing v6.0.0 tag. Details: [checkpoint](../../reasoning/2026-10-25-ci-green-signature-boundary.md).
+The AI-SDLC programme verifies at owner-signed digest e98d7997812acfb0bb368739ebef6bc57f76eab4321b72801d4061390e0c5093. The original95-case oracle also verifies but its literal6.0.0 install assertion blocks the6.0.1 candidate. A three-file version-authority amendment is reviewed and awaits the owner at digest9844c38869271237765816473f326e68cd2b35a4d9125ced56a0a2e10950ee66; live protected bytes remain unchanged.
+
+Fresh-checkout and network-disabled Docker candidate runs passed88/88. The earlier full suite passed1439/1445 with1 wiki-budget failure and5 skips; the hub budget is now repaired (wiki checks29/29). Version/archive/preparation/standards17/17 and MCP6/6 pass. A new full gate and fresh release review must follow the owner's amendment. Local candidate archive success is not public-release evidence. The guarded local publication helper is under final independent review; it requires exact-QA eligibility and a fresh owner SSHSIG before publication.
+
+Details: [current handoff](../../reasoning/2026-10-25-ci-green-guarded-amendment-ready.md), [owner release-first choice](../../reasoning/2026-10-25-ci-green-owner-release-first.md).
 
 ## Earlier evidence on 2026-10-25
 

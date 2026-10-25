@@ -162,8 +162,10 @@ confirms that the tracked host trees remain functional discovery adapters at
 vendor-fixed paths. Moving them below `.break/` would disable those integrations;
 the focused host suite passes 78/78 with the paths intact.
 
-The [owner CI-green directive](../reasoning/2026-10-25-ci-green-owner-request.md) requests a Luna-led fix loop. The [exact-log diagnosis](../reasoning/2026-10-25-ci-green-exact-log-diagnosis.md) identifies the missing contract wiki setup across the current OS jobs and the obsolete public archive in Docker; repair and a concrete authenticated release handoff are in progress.
+Current repair: both signed oracles verify; wiki restoration and contract artifact sharing repair the hosted missing-input failure. Fresh-checkout and network-disabled Docker candidate runs pass all 88 tests. The owner chose to retain public-download PR checks and prepare an authenticated 6.0.1 release first; publication proof remains pending.
 
-The [signature-boundary checkpoint](../reasoning/2026-10-25-ci-green-signature-boundary.md) records the implemented wiki-input repair, independent Luna review, and the three preexisting protected deltas requiring owner authentication; the old public archive still lacks the new manifest.
+Sources: [request](../reasoning/2026-10-25-ci-green-owner-request.md), [diagnosis](../reasoning/2026-10-25-ci-green-exact-log-diagnosis.md), [signature boundary](../reasoning/2026-10-25-ci-green-signature-boundary.md), [owner signature](../reasoning/2026-10-25-ci-green-owner-signature-verified.md), [fresh checkout](../reasoning/2026-10-25-ci-green-fresh-checkout-pass.md), [suite](../reasoning/2026-10-25-ci-green-full-gate-progress.md), [source choice](../reasoning/2026-10-25-ci-green-source-lifecycle-choice.md), [offline pass](../reasoning/2026-10-25-ci-green-offline-pass-full-gate-wait.md).
 
-The [owner signature verification](../reasoning/2026-10-25-ci-green-owner-signature-verified.md) records the authenticated digest, both passing oracle checks, and the minimal allowlist that includes the new programme manifest and signature in git.
+[Owner release-first decision](../reasoning/2026-10-25-ci-green-owner-release-first.md); [release/amendment preparation](../reasoning/2026-10-25-ci-green-release-preparation-and-amendment.md).
+
+[Guarded amendment and release handoff](../reasoning/2026-10-25-ci-green-guarded-amendment-ready.md): owner signature pending; focused checks pass.

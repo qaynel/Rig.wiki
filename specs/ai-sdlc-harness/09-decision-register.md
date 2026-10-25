@@ -44,3 +44,7 @@ Owner rulings in the [verbatim product-first directive](../../reasoning/2026-10-
 The first vertical slice is one complete local task through the existing gates, then deeper memory, cost routing, retention and improvement. Existing `wiki-query` supplies lexical fallback; a pinned local model/runtime candidate supplies required offline meaning-based search for the public release. Planned narrow ports and the model candidate are listed in [the source matrix](12-reuse-plan.md); none is installed by this planning package. The technical implementation may revise these choices after the oracle is locked, provided the owner-visible behavior and signed acceptance remain satisfied.
 
 No further owner choice is required to finish this planning package. Future Gate 1 signing is the established owner action for implementation, not an open architecture question.
+
+## CI release preparation — 2026-10-25
+
+The [owner chose](../../reasoning/2026-10-25-ci-green-owner-release-first.md) to keep public-release archive downloads on PRs and prepare a new authenticated release first. Candidate Actions artifacts remain test transport only and cannot substitute for public-distribution proof. Prepare6.0.1 at the exact QA commit, retain exact-SHA health and real-download clean-install eligibility, and require the existing Gate1 owner signature before publication. The6.0.0 tag must not move. A version-authority oracle amendment is prepared but not applied; current authority and signature stay in force until owner authentication.

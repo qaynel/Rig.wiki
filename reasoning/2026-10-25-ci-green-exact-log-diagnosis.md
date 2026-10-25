@@ -3,7 +3,7 @@ date: 2026-10-25
 source: agent
 topics: host-and-ci-coverage, distribution-and-release
 decisions:
-status: current
+status: superseded
 supersedes:
 tags: interdependency
 summary: All three current OS jobs fail on absent ignored contract wiki; Docker also downloads an obsolete source archive. Luna repair and owner release handoff are in progress.

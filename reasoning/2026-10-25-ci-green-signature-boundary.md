@@ -3,7 +3,7 @@ date: 2026-10-25
 source: agent
 topics: host-and-ci-coverage, distribution-and-release
 decisions:
-status: current
+status: superseded
 supersedes:
 tags: interdependency
 summary: Luna repair restores wiki inputs and allows a public release URL; existing three-file protected delta requires owner re-signing before full CI can be green.
