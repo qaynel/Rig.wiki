@@ -6,6 +6,21 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 
 | Date | State | Trace | Topics | Decisions | Tags |
 | --- | --- | --- | --- | --- | --- |
+| 2026-10-26 | current | [2026-10-26-pr159-review-gate-and-skipped-items](../reasoning/2026-10-26-pr159-review-gate-and-skipped-items.md) | ai-sdlc-harness, release-promotion, test-adequacy | — | review |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-start-0805](../reasoning/2026-10-26-pr159-resolution-start-0805.md) | the-overhaul | — | review, remediation |
+| 2026-10-26 | current | [2026-10-26-pr159-resolution-complete-0845](../reasoning/2026-10-26-pr159-resolution-complete-0845.md) | the-overhaul | — | review, verification |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-checkpoint-0843](../reasoning/2026-10-26-pr159-resolution-checkpoint-0843.md) | the-overhaul | — | review, verification |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-checkpoint-0840](../reasoning/2026-10-26-pr159-resolution-checkpoint-0840.md) | the-overhaul | — | review, verification |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-checkpoint-0837](../reasoning/2026-10-26-pr159-resolution-checkpoint-0837.md) | the-overhaul | — | review, verification |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-checkpoint-0834](../reasoning/2026-10-26-pr159-resolution-checkpoint-0834.md) | the-overhaul | — | review, verification |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-checkpoint-0831](../reasoning/2026-10-26-pr159-resolution-checkpoint-0831.md) | the-overhaul | — | review, verification |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-checkpoint-0828](../reasoning/2026-10-26-pr159-resolution-checkpoint-0828.md) | the-overhaul | — | review, remediation |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-checkpoint-0825](../reasoning/2026-10-26-pr159-resolution-checkpoint-0825.md) | the-overhaul | — | review, remediation |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-checkpoint-0821](../reasoning/2026-10-26-pr159-resolution-checkpoint-0821.md) | the-overhaul | — | review, remediation |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-checkpoint-0816](../reasoning/2026-10-26-pr159-resolution-checkpoint-0816.md) | the-overhaul | — | review, remediation |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-checkpoint-0812](../reasoning/2026-10-26-pr159-resolution-checkpoint-0812.md) | the-overhaul | — | review, remediation |
+| 2026-10-26 | historical | [2026-10-26-pr159-resolution-checkpoint-0809](../reasoning/2026-10-26-pr159-resolution-checkpoint-0809.md) | the-overhaul | — | review, remediation |
+| 2026-10-26 | current | [2026-10-26-pr159-qa-prod-review](../reasoning/2026-10-26-pr159-qa-prod-review.md) | ai-sdlc-harness, release-promotion, user-signoff, offline-semantic-search | — | review |
 | 2026-10-26 | superseded → 2026-10-26-ci-green-binding-review-failed.md | [2026-10-26-ci-green-preflight-path-fix-ready](../reasoning/2026-10-26-ci-green-preflight-path-fix-ready.md) | host-and-ci-coverage, distribution-and-release | — | security, review, interdependency |
 | 2026-10-26 | superseded → 2026-10-26-ci-green-preflight-path-fix-ready.md | [2026-10-26-ci-green-preflight-path-committed](../reasoning/2026-10-26-ci-green-preflight-path-committed.md) | host-and-ci-coverage, distribution-and-release | — | security, review, verification |
 | 2026-10-26 | current → 2026-10-26-ci-green-catalogue-still-running-0451.md | [2026-10-26-ci-green-phase-fix-fullgate-pass-0454](../reasoning/2026-10-26-ci-green-phase-fix-fullgate-pass-0454.md) | host-and-ci-coverage, distribution-and-release | — | verification, release, review |

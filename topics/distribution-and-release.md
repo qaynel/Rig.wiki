@@ -102,7 +102,7 @@ current installed guidance and delivery checks. [Remediation trace](../reasoning
 Offline meaning-based memory search ships inside the public archive. The
 selected model is `minishlab/potion-base-2M` (MIT), a model2vec static
 distillation of `baai/bge-base-en-v1.5`, int8-quantised to 2,007,904 bytes and
-paired with its published `vocab.txt`; inference is a wordpiece tokenisation, a
+paired with its published `vocab.txt` (retaining inherited Apache-2.0 vocabulary terms alongside MIT); inference is a wordpiece tokenisation, a
 table lookup and a mean, so there is no ONNX runtime, no native binary, no
 model server and no first-run download on any supported platform. Assets,
 licence, sizes and sha256 digests are declared in

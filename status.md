@@ -6,6 +6,9 @@ This page is generated from current reasoning traces. Read the linked trace for 
 
 ## Current
 
+- **2026-10-26 — [2026-10-26-pr159-review-gate-and-skipped-items](reasoning/2026-10-26-pr159-review-gate-and-skipped-items.md)**: PR 159 local full gate exits 0 (1446/1451 pass, 5 environment skips); the five previously unreviewed areas are now covered, adding items N-17 to I-20.
+- **2026-10-26 — [2026-10-26-pr159-resolution-complete-0845](reasoning/2026-10-26-pr159-resolution-complete-0845.md)**: Fourteen autonomous PR159 review items are resolved; final npm gate passes 1463/1468 core (five environment skips), secret 19/19, Pi15/15 and MCP6/6; owner-only questionnaire is ready.
+- **2026-10-26 — [2026-10-26-pr159-qa-prod-review](reasoning/2026-10-26-pr159-qa-prod-review.md)**: PR 159 (AI-SDLC harness) QA/production review — 15 findings; 4 integrity/secret-leak issues block promotion as specified.
 - **2026-10-26 — [2026-10-26-ci-green-phase-fix-fullgate-pass-0454](reasoning/2026-10-26-ci-green-phase-fix-fullgate-pass-0454.md)**: Final full gate passed on b2d6bd2a, and a concrete owner packet is ready for explicit approval of one binding-review rerun.
 - **2026-10-26 — [2026-10-26-ci-green-phase-boundary-fix-reviewed-0435](reasoning/2026-10-26-ci-green-phase-boundary-fix-reviewed-0435.md)**: Independent review of the phase-boundary fix is green; a fresh full gate remains required.
 - **2026-10-26 — [2026-10-26-ci-green-phase-boundary-fix-0432](reasoning/2026-10-26-ci-green-phase-boundary-fix-0432.md)**: The two review findings have a scoped caller-local fix and passing focused tests; the final full gate is still required.

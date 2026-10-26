@@ -1,5 +1,7 @@
 # Deployment readiness tracker
 
+Current PR159 remediation is tracked in the [review resolution tracker](25-pr159-review-tracker.md). Earlier evidence below is historical and does not certify the changed candidate.
+
 PR 159 is open from `vaibhav-kodiyan/ai-sdlc-harness` to `qa-prod` at
 `6636ac3f655eb0ba98a9bd6fa1d9eb617a7e8114`. The CI repair and public-doc
 cleanup are pushed and exact-head hosted checks are in progress; no new release is published. This tracker

@@ -21,6 +21,8 @@ running. Fresh-checkout network-disabled Docker passes all 88 acceptance tests,
 while public-release download evidence remains pending the authenticated 6.0.1
 publication. [Current proof](../reasoning/2026-10-25-ci-green-committed-offline-proof.md).
 
+The [PR159 remediation closeout](../reasoning/2026-10-26-pr159-resolution-complete-0845.md) records fourteen autonomous corrections and a green final full gate: core1463/1468 (five environment skips), secrets19/19, Pi15/15, MCP6/6. Both frozen contracts verify. The [review tracker](../specs/ai-sdlc-harness/25-pr159-review-tracker.md) preserves each acceptance outcome; the [owner questionnaire](../specs/ai-sdlc-harness/26-pr159-owner-questionnaire.md), [amendment request](../specs/ai-sdlc-harness/27-pr159-oracle-amendment-request.md) and [technical design](../specs/ai-sdlc-harness/28-pr159-remediation-design.md) record the remaining protected evidence/signing/release/admin boundaries. The ordinary lane is85pass, zero regressions and three environment gaps. No public-release proof or production readiness is claimed.
+
 ## Historical records
 
 Earlier October closeouts and the September overhaul remain available in the [reasoning index](../index/reasoning.md), [close-everything scope](../specs/close-everything/), and [timeline](../index/timeline.md). They explain prior decisions and snapshots; they do not certify the current candidate. Rig remains one central corpus with agent-led, repository-aware onboarding. See [What Rig is](what-rig-is.md) and [Onboarding flow](onboarding-flow.md).
