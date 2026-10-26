@@ -67,3 +67,9 @@ release records remains unresolved; no acceptance outcome is changed for it.
 
 The second review's pi-extension/Hermes note is informational: source was not
 changed there; the ordinary version check confirms eight files at 6.0.1.
+
+
+The completed tracker, questionnaire and companion design were published to the
+GitHub Wiki after the mandatory exact-staged-snapshot secret preflight passed
+(initial remediation snapshot `e534baf`, 2026-10-26). Product source changes
+remain local and uncommitted; no product branch push, release or merge occurred.

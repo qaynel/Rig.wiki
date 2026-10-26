@@ -121,5 +121,3 @@ versus frozen acknowledgement publication; the two protected proof-strength
 corrections; exhausted binding-review authorization; enrolled-key evidence;
 authenticated publication and real public-download evidence; repository admin
 security/digest configuration. Pending acceptance results remain unchanged.
-Environment-bound result classification was fixed outside the frozen harness
-and is deliberately absent from this questionnaire.
