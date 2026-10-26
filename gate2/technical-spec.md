@@ -3180,3 +3180,16 @@ the exact candidate and its QA checks.
 The 6.0.1 candidate restores the published local wiki in the AI-SDLC archive job, verifies its signed programme against committed manifest/signature files, and shares contract inputs with all matrix and Docker jobs. Fresh-checkout regression preserves tracked oracle bytes and already-present files. The public Docker lane retains real-release downloads; a trusted repository variable selects the newly authenticated self-contained release asset after publication. Candidate artifact runs never count as public-distribution proof.
 
 Package metadata and public examples use 6.0.1; the owner-signed original oracle now derives release version from package.json, as its single-version-authority criterion requires. The new release follows the exact-QA health/clean-install eligibility and owner-authenticated publication sequence; v6.0.0 stays at its existing commit. The ephemeral operator handoff reuses the canonical builder, eligibility artifact, native GitHub CLI and single-root verifier, binds exact QA/source/archive/version, and resumes only matching partial uploads. Details: [owner amendment verification](../reasoning/2026-10-25-ci-green-version-amendment-verified.md).
+
+AI-SDLC phase changes validate each required artifact through the contained
+path check, so an outside symlink cannot satisfy a prerequisite. They read
+`.rig/run.json` through the contained policy-path check and publish it through
+the existing exclusive atomic writer. A repository `.rig` symlink that escapes
+its root, or a planted temporary-file symlink, must block the escape before any
+outside bytes change. If a write fails before rename, the prior run record stays
+unchanged and the phase is refused. If the writer reports an error after rename,
+preflight rereads the run record through `policyPath` and compares exact bytes:
+an exact match reports the visible phase as allowed with
+`durability: 'uncertain'` and a warning, because directory sync may have failed;
+unreadable or different bytes remain a refusal. The phase-safety regression
+covers outside prerequisite symlinks and injected pre- and post-rename failures.

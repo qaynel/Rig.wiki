@@ -165,4 +165,4 @@ Sources: [request](../reasoning/2026-10-25-ci-green-owner-request.md), [diagnosi
 
 [Gate progress](../reasoning/2026-10-25-ci-gate-running-1629.md): candidate remains unchanged; full suite still active.
 
-[Current gate](../reasoning/2026-10-25-ci-gate-1636.md): clean candidate awaits the actively executing full suite.
+[Current final gate](../reasoning/2026-10-26-ci-green-phase-fix-fullgate-pass-0454.md): final npm gate exited0 on b2d6bd2a; core1446/1451 (five skips), Pi15/15 and MCP6/6. Owner approval is required before any third binding review.
