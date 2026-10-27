@@ -27,3 +27,33 @@ The owner authorizes completing the existing scope without repeat permission pro
 - Acceptance IDs: [acceptance index](../index/acceptance-cases.md)
 - Historical review sources: [reviews](../sources/reviews/)
 - Delivery sequence: [change-management policy](../../rig/corpus/standards/change-management.md)
+
+The [2026-10-27 owner directive](../reasoning/2026-10-27-pr159-owner-lifecycle-and-convergence.md) supersedes release-first-on-PR instructions: ordinary QA uses unprivileged CI; production certification and authenticated publication remain separate, and post-publication checks use actual trusted published bytes. Review remediation must converge without losing history; protected corrections are prepared together for owner signing.
+
+Current preparation: [diagnosis and worker boundaries](../reasoning/2026-10-27-pr159-diagnosis-0656.md).
+
+[Integration checkpoint](../reasoning/2026-10-27-pr159-integration-0701.md): lifecycle checks pass; provenance and review remediation are still being verified.
+
+[Review preflight](../reasoning/2026-10-27-pr159-review-preflight-0705.md) found five concrete convergence gaps now in batch remediation.
+
+[Amendment draft](../reasoning/2026-10-27-pr159-amendment-draft-0710.md) exists unapplied; primary-test coverage and historical publication proof remain under verification.
+
+[Isolated amendment and targeted re-review](../reasoning/2026-10-27-pr159-isolated-amendment-0713.md): graph complete; convergence fixes pass; disposition check results remain reviewer assertions.
+
+[Verification checkpoint](../reasoning/2026-10-27-pr159-verification-0717.md): integrated56/56; isolated proposed88/89, one owner-key gap; provenance freshness in progress.
+
+[Final gate start](../reasoning/2026-10-27-pr159-final-gate-start-0721.md): source frozen, focused63/63, full npm and live/proposed acceptance evidence renewing.
+
+[Handoff boundary correction](../reasoning/2026-10-27-pr159-handoff-boundary-0724.md): superseded gate stopped for required trust-root projection repair; live acceptance remains83/88 with five explicit pending results.
+
+[Handoff reproduction](../reasoning/2026-10-27-pr159-handoff-reproduction-0729.md): deterministic trust-root projection failure reproduced; narrow same-root repair in progress.
+
+[Final verification](../reasoning/2026-10-27-pr159-final-verification-0733.md): code frozen; proposed87/88 (owner key), live83/88 (five named pending); full gate active.
+
+[Hash and handoff verification](../reasoning/2026-10-27-pr159-hash-and-handoff-0736.md):84 unique primary tests, all proposal hashes verified, parent handoff8/8; full gate active.
+
+[Gate progress](../reasoning/2026-10-27-pr159-gate-progress-0739.md): frozen bytes unchanged; full gate active; wiki preflight853/zero findings.
+
+[Source validation](../reasoning/2026-10-27-pr159-source-validation-0747.md): installed-context index gap recorded, no policy weakened; generated output removed from candidate; frozen hash restored.
+
+[Full gate green](../reasoning/2026-10-27-pr159-full-gate-green-0753.md): core1478/1483, five skips; secrets19/19, Pi15/15, MCP6/6; frozen bytes unchanged.

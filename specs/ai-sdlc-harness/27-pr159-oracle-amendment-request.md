@@ -1,72 +1,57 @@
-# PR159 frozen-contract amendment request
+# PR159 combined frozen-contract amendment request
 
-Status: prepared for owner decisions; no human authorization or re-sign exists.
-This is a review request, not permission for an agent to edit protected bytes.
-The [execution skill](../../../.agents/skills/rig-execution/SKILL.md) states:
-“A frozen test changes only after a filled unfreeze request records the evidence
-and the human key holder re-runs `node scripts/approve-gate1.js`.” The owner-locked
-oracle rule independently requires the same human action.
+Status: **complete, unapplied, unsigned; prepared for owner review** on 2026-10-27.
+The owner authorised preparation in the [verbatim directive](../../reasoning/2026-10-27-pr159-owner-lifecycle-and-convergence.md). This is not permission for an agent to apply or sign protected bytes.
 
-## Tests and specification to change
+The [execution skill](../../../.agents/skills/rig-execution/SKILL.md) requires:
+“A frozen test changes only after a filled unfreeze request records the evidence and the human key holder re-runs `node scripts/approve-gate1.js`.”
+The owner-locked rule separately reserves protected edits/signing to the human.
 
-- `tests/ai-sdlc/release.test.js`, PT-046: acknowledgement currently publishes;
-  retain readiness as reporting, refuse acknowledgement/typed/platform-only
-  publication, and prove a genuine existing-root signature can authorize the
-  exact candidate and evidence batch.
-- `tests/ai-sdlc/public-release.test.js`, PT-072: replace the positive
-  acknowledgement-published fixture with an honestly labelled throwaway-key
-  signature fixture; preserve real post-release artifact/incident assertions.
-- `tests/ai-sdlc/portability.test.js`, PT-066: inspect the generated instruction
-  surface and installed router relation, rather than only equal step labels.
-- Same file, PT-077: mutate each installed inference asset without changing its
-  length, assert rejection, restore it, and retain real-download/offline proof.
-- `tests/ai-sdlc/workers.test.js`, PT-031, and release eligibility cases
-  PT-044/PT-045/PT-046: add forged and tampered provenance controls plus valid
-  independent authority fixtures after the owner chooses the evidence rule.
-- `wiki/specs/ai-sdlc-harness/15-gate1-contract.md`: align the release
-  authorization sentence and primary criterion with the existing mandatory
-  release-signature policy; specify evidence provenance without adding another
-  trust root. Update the proving-test manifest and lifecycle only where their
-  described fixtures/mappings change; preserve one primary test per criterion.
+## Exact scope and reasons
 
-## Proposed change and why
+| Protected source | Required correction and proof |
+|---|---|
+| `tests/ai-sdlc/_harness.js` | Clearly labelled offline GitHub transport fixture plus real disposable-key signatures; no fabricated claim of hosted CI, owner approval or public publication. |
+| `tests/ai-sdlc/workers.test.js`, PT-031 | Reject forged labels; prove valid existing-root integration batch and worker-state mutation invalidation. |
+| `tests/ai-sdlc/release.test.js`, PT-044/PT-045/PT-046 | Preserve stale/failed/missing health/install controls; refuse wrong repository/workflow/SHA/status and cloned proof; identify provisional local evidence; refuse every unsigned publication mode and prove signed certified positive. One primary proving test per ID. |
+| `tests/ai-sdlc/public-release.test.js`, PT-072 | Replace acknowledgement publication with signed certified fixture; retain exact artifact/incident/rollback observations. |
+| `tests/ai-sdlc/portability.test.js`, PT-066/PT-077 | Inspect emitted instruction/router bytes; same-length mutation of every inference asset refuses offline query; exact restoration recovers cited search. Real public bytes remain required for final distribution acceptance. |
+| `tests/ai-sdlc/review.test.js`, PT-034/PT-035/PT-036 | Exact carried finding batch, concrete candidate-file digest dispositions, no bare-pass resolution, drift preservation and cumulative history after passing review. Reviewer check assessments are declarations, not authenticated command execution. |
+| Signed `15-gate1-contract.md`, `16-test-manifest.md`, `17-customer-lifecycle.md` | Align primary criteria/fixtures/journeys with provenance, mandatory signed publication and finite review remediation. Ordinary QA has unprivileged CI; exact-QA production checks use candidate source downloads; actual public-asset validation follows authenticated publication, avoiding circular publication prerequisites. |
+| `wiki/gate1/ai-sdlc/contract.manifest` | Recomputed hashes for the complete protected set, same sole root; no original 6.0.0 oracle changes. |
 
-The signed lower-assurance publication expectation contradicts the owner's
-settled release-authentication rule. Readiness and mutable local records cannot
-establish independent origin. Current protected portability assertions also
-miss concrete violations (wrong generated instruction bytes and same-length
-asset corruption). Ordinary sign-off remains configurable; the release's real
-signature requirement and one-key trust root do not change.
+## Evidence and candidate bytes
 
-## Evidence
+- The prior signed PT-046 and PT-072 explicitly required acknowledgement publication; that conflicts with mandatory real release authentication. Current code refuses it; the live lane honestly retains these two failures until the owner applies/signs this amendment.
+- The live lane remains 83/88, with those two contract conflicts and three named environment gaps; no protected assertion was edited or recategorised as a pass.
+- The isolated complete proposed lane runs 88 tests: 87 pass, one enrolled-owner-key environment gap, exit 1 preserved. All changed proving cases pass. A disposable-key CI mechanism check passes 2/2 separately and is not owner approval.
+- The offline archive in that isolated run is local mechanism evidence only. Actual public-download criteria remain pending authenticated publication and trusted digest configuration.
+- Deterministic graph remains 84 requirements, 84 primary criteria, 84 proving tests, 30 fixtures, 20 journeys and 11 packages. Both live signatures verify and all 32 programme-protected bytes match the original inventory.
+- Complete local patch: `.context/pr159-owner-amendment-complete.patch`; inspectable candidate files: `.context/pr159-amendment-input/`; per-file before/proposed digests: `.context/pr159-amendment-digests.json`. `git apply --check` passes. The earlier preliminary patch is superseded and must not be used.
 
-- [x] Encoded specification conflict: the second owner-supplied PR159 review
-  identifies PT-046's `declared.published === true` assertion versus owner
-  decision 26. PT-072 also requires acknowledgement publication and must be
-  included, preventing a partial amendment.
-- [x] Weak oracle: PT-066 checks equal step names; PT-077 checks only a
-  64-character digest string. Their protected files remain unchanged.
-- [x] Mutable provenance: independently reproduced local evidence records and
-  worker journals can assert pass. Added hardening binds worker artifact bytes
-  and release evidence bytes but does not certify record origin.
-- [x] Existing independent authority mechanisms: one Gate 1 SSH trust root;
-  existing exact-QA CI checks. Owner questionnaire selects their evidence role.
+Patch SHA-256: `0bf447780bd4826fcf866d92f0ea03d96b044f654edcf53338a2870a16b1f2a6`.
 
-A preliminary diff exists at `.context/pr159-owner-amendment.patch` solely for
-inspection. It is incomplete until the provenance choice and positive signed
-publication fixture are included. Do not apply it as a signing instruction.
+Proposed contract-manifest SHA-256: `9d4cc62d673ef5d7e2a0f7fd3324ca92b0241e1f8944022301aebcff7faaacc9`.
 
-## Human authorization
+Signing confirmation digest: `2b90216fec218b4ab36de40a0a3ea9953af788873fbf5edf5f63bab48e29bd25`.
 
-Key holder: pending. Date: pending. Authorized scope/decision: pending.
-No consent is inferred from autonomous engineering authorization.
+## Owner-only apply and signature
 
-## Re-sign record
+Review the exact patch and digest inventory first. In the existing owner terminal, apply the reviewed patch and sign under the existing configured key:
 
-After the owner approves and applies the complete batch, validate traceability,
-then use `node scripts/approve-gate1.js lock --programme ai-sdlc`. The safe
-first invocation refuses changed bytes and prints the exact digest delta; the
-owner reviews that delta before adding `--confirm-digest-delta <printed hash>`.
-Use the existing enrolled key; never put its identity or key reference into a
-committed artifact. Verify both programme and original signatures afterward.
-Current signatures remain valid; no signing command has run in this session.
+```sh
+git apply --check .context/pr159-owner-amendment-complete.patch
+git apply .context/pr159-owner-amendment-complete.patch
+node scripts/check-traceability.js
+node scripts/approve-gate1.js lock --programme ai-sdlc --confirm-digest-delta 2b90216fec218b4ab36de40a0a3ea9953af788873fbf5edf5f63bab48e29bd25
+node scripts/approve-gate1.js status --programme ai-sdlc
+node scripts/approve-gate1.js status
+```
+
+This exact digest authorises only the displayed proposed bytes. If any candidate file changes, do not reuse it: regenerate the bundle and review the new digest. No key reference, personal identity or private material belongs in the patch, commit or GitHub upload. Both live signatures remain intact now; no owner ceremony ran during this remediation.
+
+After the owner applies/signs, rerun current-byte ordinary and acceptance checks. Preserve existing binding-review history; use the authorised extra attempt only after the final committed candidate and required CI are ready. The unmodified live oracle is never passed off as the proposed one.
+
+## Human record
+
+Preparation authorised: owner directive, 2026-10-27. Application/signature: **pending owner action**. New signature: **not produced**. The protected proposal is reviewable and runnable; it is not production certification.

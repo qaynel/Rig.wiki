@@ -55,10 +55,8 @@ authority; unconditional asset rehash per query; mutable cached vectors as
 trusted evidence. The final two security gaps remain contract work, rather than
 being hidden with a signature label or an unsigned readiness pass.
 
-## Remaining protected decisions
+## Owner answers and current certification boundary
 
-The [owner questionnaire](26-pr159-owner-questionnaire.md) and
-[amendment request](27-pr159-oracle-amendment-request.md) retain evidence
-provenance, mandatory signed publication, stronger protected oracle assertions,
-review retry authorization and authenticated release/admin actions. General
-engineering authorization does not authorize protected edits or key use.
+The [2026-10-27 directive](../../reasoning/2026-10-27-pr159-owner-lifecycle-and-convergence.md) settles all questionnaire choices. Existing-CI verification plus one existing-root signed integration batch is implemented; local worker/readiness records remain provisional. Publication now always requires a real signature and validates historical artifact signatures rather than self-authored hashes. The [current working design/SOW](29-pr159-lifecycle-convergence-design.md) records lifecycle, provenance and convergence changes; the [acceptance checklist](30-pr159-closeout-acceptance.md) includes all pending proving obligations.
+
+The [complete owner amendment](27-pr159-oracle-amendment-request.md) is unapplied and unsigned. The live lane retains its two old unsigned-publication failures and three environment gaps; the isolated corrected lane passes87/88 with only the enrolled-key environment gap, using local archive mechanism evidence. No signature, binding attempt or real public-download proof was invented. The [answered questionnaire](26-pr159-owner-questionnaire.md) records only remaining stage-specific owner actions. Final ordinary verification is tracked in the dated traces and reviewer packet.

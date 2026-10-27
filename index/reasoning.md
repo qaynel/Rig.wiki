@@ -6,6 +6,21 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 
 | Date | State | Trace | Topics | Decisions | Tags |
 | --- | --- | --- | --- | --- | --- |
+| 2026-10-27 | current | [2026-10-27-pr159-verification-0717](../reasoning/2026-10-27-pr159-verification-0717.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-source-validation-0747](../reasoning/2026-10-27-pr159-source-validation-0747.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-review-preflight-0705](../reasoning/2026-10-27-pr159-review-preflight-0705.md) | review-receipts, distribution-and-release | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-owner-lifecycle-and-convergence](../reasoning/2026-10-27-pr159-owner-lifecycle-and-convergence.md) | distribution-and-release, review-receipts, gate1-signing | PR159-LIFECYCLE, PR159-CONVERGENCE, PR159-PROVENANCE | — |
+| 2026-10-27 | current | [2026-10-27-pr159-isolated-amendment-0713](../reasoning/2026-10-27-pr159-isolated-amendment-0713.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-integration-0701](../reasoning/2026-10-27-pr159-integration-0701.md) | distribution-and-release, review-receipts, gate1-signing | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-hash-and-handoff-0736](../reasoning/2026-10-27-pr159-hash-and-handoff-0736.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-handoff-reproduction-0729](../reasoning/2026-10-27-pr159-handoff-reproduction-0729.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-handoff-boundary-0724](../reasoning/2026-10-27-pr159-handoff-boundary-0724.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-gate-progress-0739](../reasoning/2026-10-27-pr159-gate-progress-0739.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-full-gate-green-0753](../reasoning/2026-10-27-pr159-full-gate-green-0753.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-final-verification-0733](../reasoning/2026-10-27-pr159-final-verification-0733.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-final-gate-start-0721](../reasoning/2026-10-27-pr159-final-gate-start-0721.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-diagnosis-0656](../reasoning/2026-10-27-pr159-diagnosis-0656.md) | distribution-and-release, review-receipts, gate1-signing | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-amendment-draft-0710](../reasoning/2026-10-27-pr159-amendment-draft-0710.md) | gate1-signing, review-receipts | — | — |
 | 2026-10-26 | current | [2026-10-26-pr159-review-gate-and-skipped-items](../reasoning/2026-10-26-pr159-review-gate-and-skipped-items.md) | ai-sdlc-harness, release-promotion, test-adequacy | — | review |
 | 2026-10-26 | historical | [2026-10-26-pr159-resolution-start-0805](../reasoning/2026-10-26-pr159-resolution-start-0805.md) | the-overhaul | — | review, remediation |
 | 2026-10-26 | current | [2026-10-26-pr159-resolution-complete-0845](../reasoning/2026-10-26-pr159-resolution-complete-0845.md) | the-overhaul | — | review, verification |

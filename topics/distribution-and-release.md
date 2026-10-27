@@ -148,3 +148,5 @@ Sources: [request](../reasoning/2026-10-25-ci-green-owner-request.md), [logs](..
 [Gate progress](../reasoning/2026-10-25-ci-gate-running-1629.md): candidate remains unchanged; full suite still active.
 
 [Current final gate](../reasoning/2026-10-26-ci-green-phase-fix-fullgate-pass-0454.md): final npm gate exited0 on b2d6bd2a (core1446/1451, five skips; Pi15/15; MCP6/6). Gate1 verifies. Owner packet proposes—but does not run—one `--force-rereview`; explicit approval required. Public Docker 404 remains separate.
+
+2026-10-27: [owner](../reasoning/2026-10-27-pr159-owner-lifecycle-and-convergence.md), [diagnosis](../reasoning/2026-10-27-pr159-diagnosis-0656.md), [integration](../reasoning/2026-10-27-pr159-integration-0701.md), [review](../reasoning/2026-10-27-pr159-review-preflight-0705.md). QA uses CI; production certifies exact QA; public-asset verification follows publication. Convergence gaps remain under remediation.

@@ -24,14 +24,15 @@ Entries are added only after the corresponding correction and focused verificati
 
 ## Autonomous work still in progress
 
-No autonomous implementation or verification items remain. The final full repository gate passed. The mutable worker/release evidence finding is intentionally unresolved in the owner inventory below.
+Autonomous implementation and independent targeted reviews are complete. The final current-byte full gate passed on 2026-10-27. Provenance and mandatory signed-publication code now enforce the owner directive; protected amendment application and real owner/publication evidence remain separate pending steps.
 
 ## Owner-only inventory (acceptance results unchanged)
 
-The [consolidated questionnaire](26-pr159-owner-questionnaire.md) records only unresolved owner decisions/actions: mutable worker/release evidence provenance; frozen acknowledgement publication contradiction; independent authenticated public-download digest configuration; N-18 PT-066/PT-077 strengthening; owner signing and authenticated release/public-download evidence; exhausted binding-review retry permission. No pending criterion is marked pass or altered by this inventory.
+The [answered questionnaire](26-pr159-owner-questionnaire.md) records the owner’s 2026-10-27 choices; do not re-ask them. The [complete amendment request](27-pr159-oracle-amendment-request.md) has the exact unapplied patch/digest and owner commands. The additional binding attempt is authorised once and unused. Private reporting was verified enabled read-only. Actual enrolled-key authentication, exact-QA production evidence, signed publication and trusted actual-public-archive checks remain pending at their correct stages. Ordinary QA does not need publication prerequisites.
 
 
-## Integrated verification
+
+## Earlier integrated verification (2026-10-26)
 
 - Focused root integration: 55/55 before the final replay race correction;
   final release/hardening/signoff slice: 24/24 after it. Independent reviewer
@@ -73,3 +74,15 @@ The completed tracker, questionnaire and companion design were published to the
 GitHub Wiki after the mandatory exact-staged-snapshot secret preflight passed
 (initial remediation snapshot `e534baf`, 2026-10-26). Product source changes
 remain local and uncommitted; no product branch push, release or merge occurred.
+
+## Current verification and new owner-directed fixes (2026-10-27)
+
+- Final `npm test` exits0 on frozen source: secrets19/19; core1478/1483 (five skips, zero failures); Pi15/15; MCP6/6. Both oracle signatures verify;32 programme-protected files are unchanged.
+- Frozen publishable digest: `ff49ca25e243b85c4624266825cb0303599d27ccdd0bcae0efa1cec1bb94cafa`,2294 files; before/after hashes match. Final log `.context/pr159-final-npm-test.log`.
+- Lifecycle split, existing-CI origin/latest-SHA verification, exact signed integration batch, mandatory real release signature, historical signed artifact proof, canonical-root projection and post-await authorization recheck are implemented. Final focused provenance/security/signoff24/24 passes; independent targeted review has no remaining findings.
+- Review convergence preserves full batches, evidence references, per-context counters and one-use extra authorisation; malformed/provider outcomes do not consume valid verdicts. All five independent findings plus context corruption/reset controls are resolved. Named check results in a review disposition remain reviewer assessments; independent CI and the signed batch provide execution provenance.
+- Parent guarded-handoff check8/8; worker combined27/27. Local strong certification and a final exact-QA/signature check precede external release writes. No owner key, binding review, GitHub release or deployment ran.
+- Live acceptance remains83/88: two old unsigned-publication expectations conflict with the owner directive, and three actual-key/public-archive criteria lack their real environments. No protected byte was changed or failure relabelled as pass.
+- Isolated complete proposal87/88: only enrolled-owner-key environment gap; disposable CI signing mechanics2/2 separately. The archive is local mechanism evidence, not public-release proof. Proposed graph84→84→84 and all patch/manifest/signing hashes verify.
+- Current design/SOW,34 supplemental acceptance rows and closeout tasks: [design](29-pr159-lifecycle-convergence-design.md), [acceptance](30-pr159-closeout-acceptance.md), [task list](31-pr159-closeout-task-list.md).
+- Installed-source-context validator reports a missing installed semantic-index review; raw diagnostic retained. The project’s full source CI and exact staged secret/harness scans remain the source-candidate verification. No policy was disabled or unsigned approval invented.
