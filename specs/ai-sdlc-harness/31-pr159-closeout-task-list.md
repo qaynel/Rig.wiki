@@ -8,7 +8,7 @@ Existing protected criteria stay unchanged until the human applies/signs the
 - [x] Separate ordinary candidate CI and authenticated-publication verification.
   Accept: no release/digest/signature prerequisite on QA; post-publication asset
   verification refuses wrong-source, absent/duplicate or untrusted bytes.
-  Prove: `node --test scripts/ci-preparation.test.js tests/public-archive-digest.test.js tests/ai-sdlc-workflow-lifecycle.test.js` — 6/6.
+  Prove: `node --test scripts/ci-preparation.test.js tests/public-archive-digest.test.js tests/ai-sdlc-workflow-lifecycle.test.js` — 7/7.
 - [x] Enforce independent evidence and mandatory real release signatures.
   Accept: local rows stay provisional; exact GitHub origin/SHA/workflow is fetched
   again before publication; signed batch/artifact/expiry controls fail closed.
@@ -22,8 +22,8 @@ Existing protected criteria stay unchanged until the human applies/signs the
   targeted follow-up in `.context/pr159-convergence-independent-review.md`.
 - [x] Keep the existing guarded release handoff executable and ordered.
   Accept: real owner integration/publication signatures and local certification
-  precede all external release writes; final exact-QA and signature checks repeat.
-  Prove: `node --test .context/ci-green/publish-release.test.js` — parent 8/8.
+  precede all external release writes; complete draft assets verify before final exact-QA/signature checks and public publication.
+  Prove: `node --test .context/ci-green/publish-release.test.js` — parent 11/11; combined handoff/security/sign-off30/30.
 - [x] Verify private reporting before changing the security policy.
   Accept: documentation names a working private channel, not a claimed setup.
   Prove: `gh api repos/qaynel/Rig/private-vulnerability-reporting` returned
@@ -33,18 +33,18 @@ Existing protected criteria stay unchanged until the human applies/signs the
   proving tests map to 84 requirements/criteria; live protected bytes unchanged.
   Prove: `git apply --check .context/pr159-owner-amendment-complete.patch`;
   `node scripts/check-traceability.js --dir .context/pr159-amendment-root/wiki/specs/ai-sdlc-harness`;
-  `.context/pr159-amendment-integrity.log` and both live oracle status checks.
+  `.context/pr159-amendment-integrity-current.log` and both live oracle status checks.
 - [x] Evaluate the isolated proposal and preserve the live lane honestly.
   Accept: changed cases pass without editing live oracle; enrolled owner and
   actual-publication evidence remain distinct from disposable/local fixtures.
-  Prove: `.context/pr159-amendment-evaluation-final.log` — 87/88, one owner-key
+  Prove: `.context/pr159-amendment-actual-layout-evaluation.log` — 87/88, one owner-key
   environment gap; `.context/pr159-live-acceptance-result.json` — 83/88, two
   protected policy conflicts and three named environment gaps, both exit 1.
   Disposable CI signing mechanism passes 2/2 separately.
-- [x] Finish the full ordinary gate and exact-source comparison.
-  Accept: `npm test` exits 0 and the frozen publishable source digest is unchanged.
-  Prove: `.context/pr159-final-npm-test.log` exits0: secrets19/19, core1478/1483 (five named skips), Pi15/15, MCP6/6; before/after implementation digests match.
-- [ ] Publish the current wiki and final reviewer postscript.
+- [x] Confirm exact-head hosted CI for the pushed Linux correction and record its result.
+  Accept: hosted checks for `18d374126392dfb92f438366ab6960f4188b88b1` pass; final local pipeline evidence is recorded without inventing a process exit status.
+  Prove: hosted full push40501166119 and PR40501173083 pass; all nine required entries green. `.context/pr159-linux-final-npm-test.log` records all stages through MCP with zero reported failures: secrets19/19, core1479/1484 (five skips), Pi15/15, MCP6/6. Candidate implementation snapshot: `.context/pr159-linux-commit-source-snapshot.json` (`e52993a802aa228089407cb9306e134c36fe028f7cd68e60c75636e494117da6`, 2294 files); this is not a whole-worktree before/after digest comparison. Supplemental Gitleaks journal suite: 11/11, exit 0; log `.context/gitleaks-global-journal-test.log`.
+- [x] Publish the current wiki and final reviewer postscript.
   Accept: mandatory exact-staged secret preflight passes; no false production
   certificate; complete current commands, counts and remaining owner boundaries.
   Prove: `node scripts/publish-wiki.js`; `.context/PR159-REVIEWER-POSTSCRIPT.md`.

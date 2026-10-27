@@ -115,3 +115,19 @@ the router makes it a pre-signing gate. The
 holds what was built and what is still unproven; the
 [footprint measurement](../reasoning/2026-10-24-offline-embedding-footprint-measurement.md)
 replaces the assumed cost of offline semantic search with a measured one.
+
+For the next 90 days the owner targets independent builders: idea-rich,
+coding-light, PM-minded people (college hackathon and side-project peers
+first), then professionals new to a coding-agent subscription. The claim is
+that Rig turns a syntax-level agent into a senior one that cuts code and gives
+architecture and delivery guidance. The first proof wanted is a benchmark
+against existing harnesses.
+[Owner answer](../reasoning/2026-10-27-office-hours-target-audience-owner.md) ·
+[session log](../specs/office-hours/2026-10-27-session-log.md)
+
+The owner then set the operating loop: keep forking the newest
+non-proprietary harness and research releases, show how each applies to the
+AI SDLC, and release it so users get it by upgrading. Locked acceptance
+criteria, the forward-deployed engine and the best open-source memory are the
+fixed parts. This extends the current product rather than replacing it.
+[Owner answer](../reasoning/2026-10-27-office-hours-research-intake-owner.md)

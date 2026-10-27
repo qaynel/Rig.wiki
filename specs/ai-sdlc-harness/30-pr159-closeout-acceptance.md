@@ -43,3 +43,12 @@ assigns disjoint ownership and sequencing.
 | Full integrated ordinary suite passes final bytes, with skips identified. | Fresh `npm test` log, exact exit and suite counts. | QA |
 | Real enrolled-key integration is never represented by a disposable CI key. | Protected PT-017 integration lane, owner interactive authentication. | Pending owner ceremony |
 | No production-ready claim precedes certification, publication and real public-byte checks. | Reviewer postscript explicitly distinguishes completed, proposed and pending evidence. | Closeout |
+| A public release appears only after all signed assets verify on its draft and final authorization repeats. | `.context/ci-green/publish-release.test.js` proves upload/verification/check/publication order and failure leaves a draft. | Production |
+| Replay cannot access repository/network; copied replay inputs match the approved snapshot. | `tests/ai-sdlc-review-hardening.test.js` sandbox and copy-substitution controls; unavailable sandbox stays a named gap. | QA |
+| Archive comparison rejects changed metadata/bytes and added or missing files. | `tests/ai-sdlc-archive-install.test.js`; complete trusted checkout comparison. | QA + published |
+| Binary model bytes survive transport and every inherited component has complete licence/provenance. | `tests/ai-sdlc-memory-integrity.test.js`, `tests/ai-sdlc-source-reuse.test.js`, archive install regression. | QA + published |
+| Oracle discovery includes dotted/underscored/digit basenames and refuses traversal. | `tests/pr159-oracle-discovery.test.js`. | QA |
+| Wiki publication scans exact staged blobs including ignored and NUL-containing content, failing on scanner read errors. | `tests/repo-secret-hygiene.test.js`; mandatory publisher preflight. | QA + wiki publication |
+| Every actual catalogue matrix partition is covered without hard-coded omission. | `tests/catalogue-matrix-coverage.test.js` exercises changed matrix sizes. | QA |
+| Acceptance failures retain nonzero exit and distinguish missing environment from regressions; recovery retains exact candidate binding. | `tests/release-blockers.test.js`, `tests/ai-sdlc-release-security.test.js`; preserved live and proposed result JSON/logs. | QA + production |
+| Authorization that expires or changes during the latest-CI network lookup cannot create publication files. | `tests/ai-sdlc-release-security.test.js` clock-advance regression; full signature/message reverified after await. | Production |

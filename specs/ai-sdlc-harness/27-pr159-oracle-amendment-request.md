@@ -11,7 +11,8 @@ The owner-locked rule separately reserves protected edits/signing to the human.
 
 | Protected source | Required correction and proof |
 |---|---|
-| `tests/ai-sdlc/_harness.js` | Clearly labelled offline GitHub transport fixture plus real disposable-key signatures; no fabricated claim of hosted CI, owner approval or public publication. |
+| `tests/ai-sdlc/_harness.js` | Repository-relative helper path verified in a real separate Git checkout; clearly labelled offline GitHub transport fixture plus real disposable-key signatures; no fabricated claim of hosted CI, owner approval or public publication. |
+| `tests/ai-sdlc/learning.test.js`, PT-060 | Preserve required executed replay and nonzero failure; only explicit missing sandbox tool or unsupported platform gets a precise environment-bound diagnostic. Probe failures and arbitrary replay errors remain regressions. |
 | `tests/ai-sdlc/workers.test.js`, PT-031 | Reject forged labels; prove valid existing-root integration batch and worker-state mutation invalidation. |
 | `tests/ai-sdlc/release.test.js`, PT-044/PT-045/PT-046 | Preserve stale/failed/missing health/install controls; refuse wrong repository/workflow/SHA/status and cloned proof; identify provisional local evidence; refuse every unsigned publication mode and prove signed certified positive. One primary proving test per ID. |
 | `tests/ai-sdlc/public-release.test.js`, PT-072 | Replace acknowledgement publication with signed certified fixture; retain exact artifact/incident/rollback observations. |
@@ -27,13 +28,13 @@ The owner-locked rule separately reserves protected edits/signing to the human.
 - The isolated complete proposed lane runs 88 tests: 87 pass, one enrolled-owner-key environment gap, exit 1 preserved. All changed proving cases pass. A disposable-key CI mechanism check passes 2/2 separately and is not owner approval.
 - The offline archive in that isolated run is local mechanism evidence only. Actual public-download criteria remain pending authenticated publication and trusted digest configuration.
 - Deterministic graph remains 84 requirements, 84 primary criteria, 84 proving tests, 30 fixtures, 20 journeys and 11 packages. Both live signatures verify and all 32 programme-protected bytes match the original inventory.
-- Complete local patch: `.context/pr159-owner-amendment-complete.patch`; inspectable candidate files: `.context/pr159-amendment-input/`; per-file before/proposed digests: `.context/pr159-amendment-digests.json`. `git apply --check` passes. The earlier preliminary patch is superseded and must not be used.
+- Complete local patch: `.context/pr159-owner-amendment-complete.patch`; inspectable candidate files: `.context/pr159-amendment-input/`; per-file before/proposed digests: `.context/pr159-amendment-digests.json`. `git apply --check` passes. Earlier preliminary and pre-PT060 patches/digests are superseded and must not be used.
 
-Patch SHA-256: `0bf447780bd4826fcf866d92f0ea03d96b044f654edcf53338a2870a16b1f2a6`.
+Patch SHA-256: `64e470ddf9e0cb03a5a42fe50c1f6e05263e91d17042e39cccfbf807dce97766`.
 
-Proposed contract-manifest SHA-256: `9d4cc62d673ef5d7e2a0f7fd3324ca92b0241e1f8944022301aebcff7faaacc9`.
+Proposed contract-manifest SHA-256: `0c42557b98dd212cc3146a0bd246af29f9a2742137f0311075f8800aa84b6ef0`.
 
-Signing confirmation digest: `2b90216fec218b4ab36de40a0a3ea9953af788873fbf5edf5f63bab48e29bd25`.
+Signing confirmation digest: `684d18f0120e16d4e4811db2404c1330caa2443b7c4e1ab64b16b82c8c536d68`.
 
 ## Owner-only apply and signature
 
@@ -43,7 +44,7 @@ Review the exact patch and digest inventory first. In the existing owner termina
 git apply --check .context/pr159-owner-amendment-complete.patch
 git apply .context/pr159-owner-amendment-complete.patch
 node scripts/check-traceability.js
-node scripts/approve-gate1.js lock --programme ai-sdlc --confirm-digest-delta 2b90216fec218b4ab36de40a0a3ea9953af788873fbf5edf5f63bab48e29bd25
+node scripts/approve-gate1.js lock --programme ai-sdlc --confirm-digest-delta 684d18f0120e16d4e4811db2404c1330caa2443b7c4e1ab64b16b82c8c536d68
 node scripts/approve-gate1.js status --programme ai-sdlc
 node scripts/approve-gate1.js status
 ```

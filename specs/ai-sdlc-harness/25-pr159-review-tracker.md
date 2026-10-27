@@ -22,13 +22,13 @@ Entries are added only after the corresponding correction and focused verificati
 | Replay candidate digest coverage | PASS: excluded/mutable paths are refused, and each copied buffer is verified against its per-file hash in the initial candidate snapshot before execution. | Deterministic copy-read substitution went red before the final fix and now produces a gap; candidate bytes remain unchanged. Source digest is checked again after replay. |
 | Platform sign-off lockout | PASS: rootless unavailable platform selection refuses; enrolled-root repositories can recover only through a root-signed transition to cryptographic mode. | Real throwaway-key selection/recovery/downgrade controls pass; same existing trust root and exact signed transition fields. |
 
-## Autonomous work still in progress
+## Current status
 
-Autonomous implementation and independent targeted reviews are complete. The final current-byte full gate passed on 2026-10-27. Provenance and mandatory signed-publication code now enforce the owner directive; protected amendment application and real owner/publication evidence remain separate pending steps.
+Autonomous implementation and independent targeted reviews are complete. The final local pipeline stages completed on 2026-10-27 with zero reported failures; the shell session ended before its top-level exit status was captured. Provenance and mandatory signed-publication code now enforce the owner directive; protected amendment application and real owner/publication evidence remain separate pending steps. Both hosted full-suite push/PR runs now pass for pushed correction `18d374126392dfb92f438366ab6960f4188b88b1`; all nine required check entries are green.
 
 ## Owner-only inventory (acceptance results unchanged)
 
-The [answered questionnaire](26-pr159-owner-questionnaire.md) records the owner’s 2026-10-27 choices; do not re-ask them. The [complete amendment request](27-pr159-oracle-amendment-request.md) has the exact unapplied patch/digest and owner commands. The additional binding attempt is authorised once and unused. Private reporting was verified enabled read-only. Actual enrolled-key authentication, exact-QA production evidence, signed publication and trusted actual-public-archive checks remain pending at their correct stages. Ordinary QA does not need publication prerequisites.
+The [answered questionnaire](26-pr159-owner-questionnaire.md) records the owner’s 2026-10-27 choices; do not re-ask them. The [complete amendment request](27-pr159-oracle-amendment-request.md) has the exact unapplied patch/digest and owner commands. The prepared patch SHA-256 is `64e470ddf9e0cb03a5a42fe50c1f6e05263e91d17042e39cccfbf807dce97766`; signing-confirmation digest is `684d18f0120e16d4e4811db2404c1330caa2443b7c4e1ab64b16b82c8c536d68`. Revalidate with `python3 .context/check-pr159-amendment.py`. The additional binding attempt is authorised once and unused. Private reporting was verified enabled read-only. Actual enrolled-key authentication, exact-QA production evidence, signed publication and trusted actual-public-archive checks remain pending at their correct stages. Ordinary QA does not need publication prerequisites.
 
 
 
@@ -72,17 +72,22 @@ changed there; the ordinary version check confirms eight files at 6.0.1.
 
 The completed tracker, questionnaire and companion design were published to the
 GitHub Wiki after the mandatory exact-staged-snapshot secret preflight passed
-(initial remediation snapshot `e534baf`, 2026-10-26). Product source changes
-remain local and uncommitted; no product branch push, release or merge occurred.
+(initial remediation snapshot `e534baf`, 2026-10-26). At that earlier checkpoint,
+product source changes were still local. The later Linux correction is pushed;
+exact-head hosted CI, release, merge and production publication remain pending.
 
 ## Current verification and new owner-directed fixes (2026-10-27)
 
-- Final `npm test` exits0 on frozen source: secrets19/19; core1478/1483 (five skips, zero failures); Pi15/15; MCP6/6. Both oracle signatures verify;32 programme-protected files are unchanged.
-- Frozen publishable digest: `ff49ca25e243b85c4624266825cb0303599d27ccdd0bcae0efa1cec1bb94cafa`,2294 files; before/after hashes match. Final log `.context/pr159-final-npm-test.log`.
+- Final local pipeline stages completed with zero reported failures: secrets19/19; core1479/1484 (five skips); Pi15/15; MCP6/6. The shell session ended before the top-level exit status was captured. Both oracle signatures verify;32 programme-protected files are unchanged.
+- Candidate source snapshot: `e52993a802aa228089407cb9306e134c36fe028f7cd68e60c75636e494117da6`,2294 files. This covers the candidate implementation snapshot, not a whole-worktree before/after comparison. Final log `.context/pr159-linux-final-npm-test.log`; both hosted full-suite runs and all nine required check entries are green.
+- Supplemental real Gitleaks journal suite: 11/11, zero skips, exit 0 using verified official version 8.30.1. The five full-gate skips remain explicit; the three real scanner integration cases passed in this separate run. Logs: `.context/gitleaks-global-journal-test.log` and `.context/gitleaks-global-journal-test.exit`.
+- Fresh advisory replay for pushed source HEAD `18d374126392dfb92f438366ab6960f4188b88b1`, run `40501173044`: Linux86/88 and macOS86/88 (PT-060 passes on both); Windows85/88 (PT-060 fails on its unsupported sandbox path). All three platform jobs concluded failure due to PT-046/PT-072; top-level green is advisory/continue-on-error behavior, not acceptance. Post-publication was skipped. Detailed summary: `.context/pr159-hosted-advisory-18d37412-summary.md`.
 - Lifecycle split, existing-CI origin/latest-SHA verification, exact signed integration batch, mandatory real release signature, historical signed artifact proof, canonical-root projection and post-await authorization recheck are implemented. Final focused provenance/security/signoff24/24 passes; independent targeted review has no remaining findings.
 - Review convergence preserves full batches, evidence references, per-context counters and one-use extra authorisation; malformed/provider outcomes do not consume valid verdicts. All five independent findings plus context corruption/reset controls are resolved. Named check results in a review disposition remain reviewer assessments; independent CI and the signed batch provide execution provenance.
-- Parent guarded-handoff check8/8; worker combined27/27. Local strong certification and a final exact-QA/signature check precede external release writes. No owner key, binding review, GitHub release or deployment ran.
+- Parent guarded-handoff check11/11; final combined30/30. Complete draft assets verify before the final publication check and public transition. Local strong certification and a final exact-QA/signature check precede external release writes. No owner key, binding review, GitHub release or deployment ran.
 - Live acceptance remains83/88: two old unsigned-publication expectations conflict with the owner directive, and three actual-key/public-archive criteria lack their real environments. No protected byte was changed or failure relabelled as pass.
 - Isolated complete proposal87/88: only enrolled-owner-key environment gap; disposable CI signing mechanics2/2 separately. The archive is local mechanism evidence, not public-release proof. Proposed graph84→84→84 and all patch/manifest/signing hashes verify.
-- Current design/SOW,34 supplemental acceptance rows and closeout tasks: [design](29-pr159-lifecycle-convergence-design.md), [acceptance](30-pr159-closeout-acceptance.md), [task list](31-pr159-closeout-task-list.md).
+- Current design/SOW,43 supplemental acceptance rows and closeout tasks: [design](29-pr159-lifecycle-convergence-design.md), [acceptance](30-pr159-closeout-acceptance.md), [task list](31-pr159-closeout-task-list.md).
 - Installed-source-context validator reports a missing installed semantic-index review; raw diagnostic retained. The project’s full source CI and exact staged secret/harness scans remain the source-candidate verification. No policy was disabled or unsigned approval invented.
+
+Final hosted push gate40501166119 and PR gate40501173083 pass. Push core1475/1484 has nine explicit skips: six missing-Bun process controls pass separately in dedicated cleanup (Linux6/6, macOS5/5, Windows5/5); three official Gitleaks cases pass in the pinned-scanner journal rerun11/11, exit0. Linux parent-death assertion actually passed. Final packet retains exact logs and required-check snapshot; none of these ordinary gates substitute for protected/publication evidence.

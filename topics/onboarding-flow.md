@@ -106,3 +106,16 @@ The current closeout correction preserves pinned executable modes, validates
 the fetched provenance receipt during check, projects shared approved helpers
 only with an optional selection, and removes deselected service bindings from
 ordinary checks. [Remediation trace](../reasoning/2026-10-18-qa-closeout-remediation.md)
+
+**Forward-deployed harness (owner, 2026-10-27).** The distribution carries
+every leading pack (Everything Claude Code forked for every host, plus the
+others at the latest upstream). Per repository the host agent installs, or
+upgrades if already present, only what the project needs, for example no
+security pack for a calculator app.
+[Owner answer](../reasoning/2026-10-27-office-hours-forward-deployed-owner.md) ·
+[session log](../specs/office-hours/2026-10-27-session-log.md)
+
+**Re-fit (owner, 2026-10-27).** The fit is not one-off: the distribution forks
+every available harness and keeps the best of each per capability, and when a
+project's scope grows the host agent proposes adding, upgrading or removing
+pieces. [Owner answer](../reasoning/2026-10-27-office-hours-all-harnesses-refit-owner.md)
