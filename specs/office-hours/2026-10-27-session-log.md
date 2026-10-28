@@ -272,12 +272,109 @@ running summary. Branch: `vaibhav-kodiyan/ai-sdlc-harness`.
   tests make a self-improving loop safe (it cannot edit its own score).
 - CLAUDE.md North star 32 added.
 
+## Turn 12 — owner answers D2 and sets phasing
+
+- Verbatim: `wiki/reasoning/2026-10-27-ceo-review-benchmark-loop-phasing-owner.md`.
+- Benchmarking is built into the system: integrate, benchmark, iterate until
+  it beats the current result (D2 = A).
+- Phase 1: fork the best existing harnesses, package, distribute.
+- Phase 2: research intake (recursive self-improvement etc.) via the same loop.
+- CLAUDE.md North star 32 amended with the gate and phasing.
+
+## Turn 13 — owner: peg, union, stop planning, critique honestly
+
+- Verbatim: `wiki/reasoning/2026-10-27-ceo-review-peg-union-owner.md`.
+- Snapshot pegged to 2026-10-27; maintenance bot deferred; only significant
+  upstream releases later. Per capability: de-duplicated union of features.
+- Section-by-section review stopped at the owner's request.
+- Agent verdict (blunt): right problem, wrong centre of gravity.
+  1. Union contradicts the selection premise and the evidence: merged prompts
+     from many authors get longer and less coherent, and a merged skill is
+     Rig's own text, so upstream updates no longer flow in (breaks fork, don't
+     invent in practice).
+  2. Forking is not a moat: skills install in one command, and ECC is already
+     the union distribution. Rig's reasons to exist are locked tests, measured
+     selection and traceability, which no harness upstream provides.
+  3. Host vendors keep absorbing harness features (memory, plan mode,
+     subagents), so a pure prompt distribution shrinks with each model release.
+  4. The audience (beginners, PM-minded builders) is the least tolerant of the
+     key-signing ceremony that the lock-and-key moat depends on.
+  5. Scope widened four times in one day with nothing cut; still zero outside
+     users.
+  6. The claim "intern to senior engineer" is unmeasured; the cheapest test
+     (vanilla vs full ECC vs current Rig on ~30 tasks) settles whether the
+     distribution plan matters at all, and should run before any forking.
+
+## Turn 14 — owner rebuts: composition by role, token economy, profiles
+
+- Verbatim: `wiki/reasoning/2026-10-27-ceo-review-composition-profile-owner.md`.
+- Union = composition by role (gstack thinks, Ponytail constrains code,
+  Superpowers executes via subagents), prompts and code; owner's orchestration
+  is the product. Value = cheaper model reaches stronger model's results.
+  Locked tests = security feature; key setup acceptable. Portable preference
+  profile across projects. Build final state, then benchmark and fine-tune.
+- Agent response: concedes union, metric and profile. Holds four objections:
+  (1) the composed harnesses contradict each other (gstack completeness vs
+  Ponytail minimalism vs Superpowers mandatory invocation, all live in this
+  session), so the conflict rules are the real product and are unwritten;
+  (2) subagents cut the main context but multiply total tokens, which works
+  against the token economy; (3) on Linux, sudo is a mode the agent can supply,
+  so the lock does not hold there, and the lock does nothing about weak tests
+  written before signing; (4) build-everything-then-benchmark cannot tell which
+  part helped or hurt; benchmark each layer as it is added.
+- CLAUDE.md North stars 32 amended and 33 added.
+
+## Turn 15 — owner: one coordinator, light subagents, test strength, baseline
+
+- Verbatim: `wiki/reasoning/2026-10-27-ceo-review-coordinator-test-strength-owner.md`.
+- Answers objections 1, 2, 3b and 4: the coordinator is Rig; subagents are
+  small cheap models; the harness asserts test strength; benchmark prod as the
+  baseline, then every release.
+- Agent verdict: on the right track. Remaining: make the first rebuild several
+  releases, not one, so the per-release benchmark can attribute changes; test
+  strength should use mutation testing (existing open-source tools), not an
+  agent's opinion; Linux sudo lock gap still open; zero outside users means the
+  benchmark proves the claim, not demand.
+- CLAUDE.md North star 33 amended.
+
+## Turn 16 — owner: define first, sudo is human approval
+
+- Verbatim: `wiki/reasoning/2026-10-27-ceo-review-define-first-sudo-owner.md`.
+- One-shot rebuild is fine once clearly defined; drift is the recurring fault.
+- Sudo: owner says agents never get it. Agent: true on a well-set-up laptop,
+  false on common defaults (passwordless sudo on cloud images, root in
+  containers, cached timestamp). Proposed: Rig checks the agent cannot sudo
+  without a password before counting sudo as approval; consistent with North
+  star 27, so no change to it.
+- Next step offered: consolidate turns 2-16 into one locked product
+  definition page that replaces the drifting design doc.
+
+## Turn 17 — compile, critique, re-critique, build brief
+
+- Owner asked to compile everything, critically analyse and re-analyse, and
+  hand to a build agent.
+- Written: `wiki/specs/office-hours/2026-10-27-product-definition.md`
+  (supersedes the design doc). Parts: definition; 12-point critique; second
+  pass that keeps 3 decisive items (coordinator spec, baseline before change,
+  pristine upstreams with overlays); 4 owner-only decisions; 11-step build
+  brief.
+
 ## Open questions
 
+- Owner-only (turn 17): benchmark pass bar; build base (prod or the open
+  AI-SDLC change); ship or fetch the snapshot; default conflict precedence.
+
 - CEO D1 answered turn 11: continuous fork-and-release, no adoption gates.
-- CEO D2 (asked turn 11): what lets a new fork replace the current best —
-  measured win on the benchmark (recommended) / owner judgement / ship both and
-  let the host agent pick.
+- CEO D2 answered turn 12: benchmark gate with an iterate-until-better loop.
+- Review mode: expansion (stated default, not objected to). Review now scoped
+  to phase 1 (fork best harnesses, package, distribute).
+- CEO D3 (asked turn 12, section 1 architecture): how forks stay current.
+  Evidence: the one vendored upstream (gstack) is ~30 versions behind, and the
+  repo has no upstream-sync tooling. Options: off-the-shelf bot bumps pinned
+  versions and runs tests + benchmark in a pull request (recommended) / manual
+  refresh each release / always pull latest at install time.
+- CEO D3 answered turn 13: bot later; peg snapshot to 2026-10-27; significant
+  releases only. Review sections 2-11 not run (owner asked for verdict instead).
 
 ## Decisions so far
 
@@ -287,3 +384,7 @@ running summary. Branch: `vaibhav-kodiyan/ai-sdlc-harness`.
 - Fork, don't invent; include Chinese harnesses (turn 6). CLAUDE.md North star 30.
 - Premises 1-5 accepted; forward-deployed harness defined (turn 7). North star 31.
 - Continuous research intake; no adoption gates; no overhaul (turn 11). North star 32.
+- Benchmark gate; phase 1 = fork best harnesses and distribute; research later (turn 12).
+- Snapshot pegged 2026-10-27; union per capability; maintenance deferred (turn 13).
+- Composition by role; uplift metric; portable profile; build then benchmark (turn 14). North star 33.
+- One coordinator; light subagents; harness-asserted test strength; prod baseline then per-release benchmark (turn 15).

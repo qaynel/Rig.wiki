@@ -119,3 +119,8 @@ security pack for a calculator app.
 every available harness and keeps the best of each per capability, and when a
 project's scope grows the host agent proposes adding, upgrading or removing
 pieces. [Owner answer](../reasoning/2026-10-27-office-hours-all-harnesses-refit-owner.md)
+
+The owner added a portable preference profile: personal habits and tweaks
+travel with the user between projects, while per-repository tailoring is
+discarded on moving on. Harnesses are composed by role rather than merged.
+[Owner answer](../reasoning/2026-10-27-ceo-review-composition-profile-owner.md)

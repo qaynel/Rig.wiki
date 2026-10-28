@@ -101,7 +101,7 @@ independently verified principal `gate1-owner` against the current bytes. The
 
 The [2026-10-27 owner directive](../reasoning/2026-10-27-pr159-owner-lifecycle-and-convergence.md) supersedes release-first-on-PR instructions: ordinary QA uses unprivileged CI; production certification and authenticated publication remain separate, and post-publication checks use actual trusted published bytes. Review remediation must converge without losing history; protected corrections are prepared together for owner signing.
 
-Current PR159 work: [design](../specs/ai-sdlc-harness/29-pr159-lifecycle-convergence-design.md), [43 criteria](../specs/ai-sdlc-harness/30-pr159-closeout-acceptance.md), [tasks](../specs/ai-sdlc-harness/31-pr159-closeout-task-list.md), and the [complete unsigned amendment](../specs/ai-sdlc-harness/27-pr159-oracle-amendment-request.md). Correction `18d37412` is pushed; both full hosted push/PR suites and all nine required check entries are green. The recorded local gate completed all stages through MCP with zero reported failures (core1479/1484, five skips), but its top-level exit was not captured. Hosted advisory run 40501173044 recorded Linux86/88 and macOS86/88 (PT-060 passes), Windows85/88 (PT-060 fails on unsupported sandbox); all platform jobs failed on PT-046/PT-072, and post-publication was skipped. See the [current tracker](../specs/ai-sdlc-harness/25-pr159-review-tracker.md) for exact limitations. Production/enrolled-key/publication proofs remain pending. Additional binding authority is unused.
+Current PR159 work: [design](../specs/ai-sdlc-harness/29-pr159-lifecycle-convergence-design.md), [44 criteria](../specs/ai-sdlc-harness/30-pr159-closeout-acceptance.md), [tasks](../specs/ai-sdlc-harness/31-pr159-closeout-task-list.md), and [complete owner batch](../specs/ai-sdlc-harness/27-pr159-oracle-amendment-request.md). Source follow-up `c01e84dc` is pushed, including the 67 existing owner-decision lines and unprotected signer/policy PATH hardening. Local full npm exits0: core1484/1486 (only two Linux-specific skips), secrets19/19, Pi15/15, MCP6/6. Both live signatures remain unchanged and the working tree is clean. All nine required checks and both full hosted workflows, including five catalogue shards each, now pass on this head. Fresh advisory remains Linux/macOS86/88 and Windows85/88; its frozen failures are explicit, not passed. N-15's original-verifier companion is protected and remains owner-only with the complete AI-SDLC amendment. Native Windows replay remains unsupported. Additional binding authority is unused.
 
 [Actual-layout amendment check](../reasoning/2026-10-27-pr159-amendment-layout-0817.md): corrected proposed helper path; real clone evaluation; narrow PT060 diagnostic retains a nonzero result.
 
@@ -116,3 +116,31 @@ Current PR159 work: [design](../specs/ai-sdlc-harness/29-pr159-lifecycle-converg
 [Final packet audit](../reasoning/2026-10-27-pr159-final-packet-audit-1214.md):43 criteria, lifecycle7/7, real scanner11/11; awaiting full hosted gate only.
 
 [Final required CI green](../reasoning/2026-10-27-pr159-required-ci-green-1220.md): all nine entries pass;43-criterion packet ready; protected and publication boundaries remain explicit.
+
+[Remaining non-release checks](../reasoning/2026-10-27-pr159-final-green-request-1318.md): owner requests all safe engineering completed; signer PATH and Windows replay are assigned to Luna; frozen release-policy conflicts remain owner-only.
+
+[Non-release boundary audit](../reasoning/2026-10-27-pr159-final-green-boundaries-1321.md): hostile-PATH signer defect reproduced; native Windows remains unsupported; 44 supplemental criteria and all ordinary skip coverage are recorded.
+
+[Protected verifier boundary](../reasoning/2026-10-27-pr159-protected-verifier-boundary-1324.md): original verifier restored unchanged; sibling PATH hardening is prepared only as an owner-applied amendment.
+
+[Final signer gate](../reasoning/2026-10-27-pr159-final-signer-gate-1330.md): signer/policy21/21 and sandbox28/28; full gate restarted on stable Windows validation; original checker hardening remains owner-only.
+
+[Complete owner batch](../reasoning/2026-10-27-pr159-all-amendments-ready-1335.md): both unapplied patches and signing digests are ready; refreshed live83/88 remains honest; full ordinary gate active.
+
+[Full-gate progress](../reasoning/2026-10-27-pr159-full-gate-progress-1338.md): stable source, original/process checks progressed, catalogue still active; independent report and complete owner packet retained.
+
+[Catalogue wait](../reasoning/2026-10-27-pr159-catalogue-wait-1342.md): full gate still active on unchanged six-file SHA inventory; no premature push or owner ceremony.
+
+[Long-running gate](../reasoning/2026-10-27-pr159-gate-still-active-1347.md): unchanged source and no new failure; full catalogue gate still active before delivery.
+
+[Catalogue process verified](../reasoning/2026-10-27-pr159-catalogue-running-1351.md): expensive full matrix remains actively running; no prompt block, bypass or source drift.
+
+[Full matrix wait](../reasoning/2026-10-27-pr159-catalogue-wait-1354.md): CPU-active catalogue remains slower than prior baseline; no bypass, source edit or push.
+
+[Follow-up full gate green](../reasoning/2026-10-27-pr159-followup-full-gate-green-1359.md): complete npm exit0, core1484/1486 with only two Linux skips; six source hashes intact; staged scan/push and fresh CI next.
+
+[Follow-up pushed](../reasoning/2026-10-27-pr159-followup-pushed-1405.md): c01e84dc, full npm/staged scans pass, owner CLAUDE committed, clean worktree; fresh CI active.
+
+[Fresh advisory confirmed](../reasoning/2026-10-27-pr159-fresh-advisory-confirmed-1413.md): c01e84dc has no new advisory failure; current cleanup/pin and five push shards green; full hosted test jobs still active.
+
+[Final QA verdict](../reasoning/2026-10-28-pr159-final-qa-verdict-0414.md): exact c01e84dc has all required CI green; production/protected assertions remain pending, and public digest is never a QA merge prerequisite.

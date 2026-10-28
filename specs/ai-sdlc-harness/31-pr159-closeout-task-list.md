@@ -58,3 +58,15 @@ Existing protected criteria stay unchanged until the human applies/signs the
   authentic public asset/digest and actual offline public-download acceptance.
   Prepared input: `.context/ci-green/OWNER-RELEASE.md`; the extra binding attempt
   remains unused until final candidate readiness. These never gate ordinary QA.
+
+
+## Final non-release follow-up
+
+- [x] Fix signer/public-key/policy PATH resolution once, project the resolver into installed runtime, and prove hostile-PATH and Windows root controls. Parent signer/policy21/21; sandbox/workflow28/28; independent report has no unprotected blocker.
+- [x] Preserve and commit the 67 owner-decision lines with the tested fix: `c01e84dc6474ff67e8778d1cd9e7dc4a87bfc471`, pushed to PR159; worktree clean.
+- [x] Full final ordinary npm exits0: secrets19/19, core1484/1486 with only two Linux-specific skips, Pi15/15 and MCP6/6. All six source hashes match the tested snapshot. Both complete-index and six changed staged-blob scans report zero secret hits.
+- [x] Prepare the original-verifier supplement and combine it with the AI-SDLC owner batch. Proposed checker regression4/4 and manifest17/95; live original16/95 and all32 AI-SDLC protected bytes unchanged. Complete patch dry-runs clean against the committed source.
+- [x] Confirm new exact-head hosted checks: all nine required entries and both full six-job workflows pass on c01e84dc. Current source/PR advisory counts are86/88 Linux/macOS and85/88 Windows, with the same real failures. Reviewer packet/wiki are refreshed with this evidence.
+- [ ] Owner reviews/applies/signs both messages in the complete batch; this is the remaining original-checker and frozen release-policy boundary. Binding authority remains unused.
+
+Native Windows PT-060 cannot be made green by removing isolation. There is no verified native adapter; the existing supported route is Linux (including WSL only when its bwrap probe succeeds). That is Linux evidence, not native Windows evidence. Actual enrolled-owner and published public-archive checks remain distinct from disposable/candidate mechanism tests.

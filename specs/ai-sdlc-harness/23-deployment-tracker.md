@@ -2,15 +2,54 @@
 
 Current PR159 remediation is tracked in the [review resolution tracker](25-pr159-review-tracker.md). Earlier evidence below is historical and does not certify the changed candidate.
 
-PR 159 is open from `vaibhav-kodiyan/ai-sdlc-harness` to `qa-prod` at
-`6636ac3f655eb0ba98a9bd6fa1d9eb617a7e8114`. The CI repair and public-doc
-cleanup are pushed and exact-head hosted checks are in progress; no new release is published. This tracker
-supersedes the live-state role of the [archived handoff](../../archive/2026-10-24-implementation-handoff/README.md).
+This tracker supersedes the live-state role of the [archived handoff](../../archive/2026-10-24-implementation-handoff/README.md).
 The historical source tree is retained for provenance; its status claims are
 snapshots, not current release evidence. Raw inherited output is retained locally
 at `.context/verification/inherited-npm-test-2026-10-24.log`.
 
-## Current release preparation — 2026-10-25 16:01 UTC
+## Current status — 2026-10-27
+
+Follow-up source `c01e84dc6474ff67e8778d1cd9e7dc4a87bfc471` is now pushed with the owner CLAUDE decisions and unprotected signer/policy PATH fix. Full local npm exits0 (core1484/1486, two Linux-only skips; secrets19/19, Pi15/15, MCP6/6). Both live signatures verify and the worktree is clean. All nine required checks and both full hosted workflows (push40517385141/PR40517394725, all five catalogue shards each) pass for this head. Fresh advisory40517384772/40517394644 retains Linux/macOS86/88 and Windows85/88, exactly the prior frozen failures, with no new regression. The previous-head hosted results below remain historical. N-15's protected original checker companion is prepared, unapplied and unsigned in the complete owner batch.
+
+PR 159 is open from `vaibhav-kodiyan/ai-sdlc-harness` to `qa-prod` at source
+HEAD `18d374126392dfb92f438366ab6960f4188b88b1`. Both hosted ordinary full-suite
+runs pass on that exact source head; all nine required check entries are green.
+The hosted AI-SDLC advisory lane is not green: Linux and macOS each pass 86/88,
+and Windows passes 85/88. PT-046 and PT-072 fail on all three platforms under
+the unchanged signed assertions; Windows also fails PT-060 on its unsupported
+sandbox path. The top-level advisory workflow reports success only because
+these platform jobs use `continue-on-error`. See
+`.context/pr159-hosted-advisory-18d37412-summary.md` and
+`.context/pr159-required-checks-18d37412.json`.
+
+The unchanged live acceptance lane passes 83/88. PT-017 requires the enrolled
+owner key; PT-068 and PT-077 require a real public-release archive. These are
+named environment gaps. PT-046 and PT-072 are the two frozen-policy conflicts,
+not implementation passes. The prepared, unapplied amendment passes those two
+cases in isolation (87/88 overall, with PT-017 still environment-bound); it
+must remain unapplied until owner review and signature. See
+`.context/pr159-live-acceptance-result.json`,
+`.context/pr159-amendment-actual-layout-evaluation.log`, and the
+[amendment request](27-pr159-oracle-amendment-request.md).
+
+The ordinary hosted full suite reports core 1475/1484 with nine explicit
+skips, zero failures; secrets 19/19, Pi 15/15, MCP 6/6, and catalogue shards
+5/5. The six Bun-dependent process checks passed separately on Linux, macOS
+and Windows; the three Gitleaks checks passed separately using the pinned
+official scanner. Evidence is indexed in `.context/pr159-required-checks-18d37412.json`
+and `.context/PR159-REVIEWER-POSTSCRIPT.md`.
+
+The original review's 20 findings reconcile as 15 fixed, three requiring the
+owner amendment, N15 still open, and B05 as-designed. N15's checker-side change
+is protected by the original signed testing-infrastructure manifest, so that
+part remains an owner-amendment candidate; do not count it as fixed until the
+protected change is signed and its final evidence is recorded. B05 was
+accounted for as an intentional design disposition, not reported as a fixed
+defect. No new release, production certification, owner authentication or
+publication is claimed. Actual release-asset checks run only after stable
+`release.published`; they cannot gate the publication that starts them.
+
+## Historical release preparation — 2026-10-25 16:01 UTC
 
 The owner chose to retain public-release downloads on PRs and prepare a new authenticated release first. Version6.0.1 metadata and public examples are prepared locally; v6.0.0 remains unchanged. No new tag/release/push or QA promotion is claimed.
 
@@ -85,3 +124,5 @@ reproduce on retry). Windows is covered by the AI-SDLC advisory lane rather
 than this workflow. The one piece left is owner-gated: publishing a real
 release archive (closes PT-068/PT-077) requires separate authorisation per
 North star 26/27 — not implied by today's signature, not started.
+
+Final authority: [2026-10-28 exact-head QA verdict](../../reasoning/2026-10-28-pr159-final-qa-verdict-0414.md). Public digest access remains403/unverified, but North star28 places that prerequisite after authenticated publication; it does not block ordinary QA merge.

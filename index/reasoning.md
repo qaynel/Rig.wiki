@@ -6,11 +6,14 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 
 | Date | State | Trace | Topics | Decisions | Tags |
 | --- | --- | --- | --- | --- | --- |
+| 2026-10-28 | current → 2026-10-27-pr159-qa-prod-verdict.md | [2026-10-28-pr159-final-qa-verdict-0414](../reasoning/2026-10-28-pr159-final-qa-verdict-0414.md) | gate1-signing, review-receipts | — | verification |
 | 2026-10-27 | current | [2026-10-27-pr159-verification-0717](../reasoning/2026-10-27-pr159-verification-0717.md) | gate1-signing, review-receipts | — | — |
 | 2026-10-27 | current | [2026-10-27-pr159-source-validation-0747](../reasoning/2026-10-27-pr159-source-validation-0747.md) | gate1-signing, review-receipts | — | — |
 | 2026-10-27 | current | [2026-10-27-pr159-review-preflight-0705](../reasoning/2026-10-27-pr159-review-preflight-0705.md) | review-receipts, distribution-and-release | — | — |
 | 2026-10-27 | current | [2026-10-27-pr159-required-ci-wait-1218](../reasoning/2026-10-27-pr159-required-ci-wait-1218.md) | review-receipts | — | verification |
 | 2026-10-27 | current | [2026-10-27-pr159-required-ci-green-1220](../reasoning/2026-10-27-pr159-required-ci-green-1220.md) | review-receipts, gate1-signing | — | verification |
+| 2026-10-27 | superseded | [2026-10-27-pr159-qa-prod-verdict](../reasoning/2026-10-27-pr159-qa-prod-verdict.md) | review-receipts, gate1-signing | — | verification |
+| 2026-10-27 | current | [2026-10-27-pr159-protected-verifier-boundary-1324](../reasoning/2026-10-27-pr159-protected-verifier-boundary-1324.md) | gate1-signing, review-receipts | — | verification, trap |
 | 2026-10-27 | current | [2026-10-27-pr159-owner-lifecycle-and-convergence](../reasoning/2026-10-27-pr159-owner-lifecycle-and-convergence.md) | distribution-and-release, review-receipts, gate1-signing | PR159-LIFECYCLE, PR159-CONVERGENCE, PR159-PROVENANCE | — |
 | 2026-10-27 | current | [2026-10-27-pr159-local-gate-complete-1207](../reasoning/2026-10-27-pr159-local-gate-complete-1207.md) | review-receipts, gate1-signing | — | verification |
 | 2026-10-27 | current | [2026-10-27-pr159-linux-sandbox-fix-0812](../reasoning/2026-10-27-pr159-linux-sandbox-fix-0812.md) | gate1-signing, review-receipts | — | — |
@@ -22,16 +25,28 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-10-27 | current | [2026-10-27-pr159-hash-and-handoff-0736](../reasoning/2026-10-27-pr159-hash-and-handoff-0736.md) | gate1-signing, review-receipts | — | — |
 | 2026-10-27 | current | [2026-10-27-pr159-handoff-reproduction-0729](../reasoning/2026-10-27-pr159-handoff-reproduction-0729.md) | gate1-signing, review-receipts | — | — |
 | 2026-10-27 | current | [2026-10-27-pr159-handoff-boundary-0724](../reasoning/2026-10-27-pr159-handoff-boundary-0724.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | historical | [2026-10-27-pr159-gate-still-active-1347](../reasoning/2026-10-27-pr159-gate-still-active-1347.md) | gate1-signing, review-receipts | — | verification |
 | 2026-10-27 | current | [2026-10-27-pr159-gate-progress-0739](../reasoning/2026-10-27-pr159-gate-progress-0739.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | historical | [2026-10-27-pr159-full-gate-progress-1338](../reasoning/2026-10-27-pr159-full-gate-progress-1338.md) | gate1-signing, review-receipts | — | verification |
 | 2026-10-27 | current | [2026-10-27-pr159-full-gate-green-0753](../reasoning/2026-10-27-pr159-full-gate-green-0753.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-fresh-advisory-confirmed-1413](../reasoning/2026-10-27-pr159-fresh-advisory-confirmed-1413.md) | gate1-signing, review-receipts | — | verification |
+| 2026-10-27 | current | [2026-10-27-pr159-followup-pushed-1405](../reasoning/2026-10-27-pr159-followup-pushed-1405.md) | gate1-signing, review-receipts | — | verification |
+| 2026-10-27 | current | [2026-10-27-pr159-followup-full-gate-green-1359](../reasoning/2026-10-27-pr159-followup-full-gate-green-1359.md) | gate1-signing, review-receipts | — | verification |
 | 2026-10-27 | current | [2026-10-27-pr159-final-verification-0733](../reasoning/2026-10-27-pr159-final-verification-0733.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | historical | [2026-10-27-pr159-final-signer-gate-1330](../reasoning/2026-10-27-pr159-final-signer-gate-1330.md) | gate1-signing, review-receipts | — | verification |
 | 2026-10-27 | current | [2026-10-27-pr159-final-packet-audit-1214](../reasoning/2026-10-27-pr159-final-packet-audit-1214.md) | review-receipts, gate1-signing | — | verification |
+| 2026-10-27 | current | [2026-10-27-pr159-final-green-request-1318](../reasoning/2026-10-27-pr159-final-green-request-1318.md) | gate1-signing, review-receipts | — | verification |
+| 2026-10-27 | current | [2026-10-27-pr159-final-green-boundaries-1321](../reasoning/2026-10-27-pr159-final-green-boundaries-1321.md) | gate1-signing, review-receipts | — | verification |
 | 2026-10-27 | current | [2026-10-27-pr159-final-gate-start-0721](../reasoning/2026-10-27-pr159-final-gate-start-0721.md) | gate1-signing, review-receipts | — | — |
 | 2026-10-27 | current | [2026-10-27-pr159-feature-pushed-0759](../reasoning/2026-10-27-pr159-feature-pushed-0759.md) | gate1-signing, review-receipts | — | — |
 | 2026-10-27 | current | [2026-10-27-pr159-diagnosis-0656](../reasoning/2026-10-27-pr159-diagnosis-0656.md) | distribution-and-release, review-receipts, gate1-signing | — | — |
 | 2026-10-27 | current | [2026-10-27-pr159-correction-pushed-1209](../reasoning/2026-10-27-pr159-correction-pushed-1209.md) | review-receipts, gate1-signing | — | verification |
+| 2026-10-27 | historical | [2026-10-27-pr159-catalogue-wait-1354](../reasoning/2026-10-27-pr159-catalogue-wait-1354.md) | gate1-signing, review-receipts | — | verification |
+| 2026-10-27 | historical | [2026-10-27-pr159-catalogue-wait-1342](../reasoning/2026-10-27-pr159-catalogue-wait-1342.md) | gate1-signing, review-receipts | — | verification |
+| 2026-10-27 | historical | [2026-10-27-pr159-catalogue-running-1351](../reasoning/2026-10-27-pr159-catalogue-running-1351.md) | gate1-signing, review-receipts | — | verification |
 | 2026-10-27 | current | [2026-10-27-pr159-amendment-layout-0817](../reasoning/2026-10-27-pr159-amendment-layout-0817.md) | gate1-signing, review-receipts | — | — |
 | 2026-10-27 | current | [2026-10-27-pr159-amendment-draft-0710](../reasoning/2026-10-27-pr159-amendment-draft-0710.md) | gate1-signing, review-receipts | — | — |
+| 2026-10-27 | current | [2026-10-27-pr159-all-amendments-ready-1335](../reasoning/2026-10-27-pr159-all-amendments-ready-1335.md) | gate1-signing, review-receipts | — | verification |
 | 2026-10-27 | current | [2026-10-27-pr159-actual-layout-proposal-0820](../reasoning/2026-10-27-pr159-actual-layout-proposal-0820.md) | gate1-signing, review-receipts | — | — |
 | 2026-10-27 | current | [2026-10-27-office-hours-target-audience-owner](../reasoning/2026-10-27-office-hours-target-audience-owner.md) | what-rig-is | — | product-direction, audience, benchmark |
 | 2026-10-27 | current | [2026-10-27-office-hours-student-teams-owner](../reasoning/2026-10-27-office-hours-student-teams-owner.md) | what-rig-is | — | product-direction, audience, objection |
@@ -42,6 +57,11 @@ Every immutable reasoning trace, newest first. `current` entries feed the curren
 | 2026-10-27 | current | [2026-10-27-office-hours-approach-owner](../reasoning/2026-10-27-office-hours-approach-owner.md) | what-rig-is | — | product-direction, approach |
 | 2026-10-27 | current | [2026-10-27-office-hours-all-harnesses-refit-owner](../reasoning/2026-10-27-office-hours-all-harnesses-refit-owner.md) | what-rig-is, onboarding-flow | — | product-direction, open-source-reuse, onboarding |
 | 2026-10-27 | current | [2026-10-27-office-hours-adoption-objection-owner](../reasoning/2026-10-27-office-hours-adoption-objection-owner.md) | what-rig-is | — | product-direction, audience, benchmark, objection |
+| 2026-10-27 | current | [2026-10-27-ceo-review-peg-union-owner](../reasoning/2026-10-27-ceo-review-peg-union-owner.md) | what-rig-is | — | product-direction, snapshot, union, maintenance, critique |
+| 2026-10-27 | current | [2026-10-27-ceo-review-define-first-sudo-owner](../reasoning/2026-10-27-ceo-review-define-first-sudo-owner.md) | what-rig-is | — | product-direction, definition, sudo, benchmark |
+| 2026-10-27 | current | [2026-10-27-ceo-review-coordinator-test-strength-owner](../reasoning/2026-10-27-ceo-review-coordinator-test-strength-owner.md) | what-rig-is | — | product-direction, coordinator, subagents, test-strength, benchmark-baseline |
+| 2026-10-27 | current | [2026-10-27-ceo-review-composition-profile-owner](../reasoning/2026-10-27-ceo-review-composition-profile-owner.md) | what-rig-is, onboarding-flow | — | product-direction, composition, token-economy, portable-profile, benchmark, lock-and-key |
+| 2026-10-27 | current | [2026-10-27-ceo-review-benchmark-loop-phasing-owner](../reasoning/2026-10-27-ceo-review-benchmark-loop-phasing-owner.md) | what-rig-is | — | product-direction, benchmark, phasing, research-intake |
 | 2026-10-27 | current | [2026-10-27-ceo-review-adoption-step0](../reasoning/2026-10-27-ceo-review-adoption-step0.md) | what-rig-is, onboarding-flow | — | review, adoption, risk |
 | 2026-10-26 | current | [2026-10-26-pr159-review-gate-and-skipped-items](../reasoning/2026-10-26-pr159-review-gate-and-skipped-items.md) | ai-sdlc-harness, release-promotion, test-adequacy | — | review |
 | 2026-10-26 | historical | [2026-10-26-pr159-resolution-start-0805](../reasoning/2026-10-26-pr159-resolution-start-0805.md) | the-overhaul | — | review, remediation |

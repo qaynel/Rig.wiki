@@ -131,3 +131,8 @@ AI SDLC, and release it so users get it by upgrading. Locked acceptance
 criteria, the forward-deployed engine and the best open-source memory are the
 fixed parts. This extends the current product rather than replacing it.
 [Owner answer](../reasoning/2026-10-27-office-hours-research-intake-owner.md)
+
+The session's decisions are compiled into one
+[product definition](../specs/office-hours/2026-10-27-product-definition.md)
+with a critical overview, owner-only decisions and a build brief. It
+supersedes the office-hours design doc.
